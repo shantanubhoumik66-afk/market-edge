@@ -1,42 +1,37 @@
 {
- "generated": "2026-11-28T14:01:34.826431+00:00",
+ "generated": "2026-11-28T21:51:02.720122+00:00",
  "bias": {
-  "score": -4.94,
+  "score": -3.96,
   "label": "Risk-off for India",
   "sectors": [
    {
+    "sector": "DEFENCE",
+    "score": 2.8,
+    "stocks": "HAL, BEL"
+   },
+   {
+    "sector": "NEWAGE",
+    "score": -2.56,
+    "stocks": "Zomato, Paytm, Nykaa"
+   },
+   {
     "sector": "OMC",
-    "score": -3.36,
+    "score": -1.96,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -3.36,
+    "score": -1.96,
     "stocks": "IndiGo"
    },
    {
-    "sector": "NEWAGE",
-    "score": -2.88,
-    "stocks": "Zomato, Paytm, Nykaa"
-   },
-   {
     "sector": "UPSTREAM",
-    "score": 2.86,
+    "score": 1.4,
     "stocks": "ONGC, Oil India"
    },
    {
-    "sector": "DEFENCE",
-    "score": 2.52,
-    "stocks": "HAL, BEL"
-   },
-   {
-    "sector": "PAINT",
-    "score": -1.6,
-    "stocks": "Asian Paints"
-   },
-   {
     "sector": "IT",
-    "score": -1.44,
+    "score": -1.28,
     "stocks": "TCS, Infosys, Wipro"
    }
   ]
@@ -45,17 +40,17 @@
   {
    "region": "Global",
    "flag": "🌐",
-   "title": "Rupee weakens to 92.99 on oil price rise, dollar demand",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaG1QakJQeWNUMmxHQVFYQVl6QktMM0ZXdkpXMEhGNnRxZEFQLTRnUy1CTWlra3prejFlVXByazBkTTE5MFVhVFdWdFl2cHViVzJhRXc2NE9VM3JPeEQ1UTg4bEQ4LU9na0RaRV9aUl9JSDZrdGVnQ3ZmNUNSUmZvUFI4WEVSMUxPa3hvaEZNT2pONTRxbzdzdXhId1lMbUJrdXJfSDV3RkVNdFh3UFlKN0RXQUpxdDNONzlNMk12VWJuTDRrVndsckFHcnYzZ9IB0wFBVV95cUxNbXRXLWZTNHF6TkI0MVhEZWJrMDRBamQtZlR6ZTlpbjhET01RbkVXUDhpTEpTMkpBVW16SmxFTHlGaTZaQnlXWnJ4RkhHSFcyenNQRVNYN2Vnbi1iRzRvSTBWVG1wOGc4eUlKbE53cHdaNVBhOHJ1Q2tBaDFtWjB2bVN3VzFma18wTE1leHd4eU5wZWxCcmRwSUozU0hsUXQyRkxLcGJZOFZIUEdjNzlacUN6d2UyVVRBTmRpd3h4ZEd0UU90bGdHRXRRbWFobmhXODZv?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-11-28T04:10:35+00:00",
-   "level": "High",
-   "score": 1.6,
-   "label": "Crude oil rising",
-   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
+   "src": "CNBC",
+   "time": "2026-11-28T13:50:51+00:00",
+   "level": "Medium",
+   "score": 1.4,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
    "sources": [
-    "The Economic Times"
+    "CNBC"
    ],
    "sectors": [
     {
@@ -64,14 +59,14 @@
      "stocks": "BPCL, IOC, HPCL"
     },
     {
-     "sector": "PAINT",
-     "dir": -1,
-     "stocks": "Asian Paints"
-    },
-    {
      "sector": "AVIATION",
      "dir": -1,
      "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
     },
     {
      "sector": "UPSTREAM",
@@ -81,40 +76,12 @@
    ]
   },
   {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEhaTmw0YVVnLVhaMm1fV0RaSFdXM2tFRFNXNk9NVEZManU5Y1NTUWdMb1g0SV9KTy1paEQyY1JWWGlYMGlId1BHajVYeXB1UHBSQmQzN0s3OVp3S2hVcHJUUEg5bkN0S3RHZ0NIcVFMQXM5REU2a1JwQVNBdndIV21tNVNwVE8yZEpDOVpnal9aOUdXc0IzM2R0T0drUV9wWWQtUkV1aF9ndWRidTBGMWR0Rnp2Q1R1cjRDb2oyQUNUMkd2Nzk4YWRHUlF1WDNsR2xmaDhvTW9YQkNHTGYtX1N0V0RBOTkyY0hUMHdoUdIB9AFBVV95cUxOTzk4VkZqelNTem9YQ0txSldlQ0VRX0E3d1BHLXpzempQSG9XX0h5azhBV2h3UHNNeVRJWFdYaXRqc3BzWlRSMGRIT1NFdEtNWDdVTWZMNE8walBXR0R5b3ZiNUN6T2VIbkkzWGUyZ19XZ3BsV2d2bHY4bklDR2ItQ2NDbEJiMEt2RjJVZzBsejVMMU1zbGtISjE1THhjUTBVa1BMZGxuRTRkZ243dXNTdy0wc29nenFnZFhXQndvWWpRUENVQ2l5bVdKNTNvYzJTdHZDNC1IZllTVXhYbWpQX2ZMQkVTYkw3V0JTUE1JLUxYbm5Q?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-11-28T03:52:36+00:00",
-   "level": "High",
-   "score": 1.6,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
    "region": "Middle East",
    "flag": "🌍",
    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONW1XWWlCQURrWEh2RFVqLXBiZ09SOWJhdjJ1eVYtSXY0OXo1czU1d3R5TUthXzgzS2Y3TXJHT0E2ZUM5NGRvQVJMYTRoN3pFeXlULUt4WjdIbFEzRVF1SUxqckp3VUJ3QlkyZUJzRkJWSV80ajlqdC1KaGd2eVRFWW9DMXV3eC1JYmxVOUZ3ZFZtV2o1NmJrQU9aR004eml6QzFuSG1IZmVWazI0YlVnetIBtgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQdIBtgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQQ?oc=5",
    "src": "Al Jazeera",
-   "time": "2026-11-28T12:59:29+00:00",
+   "time": "2026-11-28T12:57:55+00:00",
    "level": "Medium",
    "score": 1.4,
    "label": "Middle East conflict",
@@ -149,17 +116,17 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "US stocks rally sharply as AI shares rebound, but Fed rate hike clouds outlook",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORmpUU2UyOUlhdXB3Wkd4UmY0d291SXY5STVDaWdqc3N1TzRJNkxvczlNVC1WcTVsdVVROEhYR2ZoQmdBbHMzWHBXR000djI2bjUxU3A2cE1yUGlZMFBIejRxVGZLNExjQ1NhNTU0eWNpSEg2aW0xMk0tLU5YLWZvR2ZkX2QwUGlPcmg4SmlwYXE3RC1LbXJCbVZuU0tlT2kzN0NxdlRia2tvaElpUGozUm9qYUliSFZ6RXl6UGR1MXRRNGRHSDd4WVVaWGhZYWdlRjlvOTh6MnTSAd8BQVVfeXFMUHdBNE1jdTIyMlA1cUF3dXVMZlhSaVItR3ozVFpFc0ZMQjNDbHFkT3dNM1pTU1lRbFZpTDJzRnNLck94YzZsdTA0XzRYakNpdUZzUnUzMTFzTFJ4aUtJY0l2emo2amZPblE0bnNUMjlCSmZjZVJqZjVGdEt4cnJBMzlCNEdEV21JcGZoM2xrdloyUjFJSVc4c2haZ2w1Y3hOd0lmdXp1ai1jZWdsU1RoUTBlQ3VPUUx0QVNETFd5bXRMRlhjR2VzdXcxcUFoWWM3OVRYeFdQSllhTVRXYVRWaw?oc=5",
-   "src": "The Financial Express",
-   "time": "2026-11-27T14:59:38+00:00",
+   "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEhaTmw0YVVnLVhaMm1fV0RaSFdXM2tFRFNXNk9NVEZManU5Y1NTUWdMb1g0SV9KTy1paEQyY1JWWGlYMGlId1BHajVYeXB1UHBSQmQzN0s3OVp3S2hVcHJUUEg5bkN0S3RHZ0NIcVFMQXM5REU2a1JwQVNBdndIV21tNVNwVE8yZEpDOVpnal9aOUdXc0IzM2R0T0drUV9wWWQtUkV1aF9ndWRidTBGMWR0Rnp2Q1R1cjRDb2oyQUNUMkd2Nzk4YWRHUlF1WDNsR2xmaDhvTW9YQkNHTGYtX1N0V0RBOTkyY0hUMHdoUdIB9AFBVV95cUxOTzk4VkZqelNTem9YQ0txSldlQ0VRX0E3d1BHLXpzempQSG9XX0h5azhBV2h3UHNNeVRJWFdYaXRqc3BzWlRSMGRIT1NFdEtNWDdVTWZMNE8walBXR0R5b3ZiNUN6T2VIbkkzWGUyZ19XZ3BsV2d2bHY4bklDR2ItQ2NDbEJiMEt2RjJVZzBsejVMMU1zbGtISjE1THhjUTBVa1BMZGxuRTRkZ243dXNTdy0wc29nenFnZFhXQndvWWpRUENVQ2l5bVdKNTNvYzJTdHZDNC1IZllTVXhYbWpQX2ZMQkVTYkw3V0JTUE1JLUxYbm5Q?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-11-28T03:52:36+00:00",
    "level": "Medium",
    "score": 1.28,
    "label": "US rates / yields rising",
    "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
    "sources": [
-    "The Financial Express"
+    "The Economic Times"
    ],
    "sectors": [
     {
@@ -175,79 +142,96 @@
    ]
   },
   {
-   "region": "Russia",
-   "flag": "🇷🇺",
-   "title": "Iran fuel crisis deepens amid war and sanctions",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5",
-   "src": "DW.com",
-   "time": "2026-11-28T00:39:41+00:00",
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "US Dollar rises, Bond treasury yields jump but Thanksgiving holiday fails to cheer Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMTdObVFNbUNrMThCS2otRmRpVFJzandOblNPY3EtXzVuck1zOGcwRS1fd01CT2M2NzdlQ2pWRFFaekJnLUw4bFFKTUEtVHBVbTJuM1JGVXZpUTRfVGtZT3pFRGRic0otanlqNVM5WXd3a2hrNzVxdW9ndEpYOEZxdm1zUV9QWVBuTVJramdHbmdmMEhDX0ZUVXFWZUdjaFQ0SDlQN0JpN0kwZFlHRFRIT3ZqVHVqUU1CMXp3aVFTdTJvZjl1VEg2Qnc2NHQ4UFUwQm1qSnBZNzgxVE5xcFFYYkp2T3JZMkRXMzRURkEwZzN2SHBQYktZaWlZMNIB9AFBVV95cUxNRGQ3Y1pVb2o4dzhJOHpHVUJROExhaXEwMzNWYy16bnhieWthZVVjblJpVXlRQXNwTFlEUW5XVFdlOC1jQlZ5ZWN3QXA0aFhNS0EtNG1QblVNZXhmdGJBdFFQODdaYVpoRFJSTUJ1ZVVTMlhmd0c2Mzh5MS1QV1lNSXRZcFlVUFNkbUo4dW0zZFpJR2l2RjBWdnBLUG9nZGtpc0VzRXJHLXUxSnNDMmtORHE3YlZUSEpDQm15cFA3QTc0bzlteHJ3WEFxSE14cEYzRkJhNUZQTGV0OEZKaDR3VmlLdE5qMnplaWhmbFloOE13M3FU?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-11-27T22:55:19+00:00",
    "level": "Medium",
-   "score": 1.12,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "score": 1.28,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
    "sources": [
-    "DW.com"
+    "The Economic Times"
    ],
    "sectors": [
     {
-     "sector": "OMC",
+     "sector": "IT",
      "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
+     "stocks": "TCS, Infosys, Wipro"
     },
     {
-     "sector": "AVIATION",
+     "sector": "NEWAGE",
      "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
+     "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
   }
  ],
  "videos": [
   {
-   "id": "mcZDc73iQJI",
-   "title": "'BJP Wants To Redraw India's Electoral Map': Rahul Gandhi On Delimitation | SIR | Gyanesh Kumar",
+   "id": "wpwP2nkIOuU",
+   "title": "SEBI Chairperson Tuhin Kanta Pandey LIVE at Market Mahakumbh 2026: India’s Capital Markets",
    "channel": "CNBC-TV18",
-   "published": "2026-11-28T13:30:10+00:00",
-   "thumb": "https://i.ytimg.com/vi/mcZDc73iQJI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=mcZDc73iQJI",
+   "published": "2026-11-28T18:50:24+00:00",
+   "thumb": "https://i.ytimg.com/vi/wpwP2nkIOuU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=wpwP2nkIOuU",
    "business": true
   },
   {
-   "id": "q8DAOIG30LY",
-   "title": "Japanese PM's economic agenda: Has Takaichi faced backlash? | DW News",
+   "id": "b2tEOPUhTtQ",
+   "title": "America's AI boom — From gold rush to political nightmare | DW News",
    "channel": "DW News",
-   "published": "2026-11-28T01:00:17+00:00",
-   "thumb": "https://i.ytimg.com/vi/q8DAOIG30LY/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=q8DAOIG30LY",
+   "published": "2026-11-28T18:00:27+00:00",
+   "thumb": "https://i.ytimg.com/vi/b2tEOPUhTtQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=b2tEOPUhTtQ",
    "business": false
   },
   {
    "id": "zj1lHv8arL0",
    "title": "Pedro Sánchez Holds Final PSOE Campaign Rally Ahead Of Spain's November 29 Election",
    "channel": "Moneycontrol",
-   "published": "2026-11-27T22:09:46+00:00",
+   "published": "2026-11-28T17:42:10+00:00",
    "thumb": "https://i.ytimg.com/vi/zj1lHv8arL0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=zj1lHv8arL0",
    "business": true
   },
   {
-   "id": "bgONnPA8QU8",
-   "title": "How AI could be coming for your bank account | BBC News",
+   "id": "5UOrZM8FXXI",
+   "title": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
    "channel": "BBC News",
-   "published": "2026-11-27T20:30:09+00:00",
-   "thumb": "https://i.ytimg.com/vi/bgONnPA8QU8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=bgONnPA8QU8",
+   "published": "2026-11-28T17:30:21+00:00",
+   "thumb": "https://i.ytimg.com/vi/5UOrZM8FXXI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=5UOrZM8FXXI",
+   "business": false
+  },
+  {
+   "id": "Mz6PGLRvhJA",
+   "title": "Inside Akash Ambani's Conversation With Rohit Sharma On MI Captaincy | Mumbai Indians",
+   "channel": "CNBC-TV18",
+   "published": "2026-11-28T16:00:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/Mz6PGLRvhJA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Mz6PGLRvhJA",
+   "business": true
+  },
+  {
+   "id": "rF1OVMP9584",
+   "title": "What Taiwan's local election results mean for China ties | DW News",
+   "channel": "DW News",
+   "published": "2026-11-28T15:56:16+00:00",
+   "thumb": "https://i.ytimg.com/vi/rF1OVMP9584/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=rF1OVMP9584",
+   "business": false
+  },
+  {
+   "id": "cpZXkV5cQzc",
+   "title": "What cheap puffer jackets say about China's battered consumers",
+   "channel": "Reuters",
+   "published": "2026-11-28T15:09:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/cpZXkV5cQzc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=cpZXkV5cQzc",
    "business": false
   },
   {
@@ -278,30 +262,12 @@
    "business": true
   },
   {
-   "id": "CNqmQxEPJ0Y",
-   "title": "LIVE: Nuremberg's Christmas market opens",
-   "channel": "Reuters",
-   "published": "2026-11-27T18:12:30+00:00",
-   "thumb": "https://i.ytimg.com/vi/CNqmQxEPJ0Y/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=CNqmQxEPJ0Y",
-   "business": false
-  },
-  {
    "id": "nQD2-_ohYBE",
    "title": "China’s Luxury Megastores: So Big, They Look Like Warehouses | WSJ",
    "channel": "Wall Street Journal",
    "published": "2026-11-27T17:59:46+00:00",
    "thumb": "https://i.ytimg.com/vi/nQD2-_ohYBE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=nQD2-_ohYBE",
-   "business": false
-  },
-  {
-   "id": "_vZzJnZuJuI",
-   "title": "LIVE: New York Stock Exchange opening bell rings",
-   "channel": "Reuters",
-   "published": "2026-11-27T17:59:21+00:00",
-   "thumb": "https://i.ytimg.com/vi/_vZzJnZuJuI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=_vZzJnZuJuI",
    "business": false
   },
   {
@@ -320,15 +286,6 @@
    "published": "2026-11-25T21:34:55+00:00",
    "thumb": "https://i.ytimg.com/vi/j3K4FBo2Mn8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=j3K4FBo2Mn8",
-   "business": true
-  },
-  {
-   "id": "_dOANeJ0zPs",
-   "title": "Why America’s Food Banks Are In Crisis",
-   "channel": "CNBC",
-   "published": "2026-11-24T15:00:27+00:00",
-   "thumb": "https://i.ytimg.com/vi/_dOANeJ0zPs/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=_dOANeJ0zPs",
    "business": true
   }
  ],
