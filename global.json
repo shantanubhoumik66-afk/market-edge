@@ -1,33 +1,38 @@
 {
- "generated": "2026-11-29T02:56:27.373376+00:00",
+ "generated": "2026-11-29T11:46:40.702147+00:00",
  "bias": {
-  "score": -2.4,
+  "score": -3.98,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "DEFENCE",
-    "score": 2.24,
+    "score": 4.76,
     "stocks": "HAL, BEL"
    },
    {
     "sector": "OMC",
-    "score": -1.57,
+    "score": -3.33,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -1.57,
+    "score": -3.33,
     "stocks": "IndiGo"
    },
    {
+    "sector": "UPSTREAM",
+    "score": 2.38,
+    "stocks": "ONGC, Oil India"
+   },
+   {
     "sector": "NEWAGE",
-    "score": -1.28,
+    "score": -1.6,
     "stocks": "Zomato, Paytm, Nykaa"
    },
    {
-    "sector": "UPSTREAM",
-    "score": 1.12,
-    "stocks": "ONGC, Oil India"
+    "sector": "IT",
+    "score": -0.8,
+    "stocks": "TCS, Infosys, Wipro"
    }
   ]
  },
@@ -35,17 +40,17 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEhaTmw0YVVnLVhaMm1fV0RaSFdXM2tFRFNXNk9NVEZManU5Y1NTUWdMb1g0SV9KTy1paEQyY1JWWGlYMGlId1BHajVYeXB1UHBSQmQzN0s3OVp3S2hVcHJUUEg5bkN0S3RHZ0NIcVFMQXM5REU2a1JwQVNBdndIV21tNVNwVE8yZEpDOVpnal9aOUdXc0IzM2R0T0drUV9wWWQtUkV1aF9ndWRidTBGMWR0Rnp2Q1R1cjRDb2oyQUNUMkd2Nzk4YWRHUlF1WDNsR2xmaDhvTW9YQkNHTGYtX1N0V0RBOTkyY0hUMHdoUdIB9AFBVV95cUxOTzk4VkZqelNTem9YQ0txSldlQ0VRX0E3d1BHLXpzempQSG9XX0h5azhBV2h3UHNNeVRJWFdYaXRqc3BzWlRSMGRIT1NFdEtNWDdVTWZMNE8walBXR0R5b3ZiNUN6T2VIbkkzWGUyZ19XZ3BsV2d2bHY4bklDR2ItQ2NDbEJiMEt2RjJVZzBsejVMMU1zbGtISjE1THhjUTBVa1BMZGxuRTRkZ243dXNTdy0wc29nenFnZFhXQndvWWpRUENVQ2l5bVdKNTNvYzJTdHZDNC1IZllTVXhYbWpQX2ZMQkVTYkw3V0JTUE1JLUxYbm5Q?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-11-28T03:52:36+00:00",
-   "level": "Medium",
-   "score": 1.28,
+   "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
+   "src": "WSJ",
+   "time": "2026-11-29T06:50:49+00:00",
+   "level": "High",
+   "score": 1.6,
    "label": "US rates / yields rising",
    "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
    "sources": [
-    "The Economic Times"
+    "WSJ"
    ],
    "sectors": [
     {
@@ -57,6 +62,82 @@
      "sector": "NEWAGE",
      "dir": -1,
      "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+   "src": "Reuters",
+   "time": "2026-11-29T11:29:17+00:00",
+   "level": "Medium",
+   "score": 1.4,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "Reuters"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "Russia",
+   "flag": "🇷🇺",
+   "title": "Iran fuel crisis deepens amid war and sanctions",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5",
+   "src": "DW.com",
+   "time": "2026-11-28T22:44:39+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "DW.com"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
     }
    ]
   },
@@ -139,13 +220,40 @@
  ],
  "videos": [
   {
-   "id": "wpwP2nkIOuU",
-   "title": "SEBI Chairperson Tuhin Kanta Pandey LIVE at Market Mahakumbh 2026: India’s Capital Markets",
+   "id": "5KUBmAha-cs",
+   "title": "INDIA Bloc Meet: 'Go Back Congress' Poster Seen Outside MK Stalin's Chennai Residence",
    "channel": "CNBC-TV18",
-   "published": "2026-11-28T18:50:24+00:00",
-   "thumb": "https://i.ytimg.com/vi/wpwP2nkIOuU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=wpwP2nkIOuU",
+   "published": "2026-11-29T11:17:59+00:00",
+   "thumb": "https://i.ytimg.com/vi/5KUBmAha-cs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=5KUBmAha-cs",
    "business": true
+  },
+  {
+   "id": "9nxIDENrk1k",
+   "title": "Delimitation Bill 2026 LIVE: INDIA Bloc Leaders Meet DMK's MK Stalin In Chennai | Parliament | N18L",
+   "channel": "CNBC-TV18",
+   "published": "2026-11-29T10:43:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/9nxIDENrk1k/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=9nxIDENrk1k",
+   "business": true
+  },
+  {
+   "id": "vftwg4C7lIc",
+   "title": "CM Yogi Gorakhpur Visit : ₹502 Crore Development Push & ₹17,650 Crore Investment MoUs at GIDA Event",
+   "channel": "Moneycontrol",
+   "published": "2026-11-29T09:28:46+00:00",
+   "thumb": "https://i.ytimg.com/vi/vftwg4C7lIc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=vftwg4C7lIc",
+   "business": true
+  },
+  {
+   "id": "LPkSZBSl7W8",
+   "title": "Have we built an economy that needs AI to succeed? | DW News",
+   "channel": "DW News",
+   "published": "2026-11-29T08:30:37+00:00",
+   "thumb": "https://i.ytimg.com/vi/LPkSZBSl7W8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LPkSZBSl7W8",
+   "business": false
   },
   {
    "id": "b2tEOPUhTtQ",
@@ -157,39 +265,12 @@
    "business": false
   },
   {
-   "id": "zj1lHv8arL0",
-   "title": "Pedro Sánchez Holds Final PSOE Campaign Rally Ahead Of Spain's November 29 Election",
-   "channel": "Moneycontrol",
-   "published": "2026-11-28T17:42:10+00:00",
-   "thumb": "https://i.ytimg.com/vi/zj1lHv8arL0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=zj1lHv8arL0",
-   "business": true
-  },
-  {
    "id": "5UOrZM8FXXI",
    "title": "Argentina's bid to stop Falkland Islands oil drilling rejected | BBC News",
    "channel": "BBC News",
    "published": "2026-11-28T17:30:21+00:00",
    "thumb": "https://i.ytimg.com/vi/5UOrZM8FXXI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=5UOrZM8FXXI",
-   "business": false
-  },
-  {
-   "id": "Mz6PGLRvhJA",
-   "title": "Inside Akash Ambani's Conversation With Rohit Sharma On MI Captaincy | Mumbai Indians",
-   "channel": "CNBC-TV18",
-   "published": "2026-11-28T16:00:08+00:00",
-   "thumb": "https://i.ytimg.com/vi/Mz6PGLRvhJA/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Mz6PGLRvhJA",
-   "business": true
-  },
-  {
-   "id": "rF1OVMP9584",
-   "title": "What Taiwan's local election results mean for China ties | DW News",
-   "channel": "DW News",
-   "published": "2026-11-28T15:56:16+00:00",
-   "thumb": "https://i.ytimg.com/vi/rF1OVMP9584/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=rF1OVMP9584",
    "business": false
   },
   {
@@ -217,15 +298,6 @@
    "published": "2026-11-27T18:39:00+00:00",
    "thumb": "https://i.ytimg.com/vi/lSCBqdIqr3A/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=lSCBqdIqr3A",
-   "business": true
-  },
-  {
-   "id": "ModHpa2V48E",
-   "title": "Huang Is Worth Up to $10 Trillion to the Market, Ives Says",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-11-27T18:19:54+00:00",
-   "thumb": "https://i.ytimg.com/vi/ModHpa2V48E/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=ModHpa2V48E",
    "business": true
   },
   {
