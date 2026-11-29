@@ -1,84 +1,51 @@
 {
- "generated": "2026-11-29T11:46:40.702147+00:00",
+ "generated": "2026-11-29T20:22:46.020730+00:00",
  "bias": {
-  "score": -3.98,
+  "score": -3.24,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "DEFENCE",
-    "score": 4.76,
+    "score": 3.92,
     "stocks": "HAL, BEL"
    },
    {
     "sector": "OMC",
-    "score": -3.33,
+    "score": -2.74,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -3.33,
+    "score": -2.74,
     "stocks": "IndiGo"
    },
    {
     "sector": "UPSTREAM",
-    "score": 2.38,
+    "score": 1.96,
     "stocks": "ONGC, Oil India"
    },
    {
     "sector": "NEWAGE",
-    "score": -1.6,
+    "score": -1.28,
     "stocks": "Zomato, Paytm, Nykaa"
-   },
-   {
-    "sector": "IT",
-    "score": -0.8,
-    "stocks": "TCS, Infosys, Wipro"
    }
   ]
  },
  "news": [
   {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
-   "src": "WSJ",
-   "time": "2026-11-29T06:50:49+00:00",
-   "level": "High",
-   "score": 1.6,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "WSJ"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
    "region": "Middle East",
    "flag": "🌍",
-   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-   "src": "Reuters",
-   "time": "2026-11-29T11:29:17+00:00",
+   "title": "Tit-for-Tat Escalates: Saudi-Led Forces Hit Houthi Sites As Iran-Backed Group Threaten Port Attacks",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPazBqUG1NRTFBeHZKbTJhSjdzSDVWY2ZqOXFOYWVReTF4UlNXcERyTlFOTlVlM2EwVVdVNlkzcVRaNHpGWXdsYjRJUWdVZlk1ZFVXZXRxajNIdnZOSGZmUmMwOTNfN2JPMlZUSUZKcHlHZVZLclBPTG5nUHhHWVEwWnNsQkE2OXVCc183NVhyT2luNlZ0U3VEZGZVNFV3TjF0SmNsOUFRQzUzNDJRNFlHU0t4M25oa1VwUjcwY3VZRWxxV3VqcmZwSjFCVXFYRmlwaVpDVlBxOA?oc=5",
+   "src": "NDTV Profit",
+   "time": "2026-11-29T14:50:01+00:00",
    "level": "Medium",
    "score": 1.4,
    "label": "Middle East conflict",
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
    "sources": [
-    "Reuters"
+    "NDTV Profit"
    ],
    "sectors": [
     {
@@ -100,6 +67,72 @@
      "sector": "UPSTREAM",
      "dir": 1,
      "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "Houthis threaten Saudi Red Sea ports after Riyadh attacks Yemen's Ras Isa port",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHFmVDRCa1VkaklqUVFCMm9FZUUxTzhiSlhzUWxJQ3JCbGRMWlhodGQ4WVNHU2EzNzJLRmVnc2NCT2FWZG1JXzQ2SXBWV0tjcGJockFSWl9HdmhUTEVOMkMyaHBMcHRRQnlCLXVpN2w2YmlpYXZXNEpyR1I1ODU1YnpzUy1XbVVkbms5SVAyXzEyVDdZYl9QUGQzay1fQ3o4bjVEWFBaUVJTWENmdEc0VkZRX1Q5aVpzYl8wUmxPNU9zUU85YVFVYzNmRUpfaWRq?oc=5",
+   "src": "Moneycontrol.com",
+   "time": "2026-11-29T12:28:12+00:00",
+   "level": "Medium",
+   "score": 1.4,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "Moneycontrol.com"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
+   "src": "WSJ",
+   "time": "2026-11-29T06:50:49+00:00",
+   "level": "Medium",
+   "score": 1.28,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "WSJ"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
   },
@@ -140,111 +173,44 @@
      "stocks": "ONGC, Oil India"
     }
    ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
-   "src": "CNBC",
-   "time": "2026-11-28T13:50:51+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "CNBC"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQdIBtgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQQ?oc=5",
-   "src": "Al Jazeera",
-   "time": "2026-11-28T12:57:55+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "Al Jazeera"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
   }
  ],
  "videos": [
   {
-   "id": "5KUBmAha-cs",
-   "title": "INDIA Bloc Meet: 'Go Back Congress' Poster Seen Outside MK Stalin's Chennai Residence",
-   "channel": "CNBC-TV18",
-   "published": "2026-11-29T11:17:59+00:00",
-   "thumb": "https://i.ytimg.com/vi/5KUBmAha-cs/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=5KUBmAha-cs",
-   "business": true
-  },
-  {
    "id": "9nxIDENrk1k",
    "title": "Delimitation Bill 2026 LIVE: INDIA Bloc Leaders Meet DMK's MK Stalin In Chennai | Parliament | N18L",
    "channel": "CNBC-TV18",
-   "published": "2026-11-29T10:43:08+00:00",
+   "published": "2026-11-29T19:18:53+00:00",
    "thumb": "https://i.ytimg.com/vi/9nxIDENrk1k/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=9nxIDENrk1k",
    "business": true
   },
   {
-   "id": "vftwg4C7lIc",
-   "title": "CM Yogi Gorakhpur Visit : ₹502 Crore Development Push & ₹17,650 Crore Investment MoUs at GIDA Event",
+   "id": "Ag4joNUw6XU",
+   "title": "Delimitation Bill : Rahul Gandhi, Sonia & INDIA Bloc Leaders Address Media After Meeting MK Stalin",
    "channel": "Moneycontrol",
-   "published": "2026-11-29T09:28:46+00:00",
-   "thumb": "https://i.ytimg.com/vi/vftwg4C7lIc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=vftwg4C7lIc",
+   "published": "2026-11-29T18:05:07+00:00",
+   "thumb": "https://i.ytimg.com/vi/Ag4joNUw6XU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Ag4joNUw6XU",
    "business": true
+  },
+  {
+   "id": "0eKJGvgddjQ",
+   "title": "Market Snaps 4-week Gaining Streak | Nifty | Sensex | Editors' Roundtable",
+   "channel": "CNBC-TV18",
+   "published": "2026-11-29T15:30:11+00:00",
+   "thumb": "https://i.ytimg.com/vi/0eKJGvgddjQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=0eKJGvgddjQ",
+   "business": true
+  },
+  {
+   "id": "zHBq-qkUBGc",
+   "title": "Why everyone wants to do business with India | The Dip Podcast",
+   "channel": "DW News",
+   "published": "2026-11-29T11:30:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/zHBq-qkUBGc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zHBq-qkUBGc",
+   "business": false
   },
   {
    "id": "LPkSZBSl7W8",
@@ -253,15 +219,6 @@
    "published": "2026-11-29T08:30:37+00:00",
    "thumb": "https://i.ytimg.com/vi/LPkSZBSl7W8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=LPkSZBSl7W8",
-   "business": false
-  },
-  {
-   "id": "b2tEOPUhTtQ",
-   "title": "America's AI boom — From gold rush to political nightmare | DW News",
-   "channel": "DW News",
-   "published": "2026-11-28T18:00:27+00:00",
-   "thumb": "https://i.ytimg.com/vi/b2tEOPUhTtQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=b2tEOPUhTtQ",
    "business": false
   },
   {
@@ -281,15 +238,6 @@
    "thumb": "https://i.ytimg.com/vi/cpZXkV5cQzc/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=cpZXkV5cQzc",
    "business": false
-  },
-  {
-   "id": "LM-w0KHG45w",
-   "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-11-27T18:40:29+00:00",
-   "thumb": "https://i.ytimg.com/vi/LM-w0KHG45w/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=LM-w0KHG45w",
-   "business": true
   },
   {
    "id": "lSCBqdIqr3A",
@@ -345,7 +293,7 @@
   {
    "name": "Benzinga",
    "id": "UCqQs28K2zj2dOsc5NfXUKEg",
-   "video_id": "RSw6oD2DWJg",
+   "video_id": "ILZE6RHZBIQ",
    "embeddable": true,
    "verified": true
   }
