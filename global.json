@@ -1,42 +1,65 @@
 {
- "generated": "2026-11-28T21:51:02.720122+00:00",
+ "generated": "2026-11-29T02:56:27.373376+00:00",
  "bias": {
-  "score": -3.96,
+  "score": -2.4,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "DEFENCE",
-    "score": 2.8,
+    "score": 2.24,
     "stocks": "HAL, BEL"
    },
    {
-    "sector": "NEWAGE",
-    "score": -2.56,
-    "stocks": "Zomato, Paytm, Nykaa"
-   },
-   {
     "sector": "OMC",
-    "score": -1.96,
+    "score": -1.57,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -1.96,
+    "score": -1.57,
     "stocks": "IndiGo"
    },
    {
-    "sector": "UPSTREAM",
-    "score": 1.4,
-    "stocks": "ONGC, Oil India"
+    "sector": "NEWAGE",
+    "score": -1.28,
+    "stocks": "Zomato, Paytm, Nykaa"
    },
    {
-    "sector": "IT",
-    "score": -1.28,
-    "stocks": "TCS, Infosys, Wipro"
+    "sector": "UPSTREAM",
+    "score": 1.12,
+    "stocks": "ONGC, Oil India"
    }
   ]
  },
  "news": [
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEhaTmw0YVVnLVhaMm1fV0RaSFdXM2tFRFNXNk9NVEZManU5Y1NTUWdMb1g0SV9KTy1paEQyY1JWWGlYMGlId1BHajVYeXB1UHBSQmQzN0s3OVp3S2hVcHJUUEg5bkN0S3RHZ0NIcVFMQXM5REU2a1JwQVNBdndIV21tNVNwVE8yZEpDOVpnal9aOUdXc0IzM2R0T0drUV9wWWQtUkV1aF9ndWRidTBGMWR0Rnp2Q1R1cjRDb2oyQUNUMkd2Nzk4YWRHUlF1WDNsR2xmaDhvTW9YQkNHTGYtX1N0V0RBOTkyY0hUMHdoUdIB9AFBVV95cUxOTzk4VkZqelNTem9YQ0txSldlQ0VRX0E3d1BHLXpzempQSG9XX0h5azhBV2h3UHNNeVRJWFdYaXRqc3BzWlRSMGRIT1NFdEtNWDdVTWZMNE8walBXR0R5b3ZiNUN6T2VIbkkzWGUyZ19XZ3BsV2d2bHY4bklDR2ItQ2NDbEJiMEt2RjJVZzBsejVMMU1zbGtISjE1THhjUTBVa1BMZGxuRTRkZ243dXNTdy0wc29nenFnZFhXQndvWWpRUENVQ2l5bVdKNTNvYzJTdHZDNC1IZllTVXhYbWpQX2ZMQkVTYkw3V0JTUE1JLUxYbm5Q?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-11-28T03:52:36+00:00",
+   "level": "Medium",
+   "score": 1.28,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
   {
    "region": "Global",
    "flag": "🌐",
@@ -45,7 +68,7 @@
    "src": "CNBC",
    "time": "2026-11-28T13:50:51+00:00",
    "level": "Medium",
-   "score": 1.4,
+   "score": 1.12,
    "label": "Middle East conflict",
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
@@ -83,7 +106,7 @@
    "src": "Al Jazeera",
    "time": "2026-11-28T12:57:55+00:00",
    "level": "Medium",
-   "score": 1.4,
+   "score": 1.12,
    "label": "Middle East conflict",
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
@@ -110,62 +133,6 @@
      "sector": "UPSTREAM",
      "dir": 1,
      "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZEhaTmw0YVVnLVhaMm1fV0RaSFdXM2tFRFNXNk9NVEZManU5Y1NTUWdMb1g0SV9KTy1paEQyY1JWWGlYMGlId1BHajVYeXB1UHBSQmQzN0s3OVp3S2hVcHJUUEg5bkN0S3RHZ0NIcVFMQXM5REU2a1JwQVNBdndIV21tNVNwVE8yZEpDOVpnal9aOUdXc0IzM2R0T0drUV9wWWQtUkV1aF9ndWRidTBGMWR0Rnp2Q1R1cjRDb2oyQUNUMkd2Nzk4YWRHUlF1WDNsR2xmaDhvTW9YQkNHTGYtX1N0V0RBOTkyY0hUMHdoUdIB9AFBVV95cUxOTzk4VkZqelNTem9YQ0txSldlQ0VRX0E3d1BHLXpzempQSG9XX0h5azhBV2h3UHNNeVRJWFdYaXRqc3BzWlRSMGRIT1NFdEtNWDdVTWZMNE8walBXR0R5b3ZiNUN6T2VIbkkzWGUyZ19XZ3BsV2d2bHY4bklDR2ItQ2NDbEJiMEt2RjJVZzBsejVMMU1zbGtISjE1THhjUTBVa1BMZGxuRTRkZ243dXNTdy0wc29nenFnZFhXQndvWWpRUENVQ2l5bVdKNTNvYzJTdHZDNC1IZllTVXhYbWpQX2ZMQkVTYkw3V0JTUE1JLUxYbm5Q?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-11-28T03:52:36+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "US Dollar rises, Bond treasury yields jump but Thanksgiving holiday fails to cheer Bitcoin",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMTdObVFNbUNrMThCS2otRmRpVFJzandOblNPY3EtXzVuck1zOGcwRS1fd01CT2M2NzdlQ2pWRFFaekJnLUw4bFFKTUEtVHBVbTJuM1JGVXZpUTRfVGtZT3pFRGRic0otanlqNVM5WXd3a2hrNzVxdW9ndEpYOEZxdm1zUV9QWVBuTVJramdHbmdmMEhDX0ZUVXFWZUdjaFQ0SDlQN0JpN0kwZFlHRFRIT3ZqVHVqUU1CMXp3aVFTdTJvZjl1VEg2Qnc2NHQ4UFUwQm1qSnBZNzgxVE5xcFFYYkp2T3JZMkRXMzRURkEwZzN2SHBQYktZaWlZMNIB9AFBVV95cUxNRGQ3Y1pVb2o4dzhJOHpHVUJROExhaXEwMzNWYy16bnhieWthZVVjblJpVXlRQXNwTFlEUW5XVFdlOC1jQlZ5ZWN3QXA0aFhNS0EtNG1QblVNZXhmdGJBdFFQODdaYVpoRFJSTUJ1ZVVTMlhmd0c2Mzh5MS1QV1lNSXRZcFlVUFNkbUo4dW0zZFpJR2l2RjBWdnBLUG9nZGtpc0VzRXJHLXUxSnNDMmtORHE3YlZUSEpDQm15cFA3QTc0bzlteHJ3WEFxSE14cEYzRkJhNUZQTGV0OEZKaDR3VmlLdE5qMnplaWhmbFloOE13M3FU?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-11-27T22:55:19+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
   }
