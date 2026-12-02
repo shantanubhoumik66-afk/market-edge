@@ -1,204 +1,230 @@
 {
- "generated": "2026-12-01T00:40:37.128345+00:00",
- "date": "2026-12-01",
+ "generated": "2026-12-02T09:48:07.378685+00:00",
+ "date": "2026-12-02",
  "picks_up": [
-  {
-   "sym": "BEL",
-   "sector": "DEFENCE",
-   "net": 4.22,
-   "event_score": 0.0,
-   "sector_score": 1.02,
-   "sources": 0,
-   "reasons": [],
-   "sector_reasons": [
-    {
-     "label": "Geopolitical tension",
-     "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5",
-     "src": "EnergyNow.com",
-     "time": "2026-11-30T21:00:31+00:00"
-    }
-   ],
-   "today_chg": 1.72,
-   "two_day_chg": 1.77,
-   "vol_ratio": 1.51,
-   "close": 411.45,
-   "close_date": "2026-11-27",
-   "layers": {
-    "news": 0.0,
-    "sector": 1.02,
-    "technical": 1.96,
-    "relative": 0.24,
-    "flow": 0.6,
-    "market": 0.4
-   },
-   "tech_notes": [
-    "uptrend (above 20 and 50-day averages)",
-    "20-day breakout on volume",
-    "volume 1.5x average on a +1.7% day"
-   ],
-   "agree": 5,
-   "dir": "UP",
-   "confidence": "Medium"
-  },
   {
    "sym": "HAL",
    "sector": "DEFENCE",
-   "net": 3.92,
+   "net": 4.1,
    "event_score": 0.0,
-   "sector_score": 1.02,
+   "sector_score": 1.6,
    "sources": 0,
    "reasons": [],
    "sector_reasons": [
     {
      "label": "Geopolitical tension",
-     "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5",
-     "src": "EnergyNow.com",
-     "time": "2026-11-30T21:00:31+00:00"
+     "title": "Gold is falling despite the US-Iran war: Why the safe-haven asset is losing its shine and will it rise again?",
+     "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTXhXNXI4cWJjOTNNUTE1ZXBVcTVtZDBGZjgxZVY2TkNRUWxwdnkwWExzOHZTQXliUWc2MmpBajJwWTViWGVBaXBQR3BMb0YyblJhOG03SmFta1h6NzRObWZLdklndmdNV1EyeG0yTFZDQks1aGZQSjlHTkZxdlRDVVVFcnkxUEM3dFJyeFA3M0RMS0xLb045S01fZ09OQV9GQkJfX2pPOWh4TW8ybGtpSUVmejZUYjJjMVBUbE1McGZTa1lOLThRMURoNldlZDFsb0NCQ3ZxdFUyUWJuaDhYR1BNbktiUXZjNkdpWEwyRWFmSmREMU1mTEVxTHNrZXJycTRWVG9JMWRZZWxDWU9kYjRCcnF1ckJ4cGhSd29kUl9pUnZSYkthZ2RsbUk0RzRaa2NkbkpGQkVDclFyVHhvM0hvaktGM1ZaTm02THRLX28xdm5HNEVXZ19FbFBxR1NBRXh3ekFhcXpEcnlvemF6THpkak1IbEdZb29Wd2N4UHdoRUg4dlYwOEpLZUFaWG9oZmNZM1FTeXFuNF9RcUxjQUNfV3psa0xJZHIzXy1PUEdic1JyX3daQVY4UHBWdngyc3RPU0JqSkcxQQ?oc=5",
+     "src": "Moneycontrol.com",
+     "time": "2026-12-02T07:57:14+00:00"
+    },
+    {
+     "label": "Defence orders / approvals",
+     "title": "Forge Auto International Secures ₹93.57 Lakh Defence Orders from Yantra India",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlpvMER0WjU1ZEJIc3RWWGlFanBMTzlGRmhYZi1UbHlMU1laSDBKNm1jTERfSVBjclVsNjhrTFZrT0U1WGdjS1hjZzltVHR4T1hRR1d6bHhwSWpoNWNJbURZVHZ5RDQ5dFA4aWFhTWI0czE0XzA4OVNrVkVya19BZlNya1NtdWhPWXJGaVF0Y1p1YmlFbUY4QlhLSU00VVpIWURBRHo1N0RidGdXRnBXYVNiRUoyc3QxMEpF?oc=5",
+     "src": "Machine Maker",
+     "time": "2026-12-02T07:00:13+00:00"
     }
    ],
-   "today_chg": 3.35,
-   "two_day_chg": 2.8,
-   "vol_ratio": 3.0,
-   "close": 5074.0,
-   "close_date": "2026-11-27",
+   "today_chg": 0.65,
+   "two_day_chg": 3.24,
+   "vol_ratio": 1.47,
+   "close": 5445.0,
+   "close_date": "2026-12-02",
    "layers": {
     "news": 0.0,
-    "sector": 1.02,
-    "technical": 1.4,
+    "sector": 1.6,
+    "technical": 2,
     "relative": 0.5,
-    "flow": 0.6,
-    "market": 0.4
+    "flow": 0.0,
+    "market": 0.0
    },
    "tech_notes": [
     "uptrend (above 20 and 50-day averages)",
-    "volume 3.0x average on a +3.3% day"
+    "20-day breakout on volume"
    ],
-   "agree": 5,
+   "agree": 3,
    "dir": "UP",
    "confidence": "Medium"
   },
   {
-   "sym": "JINDALSTEL",
-   "sector": "METALS",
-   "net": 3.08,
+   "sym": "BEL",
+   "sector": "DEFENCE",
+   "net": 3.5,
    "event_score": 0.0,
-   "sector_score": 1.15,
+   "sector_score": 1.6,
    "sources": 0,
    "reasons": [],
    "sector_reasons": [
     {
-     "label": "Steel import duties",
-     "title": "Anti-Dumping Duty Refund Allowed Without Challenging Original Assessment: Bombay HC",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONFRpWV9JX2VKczRLc0NvQVJHRzFhTkxEbFhZQ0JHdlJWNkgxaGkwdGFucGNfV1hGOHhBcm5rUWdfVzFlQmNRdy0tbmhXSTNxNm5xeUhIQXhTZHh1WDRZaHZYRzBUbWdJb2NIYTVUb2YwWVhmQ2QyVTFYRXNFQ29oM1c1dmpMT2x4VGRwU2thU3YtV21wT01fUC0xWXk3U0M2LUx6V3BCS1Y3NV9OWlowU3BnZDB6c082NWc?oc=5",
-     "src": "TaxGuru",
-     "time": "2026-11-30T06:18:23+00:00"
+     "label": "Geopolitical tension",
+     "title": "Gold is falling despite the US-Iran war: Why the safe-haven asset is losing its shine and will it rise again?",
+     "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTXhXNXI4cWJjOTNNUTE1ZXBVcTVtZDBGZjgxZVY2TkNRUWxwdnkwWExzOHZTQXliUWc2MmpBajJwWTViWGVBaXBQR3BMb0YyblJhOG03SmFta1h6NzRObWZLdklndmdNV1EyeG0yTFZDQks1aGZQSjlHTkZxdlRDVVVFcnkxUEM3dFJyeFA3M0RMS0xLb045S01fZ09OQV9GQkJfX2pPOWh4TW8ybGtpSUVmejZUYjJjMVBUbE1McGZTa1lOLThRMURoNldlZDFsb0NCQ3ZxdFUyUWJuaDhYR1BNbktiUXZjNkdpWEwyRWFmSmREMU1mTEVxTHNrZXJycTRWVG9JMWRZZWxDWU9kYjRCcnF1ckJ4cGhSd29kUl9pUnZSYkthZ2RsbUk0RzRaa2NkbkpGQkVDclFyVHhvM0hvaktGM1ZaTm02THRLX28xdm5HNEVXZ19FbFBxR1NBRXh3ekFhcXpEcnlvemF6THpkak1IbEdZb29Wd2N4UHdoRUg4dlYwOEpLZUFaWG9oZmNZM1FTeXFuNF9RcUxjQUNfV3psa0xJZHIzXy1PUEdic1JyX3daQVY4UHBWdngyc3RPU0JqSkcxQQ?oc=5",
+     "src": "Moneycontrol.com",
+     "time": "2026-12-02T07:57:14+00:00"
+    },
+    {
+     "label": "Defence orders / approvals",
+     "title": "Forge Auto International Secures ₹93.57 Lakh Defence Orders from Yantra India",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlpvMER0WjU1ZEJIc3RWWGlFanBMTzlGRmhYZi1UbHlMU1laSDBKNm1jTERfSVBjclVsNjhrTFZrT0U1WGdjS1hjZzltVHR4T1hRR1d6bHhwSWpoNWNJbURZVHZ5RDQ5dFA4aWFhTWI0czE0XzA4OVNrVkVya19BZlNya1NtdWhPWXJGaVF0Y1p1YmlFbUY4QlhLSU00VVpIWURBRHo1N0RidGdXRnBXYVNiRUoyc3QxMEpF?oc=5",
+     "src": "Machine Maker",
+     "time": "2026-12-02T07:00:13+00:00"
     }
    ],
-   "today_chg": 2.14,
-   "two_day_chg": 3.05,
-   "vol_ratio": 0.45,
-   "close": 1138.7,
-   "close_date": "2026-11-27",
+   "today_chg": -0.61,
+   "two_day_chg": 1.55,
+   "vol_ratio": 0.79,
+   "close": 417.0,
+   "close_date": "2026-12-02",
    "layers": {
     "news": 0.0,
-    "sector": 1.15,
-    "technical": 1.23,
-    "relative": 0.3,
+    "sector": 1.6,
+    "technical": 1.4,
+    "relative": 0.5,
     "flow": 0.0,
-    "market": 0.4
+    "market": 0.0
    },
    "tech_notes": [
     "uptrend (above 20 and 50-day averages)"
    ],
-   "agree": 4,
+   "agree": 3,
+   "dir": "UP",
+   "confidence": "Medium"
+  },
+  {
+   "sym": "DIXON",
+   "sector": null,
+   "net": 3.21,
+   "event_score": 1.76,
+   "sector_score": 0,
+   "sources": 1,
+   "reasons": [
+    {
+     "label": "Broker upgrade",
+     "title": "EMS stocks: JP Morgan upgrades Syrma SGS, Avalon; names Dixon, Amber top picks",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaktnQVFWbXoxOFRReUFMSjV1Y0JKdGlic2ZhNUVkTExYdGxMRnZtRURDcXVHbHJrZDE4MHNJOUYwbFNFNm5LU1hxbTBPM0h5cnhLc3VtSWdFOHNIVkg2Rk1rR0VwUkxuaWE3VXJJQ0ZSZDNvR2hUdko0cllNZi0zTUFIbWpLaDA2bG5zZXpEQmd5NkZMS3FsUzY3VVZBYkpFZHV2amxET0hBWExVZlhhMWlQeWJvZ1N3UVFPbldJVG1SbktTejc40gHHAUFVX3lxTE5qS2dBUVZtejE4VFF5QUxKNXVjQkp0aWJzZmE1RWRMTFh0bExGdm1FRENxdUdscmtkMTgwc0k5RjBsU0U2bktTWHFtME8zSHlyeEtzdW1JZ0U4c0hWSDZGTWtHRXBSTG5pYTdVcklDRlJkM29HaFR2SjRyWU1mLTNNQUhtaktoMDZsbnNlekRCZ3k2RkxLcWxTNjdVVkFiSkVkdXZqbERPSEFYTFVmWGExaVB5Ym9nU3dRUU9uV0lUbVJuS1N6Nzg?oc=5",
+     "src": "The Financial Express",
+     "time": "2026-12-02T07:31:20+00:00"
+    },
+    {
+     "label": "Regulatory approval",
+     "title": "Dixon Technologies (India) subsidiaries gets approval under PLI scheme",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2RTYlloLUVwYTIwdG9MZXZ3TGF2QWNPX0hQRUVEUGtDYU9Td1hlUnExOHg2dVVqUjdZNkE3SllYUjlJOHlKcEtwdnBGY0s0QTlRUFBZejc0WW1OUDIyak1kUzRRNXpYME5POFpneTFwT1NDemdjQkJpMkowMVlVTkpEbGpNcXg4RG9BNTRDNnRzd2w5SXZxLWwyemtBRmlQNmxhMF8taFZ2dw?oc=5",
+     "src": "Projects Today",
+     "time": "2026-12-02T03:49:42+00:00"
+    }
+   ],
+   "sector_reasons": [],
+   "today_chg": -1.07,
+   "two_day_chg": 0.84,
+   "vol_ratio": 0.44,
+   "close": 13158.0,
+   "close_date": "2026-12-02",
+   "layers": {
+    "news": 1.76,
+    "sector": 0,
+    "technical": 1.08,
+    "relative": 0.37,
+    "flow": 0.0,
+    "market": 0.0
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)"
+   ],
+   "agree": 3,
    "dir": "UP",
    "confidence": "Medium"
   }
  ],
  "picks_down": [
   {
-   "sym": "ASHOKLEY",
+   "sym": "BAJAJ-AUTO",
    "sector": "AUTO",
-   "net": -3.7,
-   "event_score": 0.0,
+   "net": -3.92,
+   "event_score": -0.42,
    "sector_score": -1.6,
    "sources": 0,
-   "reasons": [],
+   "reasons": [
+    {
+     "label": "Weak demand",
+     "title": "Bajaj Auto November Sales Remain Flat As Domestic Demand Declines",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnFqNHktamFvSGtLQ1pWbFBoZE12VDVyTHlodmU2WE41MzRJQnJ6cmtxWkFleWFqdlVjUm1odEJwcVBfLW9UaUR2SFJ3a3ZGUWhMM3F4d0lMRVVtVE5rY0tPOEhpZ2VUemJmbVpkX01SWC1TWDJkX2NnOVl3eE5BWkZfYWpiRWRxMHZTUjA0VUhVRHQzeXgybA?oc=5",
+     "src": "ACKO Drive",
+     "time": "2026-12-01T19:50:01+00:00"
+    }
+   ],
    "sector_reasons": [
     {
      "label": "RBI rate hike",
-     "title": "RBI likely to hike repo rate by 25 bps in December: Report",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0VJR0l3Q0VleW42eUNjNFBqOTV2ekVtUWFRMlFZQVNCdjl5aEJTMHNMZ0tCR2FkVkhVRDVrTjJEQ1FwRXhoTFYybUVZaGxZa1ZHMGd0ZzhLV1k1SGxXVlZqNDJhb1pOVWtTSlUzRXBCaWpDUThiUkxxNXhXbjJudVVBcDk5TXRwU1JiYlFUT1JJSHoya1U4NGhoZ190dFhWVFV1cnoxTk1Ock5YMVFOX29Jb1Q?oc=5",
-     "src": "The Hawk",
-     "time": "2026-11-30T09:33:46+00:00"
+     "title": "RBI Repo Rate Hike on the Cards: What it Means for Real Estate Sector?",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUpRTi0xWmVGRXZZanpXQ3ZYYlFjMTViTF9NUFEwZDFwYVpMY2EtanE4M0lxQmFIWUxwVTZveVpEZENrbUlnMjd0RlNSMlUweU1MdXlISTJ1NTNpQ1VEUEw0dzhpdjI3bDdoUWlmLXppSzgyWlQ3N3ZpbUJ6NDZoZkIwX0NIcG5rZXpwOGliQXZ4X0RqMGIxSHdkTEVoaks0a3NtMk9jSXVFdzNJNFVsVDE2WFJqcjIyeFluOQ?oc=5",
+     "src": "Realty Plus Magazine",
+     "time": "2026-12-02T02:11:25+00:00"
     },
     {
      "label": "Weak monsoon",
-     "title": "India Faces Drought-Like Conditions as Water Levels Fall",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkpUckZka2VLeFo0YV9jZGNtMGhsbkFFNUwxaWNfY2RPREZHeUJWZWpiOWtqSzYzQ051LVhUc3U1MzRURWxuRU8wOFJwdzQzM0Jya25VTUlsS3JkbnAtMFJjMGxFdG5IemVWQkVXVHNwMURTR0EwdXJoak1YLUdJbEF6bVI0Y3R5dXdzS2txOTBOaXpjeUNkZkhsSzI0d1ljbTBiVVFldWVZWnVfZEFYaWpWNTZ0TGxQTWVPeElZQ0hIaUVS?oc=5",
-     "src": "Dainik Jagran MP CG",
-     "time": "2026-11-30T09:10:16+00:00"
+     "title": "Drought-hit Maharashtra bans drinking water use for construction, car washes",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1BCbzloVmtxSVpUdXE0THRTZFl3b2puN1lKVDlTUFlRWXpTajhsczBxWl9SOEN2RG0wQ2NlVG1GZTNKNUlON21zY01nbnUwRTdXWmFkMzFPdDhacXQ3NkVGR2J1enBRZjRQY2lMdzhtbTNBREV1dXlZbDRPbllHV2d2REcxbDA4S1RjNTZsUU51TENGMExRVFpPY01Ub2Z1MDVUa1RnVHVMQ2dZSi1meHR30gG4AUFVX3lxTFBCYW1VRjM3RUhnTFVaSzlLeE4zbXhPcHQ1MkxKTjlYSFp0RnVGY3lQX0w4YnFwWU5femFhSmNrWll2N2JhV3J6VEF1UUlsanBfODRfNTY2M3FjTzFCdDlXRThaR1dILVNTbGV6cHlnRlpkRWxUamhYUVdPNS1pYjBId282T1dOMmJETWxfNGdDS3Q5cC1xTXJHRzl1OUhnODlvX21MR3BiVjJ6ckhMenpUb0M3RzRtNlk?oc=5",
+     "src": "The Indian Express",
+     "time": "2026-12-01T06:44:31+00:00"
     }
    ],
-   "today_chg": -3.03,
-   "two_day_chg": -4.16,
-   "vol_ratio": 1.53,
-   "close": 151.42,
-   "close_date": "2026-11-27",
+   "today_chg": -0.13,
+   "two_day_chg": -3.12,
+   "vol_ratio": 0.75,
+   "close": 10221.0,
+   "close_date": "2026-12-02",
    "layers": {
-    "news": 0.0,
+    "news": -0.42,
     "sector": -1.6,
     "technical": -1.4,
     "relative": -0.5,
-    "flow": -0.6,
-    "market": 0.4
+    "flow": 0.0,
+    "market": 0.0
    },
    "tech_notes": [
-    "downtrend (below 20 and 50-day averages)",
-    "volume 1.5x average on a -3.0% day"
+    "downtrend (below 20 and 50-day averages)"
    ],
    "agree": 4,
    "dir": "DOWN",
    "confidence": "Medium"
   },
   {
-   "sym": "BAJAJ-AUTO",
-   "sector": "AUTO",
-   "net": -3.1,
+   "sym": "MPHASIS",
+   "sector": "IT",
+   "net": -2.8,
    "event_score": 0.0,
-   "sector_score": -1.6,
+   "sector_score": -0.9,
    "sources": 0,
    "reasons": [],
    "sector_reasons": [
     {
-     "label": "RBI rate hike",
-     "title": "RBI likely to hike repo rate by 25 bps in December: Report",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0VJR0l3Q0VleW42eUNjNFBqOTV2ekVtUWFRMlFZQVNCdjl5aEJTMHNMZ0tCR2FkVkhVRDVrTjJEQ1FwRXhoTFYybUVZaGxZa1ZHMGd0ZzhLV1k1SGxXVlZqNDJhb1pOVWtTSlUzRXBCaWpDUThiUkxxNXhXbjJudVVBcDk5TXRwU1JiYlFUT1JJSHoya1U4NGhoZ190dFhWVFV1cnoxTk1Ock5YMVFOX29Jb1Q?oc=5",
-     "src": "The Hawk",
-     "time": "2026-11-30T09:33:46+00:00"
+     "label": "Fed tightening / yields up",
+     "title": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHlZaWk0Sjg4ZFVLcGxWZkJFSWVaZjh2ZGxId2o5TkNaY3VUdFJsYUprVjdsdHlGYWszWDY0UVlqMHp4MVB2aEZUbS1rcUNZbUdvM25laWNpTW9XXzdCX2J3WlR5aGFJTWN5ZWFLWmgwUzM3NnpTRFp3Q2hPWjFodEk2dkN5dXlMbHBldV9CMFpMdllfZ0xQT2twcVJGVUo3V2ZGcWp2WFJWbTV6ODBVQ1ZEbU9tSlozVVh6cUdPZF92dzgzT2hPNGJRWjk?oc=5",
+     "src": "Investing.com India",
+     "time": "2026-12-02T02:55:03+00:00"
     },
     {
-     "label": "Weak monsoon",
-     "title": "India Faces Drought-Like Conditions as Water Levels Fall",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkpUckZka2VLeFo0YV9jZGNtMGhsbkFFNUwxaWNfY2RPREZHeUJWZWpiOWtqSzYzQ051LVhUc3U1MzRURWxuRU8wOFJwdzQzM0Jya25VTUlsS3JkbnAtMFJjMGxFdG5IemVWQkVXVHNwMURTR0EwdXJoak1YLUdJbEF6bVI0Y3R5dXdzS2txOTBOaXpjeUNkZkhsSzI0d1ljbTBiVVFldWVZWnVfZEFYaWpWNTZ0TGxQTWVPeElZQ0hIaUVS?oc=5",
-     "src": "Dainik Jagran MP CG",
-     "time": "2026-11-30T09:10:16+00:00"
+     "label": "Rupee strengthening",
+     "title": "USD vs INR: Rupee rallies nearly 3% in November; Why is Indian currency outperforming Asian peers?",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUE43Ni0tTXA0ajg5MVR0VzROSUVEbGM5bXZqWXFzQmY0cG5DbXdxSEZmcmtoWnBBQ0NKQmRYTU1uUnF5OExzZTNabGo2anBlX2w1Qy02U0hQU1p5blRVeU0yUXRVQ28ycVNhY2ZGM3dZQkVpQnJuWUhHSTJONHZxNGQ0MmhCX2JzU21ZLU4tX2lERk9BZjFieVFDTnVROTRoMUszRDJpeFZlRlItVEhIRTIyM1VrUVRkQi1iSENhdUMyYldDUl9WTERRd3d4aHNuZFFpVXZfRDA?oc=5",
+     "src": "Zee Business",
+     "time": "2026-11-30T11:02:19+00:00"
     }
    ],
-   "today_chg": -3.36,
-   "two_day_chg": -3.52,
-   "vol_ratio": 1.19,
-   "close": 10485.0,
-   "close_date": "2026-11-27",
+   "today_chg": -2.29,
+   "two_day_chg": -1.33,
+   "vol_ratio": 0.45,
+   "close": 2411.6,
+   "close_date": "2026-12-02",
    "layers": {
     "news": 0.0,
-    "sector": -1.6,
+    "sector": -0.9,
     "technical": -1.4,
     "relative": -0.5,
     "flow": 0.0,
-    "market": 0.4
+    "market": 0.0
    },
    "tech_notes": [
     "downtrend (below 20 and 50-day averages)"
@@ -208,63 +234,60 @@
    "confidence": "Medium"
   },
   {
-   "sym": "SWIGGY",
-   "sector": "NEWAGE",
-   "net": -2.74,
-   "event_score": -0.72,
-   "sector_score": -0.9,
+   "sym": "TVSMOTOR",
+   "sector": "AUTO",
+   "net": -2.7,
+   "event_score": 0.0,
+   "sector_score": -1.6,
    "sources": 0,
-   "reasons": [
-    {
-     "label": "USFDA / plant issue",
-     "title": "'Hanuman Ansh' actor Shobhinaw Satyaa reveals his $1,100 fee, recalls working as a Swiggy delivery partner",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSk8yLTVnLUctQVR4WmEwNjFHQU5ncTBJUFE5aGdYYVprYzNyM0RJcVlGWk1GUGx0OU1scUtfeWwteUNBY0FmNWpzclVwaE4xTHdld3RyLW80YXNlZ2dWU1R5YXVTR2kwZDk5ZDhrMzBJSGJRbUQwelAwM0Z3RF94OXNvSy1hSUxLSzM0dUtzNzd4VTJBTW5WTVNpclBSTEdtSnNVc1o2N0JHV1VYelQ1d20wRW9tYWFtS2FVLWlRNVgzYkREaDhRakRR?oc=5",
-     "src": "India Weekly",
-     "time": "2026-11-30T19:11:02+00:00"
-    }
-   ],
+   "reasons": [],
    "sector_reasons": [
     {
-     "label": "Fed tightening / yields up",
-     "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
-     "src": "Forbes",
-     "time": "2026-11-30T18:31:35+00:00"
+     "label": "RBI rate hike",
+     "title": "RBI Repo Rate Hike on the Cards: What it Means for Real Estate Sector?",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUpRTi0xWmVGRXZZanpXQ3ZYYlFjMTViTF9NUFEwZDFwYVpMY2EtanE4M0lxQmFIWUxwVTZveVpEZENrbUlnMjd0RlNSMlUweU1MdXlISTJ1NTNpQ1VEUEw0dzhpdjI3bDdoUWlmLXppSzgyWlQ3N3ZpbUJ6NDZoZkIwX0NIcG5rZXpwOGliQXZ4X0RqMGIxSHdkTEVoaks0a3NtMk9jSXVFdzNJNFVsVDE2WFJqcjIyeFluOQ?oc=5",
+     "src": "Realty Plus Magazine",
+     "time": "2026-12-02T02:11:25+00:00"
+    },
+    {
+     "label": "Weak monsoon",
+     "title": "Drought-hit Maharashtra bans drinking water use for construction, car washes",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1BCbzloVmtxSVpUdXE0THRTZFl3b2puN1lKVDlTUFlRWXpTajhsczBxWl9SOEN2RG0wQ2NlVG1GZTNKNUlON21zY01nbnUwRTdXWmFkMzFPdDhacXQ3NkVGR2J1enBRZjRQY2lMdzhtbTNBREV1dXlZbDRPbllHV2d2REcxbDA4S1RjNTZsUU51TENGMExRVFpPY01Ub2Z1MDVUa1RnVHVMQ2dZSi1meHR30gG4AUFVX3lxTFBCYW1VRjM3RUhnTFVaSzlLeE4zbXhPcHQ1MkxKTjlYSFp0RnVGY3lQX0w4YnFwWU5femFhSmNrWll2N2JhV3J6VEF1UUlsanBfODRfNTY2M3FjTzFCdDlXRThaR1dILVNTbGV6cHlnRlpkRWxUamhYUVdPNS1pYjBId282T1dOMmJETWxfNGdDS3Q5cC1xTXJHRzl1OUhnODlvX21MR3BiVjJ6ckhMenpUb0M3RzRtNlk?oc=5",
+     "src": "The Indian Express",
+     "time": "2026-12-01T06:44:31+00:00"
     }
    ],
-   "today_chg": -1.6,
-   "two_day_chg": 1.65,
-   "vol_ratio": 0.58,
-   "close": 180.0,
-   "close_date": "2026-11-27",
+   "today_chg": 0.8,
+   "two_day_chg": -4.51,
+   "vol_ratio": 1.2,
+   "close": 4406.0,
+   "close_date": "2026-12-02",
    "layers": {
-    "news": -0.72,
-    "sector": -0.9,
-    "technical": -1.16,
-    "relative": -0.36,
+    "news": 0.0,
+    "sector": -1.6,
+    "technical": -0.6,
+    "relative": -0.5,
     "flow": 0.0,
-    "market": 0.4
+    "market": 0.0
    },
-   "tech_notes": [
-    "downtrend (below 20 and 50-day averages)"
-   ],
-   "agree": 4,
+   "tech_notes": [],
+   "agree": 3,
    "dir": "DOWN",
    "confidence": "Medium"
   }
  ],
  "stats": {
   "all": {
-   "total": 110,
-   "hits": 54
+   "total": 122,
+   "hits": 60
   },
   "up": {
-   "total": 57,
-   "hits": 33
+   "total": 63,
+   "hits": 37
   },
   "down": {
-   "total": 53,
-   "hits": 21
+   "total": 59,
+   "hits": 23
   },
   "tiers": {
    "High": {
@@ -272,12 +295,12 @@
     "hits": 6
    },
    "Medium": {
-    "total": 54,
-    "hits": 24
+    "total": 64,
+    "hits": 29
    },
    "Low": {
-    "total": 40,
-    "hits": 21
+    "total": 42,
+    "hits": 22
    },
    "Weak signal": {
     "total": 9,
@@ -287,88 +310,190 @@
  },
  "recent": [
   {
+   "date": "2026-12-02",
+   "sym": "TVSMOTOR",
+   "dir": "DOWN",
+   "net": -2.7,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "MPHASIS",
+   "dir": "DOWN",
+   "net": -2.8,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "BAJAJ-AUTO",
+   "dir": "DOWN",
+   "net": -3.92,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "DIXON",
+   "dir": "UP",
+   "net": 3.21,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "BEL",
+   "dir": "UP",
+   "net": 3.5,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-02",
+   "sym": "HAL",
+   "dir": "UP",
+   "net": 4.1,
+   "confidence": "Medium"
+  },
+  {
    "date": "2026-12-01",
    "sym": "SWIGGY",
    "dir": "DOWN",
    "net": -2.74,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-02",
+    "chg": 0.33,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-01",
    "sym": "BAJAJ-AUTO",
    "dir": "DOWN",
    "net": -3.1,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-02",
+    "chg": -0.13,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-01",
    "sym": "ASHOKLEY",
    "dir": "DOWN",
    "net": -3.7,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-02",
+    "chg": 2.19,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-01",
    "sym": "JINDALSTEL",
    "dir": "UP",
    "net": 3.08,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-02",
+    "chg": -1.2,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-01",
    "sym": "HAL",
    "dir": "UP",
    "net": 3.92,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-02",
+    "chg": 0.65,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-01",
    "sym": "BEL",
    "dir": "UP",
    "net": 4.22,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-02",
+    "chg": -0.61,
+    "hit": false
+   }
   },
   {
    "date": "2026-11-27",
    "sym": "PAYTM",
    "dir": "DOWN",
    "net": -2.4,
-   "confidence": "Low"
+   "confidence": "Low",
+   "result": {
+    "next_date": "2026-11-30",
+    "chg": 5.56,
+    "hit": false
+   }
   },
   {
    "date": "2026-11-27",
    "sym": "SWIGGY",
    "dir": "DOWN",
    "net": -2.4,
-   "confidence": "Low"
+   "confidence": "Low",
+   "result": {
+    "next_date": "2026-11-30",
+    "chg": -0.81,
+    "hit": true
+   }
   },
   {
    "date": "2026-11-27",
    "sym": "INFY",
    "dir": "DOWN",
    "net": -3.59,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-11-30",
+    "chg": 2.88,
+    "hit": false
+   }
   },
   {
    "date": "2026-11-27",
    "sym": "LUPIN",
    "dir": "UP",
    "net": 3.13,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-11-30",
+    "chg": 4.71,
+    "hit": true
+   }
   },
   {
    "date": "2026-11-27",
    "sym": "HAL",
    "dir": "UP",
    "net": 3.27,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-11-30",
+    "chg": 3.95,
+    "hit": true
+   }
   },
   {
    "date": "2026-11-27",
    "sym": "CIPLA",
    "dir": "UP",
    "net": 3.96,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-11-30",
+    "chg": 1.07,
+    "hit": true
+   }
   },
   {
    "date": "2026-11-26",
@@ -393,90 +518,17 @@
     "chg": -3.03,
     "hit": true
    }
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "BAJAJ-AUTO",
-   "dir": "DOWN",
-   "net": -2.35,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-11-27",
-    "chg": -3.36,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "PERSISTENT",
-   "dir": "UP",
-   "net": 1.98,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-11-27",
-    "chg": 1.94,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "JINDALSTEL",
-   "dir": "UP",
-   "net": 2.06,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-11-27",
-    "chg": 2.14,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "sym": "LT",
-   "dir": "UP",
-   "net": 2.41,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-11-27",
-    "chg": -0.57,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "sym": "ASHOKLEY",
-   "dir": "DOWN",
-   "net": -1.98,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-11-26",
-    "chg": -1.17,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "sym": "INFY",
-   "dir": "DOWN",
-   "net": -2.05,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-11-26",
-    "chg": 4.69,
-    "hit": false
-   }
   }
  ],
  "scanned": 111,
- "market_regime": 1,
+ "market_regime": 0,
  "sector_effects": {
-  "DEFENCE": 1.28,
-  "IT": -2.0,
+  "IT": -1.12,
   "NEWAGE": -1.12,
-  "PHARMA": -0.96,
+  "DEFENCE": 2.0,
+  "METALS": 1.44,
   "REALTY": -1.44,
   "AUTO": -2.0,
-  "METALS": 1.44,
-  "FMCG": -0.91
+  "FMCG": -0.7
  }
 }

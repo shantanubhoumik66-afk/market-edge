@@ -1583,83 +1583,185 @@
   "sym": "CIPLA",
   "dir": "UP",
   "net": 3.96,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-11-30",
+   "chg": 1.07,
+   "hit": true
+  }
  },
  {
   "date": "2026-11-27",
   "sym": "HAL",
   "dir": "UP",
   "net": 3.27,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-11-30",
+   "chg": 3.95,
+   "hit": true
+  }
  },
  {
   "date": "2026-11-27",
   "sym": "LUPIN",
   "dir": "UP",
   "net": 3.13,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-11-30",
+   "chg": 4.71,
+   "hit": true
+  }
  },
  {
   "date": "2026-11-27",
   "sym": "INFY",
   "dir": "DOWN",
   "net": -3.59,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-11-30",
+   "chg": 2.88,
+   "hit": false
+  }
  },
  {
   "date": "2026-11-27",
   "sym": "SWIGGY",
   "dir": "DOWN",
   "net": -2.4,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-11-30",
+   "chg": -0.81,
+   "hit": true
+  }
  },
  {
   "date": "2026-11-27",
   "sym": "PAYTM",
   "dir": "DOWN",
   "net": -2.4,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-11-30",
+   "chg": 5.56,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-01",
   "sym": "BEL",
   "dir": "UP",
   "net": 4.22,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-02",
+   "chg": -0.61,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-01",
   "sym": "HAL",
   "dir": "UP",
   "net": 3.92,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-02",
+   "chg": 0.65,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-01",
   "sym": "JINDALSTEL",
   "dir": "UP",
   "net": 3.08,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-02",
+   "chg": -1.2,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-01",
   "sym": "ASHOKLEY",
   "dir": "DOWN",
   "net": -3.7,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-02",
+   "chg": 2.19,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-01",
   "sym": "BAJAJ-AUTO",
   "dir": "DOWN",
   "net": -3.1,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-02",
+   "chg": -0.13,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-01",
   "sym": "SWIGGY",
   "dir": "DOWN",
   "net": -2.74,
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-02",
+   "chg": 0.33,
+   "hit": false
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 4.1,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "BEL",
+  "dir": "UP",
+  "net": 3.5,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "DIXON",
+  "dir": "UP",
+  "net": 3.21,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "BAJAJ-AUTO",
+  "dir": "DOWN",
+  "net": -3.92,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "MPHASIS",
+  "dir": "DOWN",
+  "net": -2.8,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-02",
+  "sym": "TVSMOTOR",
+  "dir": "DOWN",
+  "net": -2.7,
   "confidence": "Medium"
  }
 ]
