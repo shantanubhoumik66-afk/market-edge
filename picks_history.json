@@ -1727,41 +1727,113 @@
   "sym": "HAL",
   "dir": "UP",
   "net": 4.1,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-03",
+   "chg": 0.18,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-02",
   "sym": "BEL",
   "dir": "UP",
   "net": 3.5,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-03",
+   "chg": 1.6,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-02",
   "sym": "DIXON",
   "dir": "UP",
   "net": 3.21,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-03",
+   "chg": 0.1,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-02",
   "sym": "BAJAJ-AUTO",
   "dir": "DOWN",
   "net": -3.92,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-03",
+   "chg": -1.19,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-02",
   "sym": "MPHASIS",
   "dir": "DOWN",
   "net": -2.8,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-03",
+   "chg": -1.84,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-02",
   "sym": "TVSMOTOR",
   "dir": "DOWN",
   "net": -2.7,
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-03",
+   "chg": -0.92,
+   "hit": true
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "sym": "BEL",
+  "dir": "UP",
+  "net": 4.7,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-03",
+  "sym": "MAZDOCK",
+  "dir": "UP",
+  "net": 4.1,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-03",
+  "sym": "CIPLA",
+  "dir": "UP",
+  "net": 3.47,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-03",
+  "sym": "BAJAJ-AUTO",
+  "dir": "DOWN",
+  "net": -3.33,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-03",
+  "sym": "HEROMOTOCO",
+  "dir": "DOWN",
+  "net": -2.91,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-03",
+  "sym": "ASHOKLEY",
+  "dir": "DOWN",
+  "net": -2.62,
   "confidence": "Medium"
  }
 ]
