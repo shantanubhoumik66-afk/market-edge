@@ -1835,5 +1835,47 @@
   "dir": "DOWN",
   "net": -2.62,
   "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-05",
+  "sym": "BEL",
+  "dir": "UP",
+  "net": 4.7,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-05",
+  "sym": "MAZDOCK",
+  "dir": "UP",
+  "net": 4.1,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-05",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 3.1,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-05",
+  "sym": "BAJAJ-AUTO",
+  "dir": "DOWN",
+  "net": -3.05,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-05",
+  "sym": "MPHASIS",
+  "dir": "DOWN",
+  "net": -2.95,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-05",
+  "sym": "HEROMOTOCO",
+  "dir": "DOWN",
+  "net": -2.69,
+  "confidence": "Medium"
  }
 ]
