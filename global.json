@@ -1,42 +1,37 @@
 {
- "generated": "2026-12-04T18:54:17.182744+00:00",
+ "generated": "2026-12-05T01:41:21.414497+00:00",
  "bias": {
-  "score": -5.18,
+  "score": -9.48,
   "label": "Risk-off for India",
   "sectors": [
    {
-    "sector": "DEFENCE",
-    "score": 5.46,
-    "stocks": "HAL, BEL"
-   },
-   {
     "sector": "NEWAGE",
-    "score": -2.35,
+    "score": -6.15,
     "stocks": "Zomato, Paytm, Nykaa"
    },
    {
+    "sector": "DEFENCE",
+    "score": 4.06,
+    "stocks": "HAL, BEL"
+   },
+   {
+    "sector": "IT",
+    "score": -3.75,
+    "stocks": "TCS, Infosys, Wipro"
+   },
+   {
     "sector": "OMC",
-    "score": -2.13,
+    "score": -2.35,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -2.13,
+    "score": -2.35,
     "stocks": "IndiGo"
    },
    {
-    "sector": "IT",
-    "score": -1.55,
-    "stocks": "TCS, Infosys, Wipro"
-   },
-   {
-    "sector": "PAINT",
-    "score": 1.2,
-    "stocks": "Asian Paints"
-   },
-   {
     "sector": "UPSTREAM",
-    "score": 1.18,
+    "score": 1.68,
     "stocks": "ONGC, Oil India"
    }
   ]
@@ -45,10 +40,38 @@
   {
    "region": "US",
    "flag": "🇺🇸",
+   "title": "Fed rate hike seen next week, with two on tap in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+   "src": "Reuters",
+   "time": "2026-12-04T22:55:51+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "Reuters"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
    "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
    "src": "Bloomberg.com",
-   "time": "2026-12-04T15:36:52+00:00",
+   "time": "2026-12-04T20:49:58+00:00",
    "level": "High",
    "score": 1.6,
    "label": "US rates / yields rising",
@@ -73,38 +96,10 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-   "src": "WSJ",
-   "time": "2026-12-04T15:13:47+00:00",
-   "level": "High",
-   "score": 1.6,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "WSJ"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
    "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
    "src": "WSJ",
-   "time": "2026-12-04T14:14:00+00:00",
+   "time": "2026-12-04T19:45:00+00:00",
    "level": "High",
    "score": 1.6,
    "label": "US rates easing",
@@ -134,12 +129,96 @@
   {
    "region": "US",
    "flag": "🇺🇸",
+   "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that?",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbjRMaG1pRGlncUVzekRpWkNJMGdORi1BSEdvYTRoX2FFM3J3b2lJUTdBNzc5X3JnZHdneGFmYmdGS3psaktCc0I5SG9zOUxnNUItbHVScGhaMlVkRE9iWHhCLVN2SGJTeEVjdDNWc1Q4ZmIzUmpwalFFS0RKd0pMeUlaRFVDQkt3dUVhQmlpYk56b2hTRHFqX05vdVdqUFMzR202RG5SWXFBSWRCZFNTVWZlR1phUnd2Mkl1bS16cXhvbC1ZUEU5cFNfTQ?oc=5",
+   "src": "MarketWatch",
+   "time": "2026-12-04T16:14:00+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "MarketWatch"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Jobs report November impact on Fed Interest Rate hike: What does unexpected payrolls slash mean for US Fed",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSWdPUjRPckVZNkgtaVFOdU95Z3RQN1Rxb2VQYUNaWXdSWXdvaVdESzZObTNzNHU5dG5acDI1d3BlNXdCaUtGQ2I0ZWpNYlRBQmhmODd0V0JKek9nMEFHRllKYWJ6OVFtWHdnNjIwSlFpc2d3SllsazNmalc2MUZyLVJXaXp5Z1NYa0xGek96UldTOG0tMW9ObzlJV1hRdVc4MVJ3LTJjYnlpd2N1Z05FQTdxTFRWUlFtNVdRTEs1VUJoaDZxbGRLMFFSUjQxaWdNeG1rUmRHSmJGUGRNMWxWYmRoRlotQTdrNWl2bnFJVVBvczg4QVBRUGVIZkhNZ2Y2ZjJ4cjBGLTVSa1dDSkxzR0cyZ3lvMGlCZmZIT1B4ZjDSAaYCQVVfeXFMUDByQ0w1ZUNId2lfeERmQ0lHQmlOelNCd01xYng5UXNKQ0VyUFlVYnFJOUJpSnc5X1lxWHVwcVJpWjdkdU9wdzlULUpmT0IzQmVIRTVBaTZOcDVQbDY3UW9Meml2SS1mWmk4RlRCeE00dTZzb3JtMEJvdk1ONlM0cWtKQ2tCUkJMWWlDLVd5bE1JNW1DZ3prYW5RNkpRQ0NOY2lpZlVPMGRFRHlfSzVIV0NJUU52Wl90S3laQkRrRWxWTFZ6cG1HazBOSjdmQmJRVmNRb0MzRjRwRm5ORmlWZldqeFZkRDNsY2FYUUFIeDJHM2lZWTBLQVdSUmhhVVFjT1BVc0huOWtPRmo2MGtIckxIcThHRWhzRUtMUFUxa3Nlck8wZnN3?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-04T15:40:41+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Nasdaq plunges 550 pts, S&P falls 1% as AI stocks erase Wall St's gains for the week",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbzNaVklSU3lEVUpBWFZ0WTFUQWNaQ3ppYU4yWkE4bnpjVUItRDByX2FFbE1LT3RJWmtCU0RIUzhlZkxtQmpWc3YyTFNjUW14UFRIalA5YjBRSW55eFRFMVZ4eFVhenJSSFFULWthNUw0M0NfVkxLcHVsdVdBQ3BMSmxSR2RPanlwc1ZnM1Nud25XakFZV2I4cDl0QnpWcE1oTDZLc3E1NzNfeVhLTWR5cUp1WEpzbXZmX0JtamtMSVhMT2prWHRvU2ExTGVWU0ZuVnVKMUpVR2hPdWpFWjRqUUdyVW5FamMyVUZQTHA5SmhUS3Q1bFNqMjFoY2lNVm_SAYQCQVVfeXFMUGQ3N1NxNWpjUWZRdlphNXdraWZuYVAydmxqMVdsX1RrNFJwVzNyS2VYNi1wTndkblJ3anNvaVRRaTEzTHJwRUhqWUItNmdnZXQweURQVFdzek1IeUNqcGQ2Rml1SnZjdC16X201RkVtMWIyYUtEUTUxajhsaE5WbkwwTzA3TjVwNXBTQ0hDQnZFQzJtY1JkLU9MT1pDRkNoUURoTlZnZzRCc1ZtU184U2xrSU5uQlJIaUtScUtjdUFTWllwenNmYVYtWHYtQW5GNTlNX2xZSVhYMjV1NGpKY0NIXzFpOEJzSk8xdl9kV09WMDBCWGZXZXZMU0hkSlRWRHFiYUs?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-04T21:13:20+00:00",
+   "level": "Medium",
+   "score": 1.5,
+   "label": "Global equity selloff",
+   "why": "Global risk-off usually pulls the Nifty lower the next session.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
    "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
    "src": "Bloomberg.com",
-   "time": "2026-12-04T10:27:37+00:00",
+   "time": "2026-12-05T00:08:03+00:00",
    "level": "Medium",
-   "score": 1.5,
+   "score": 1.2,
    "label": "Global equity selloff",
    "why": "Global risk-off usually pulls the Nifty lower the next session.",
    "confirmed_by": 1,
@@ -167,7 +246,7 @@
    "src": "Reuters",
    "time": "2026-12-04T12:22:02+00:00",
    "level": "Medium",
-   "score": 1.4,
+   "score": 1.12,
    "label": "Middle East conflict",
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
@@ -193,44 +272,6 @@
     {
      "sector": "UPSTREAM",
      "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Oil Prices Today: Brent Crude Steady At $93 After Fall As Iran Tensions Offset Global Supply Glut",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3E4OHg2eTJWRDhvRWllZ0lvZlNDcEZmT043UU15dHVEWUg0azdPd01jRzV2RTlJaDJxOWZRc0huQVAxdlhxRW9YbTk1TmZZY1FWSnRUR19yNjZsdGJ6WncxZ2N4T3RHRmk1VEVENHJxVndaQXozM21MdW9Ea1JxNzMxcXVoakQySEFTZ0hBUkZDbkNZcURVcng0WThvZ04xQUtnaGl6blJna0I3bFA4aHZZNExDYXh6R3JDOEduMWRtTDd0c3k5ZThYU1gxMWxNS0pOVExn0gHeAUFVX3lxTE1VbW9BdHFTMl9vZmVTX1JPSC1naE80ZjlXeVpIV1ZOODFUZ1NmQlc3RDktYy1FWUZfS0owdnFUaTROcy15WHBUeW9qTlo2RUJibFpXX3FfMHRiWXBFN1BBRmtQRFVQWFEwaVRNWjVwd0phREdQM25kU3ZCWlFFYlIzTjdNQmVCVTR5M1dHSUQzTWd3VlFITmlZT2t0V3Y0NW5NN2pUZlotMHY1djhqT05tRmtFRlBYOXNsSmloZ3dHc2cwTldKYkZvNy1JaHhjamk2ajZJNlpkamRBaXNzQQ?oc=5",
-   "src": "NDTV Profit",
-   "time": "2026-12-04T01:40:54+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Crude oil falling",
-   "why": "Cheaper crude helps OMCs, paints and airlines and eases India's import bill.",
-   "confirmed_by": 1,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": 1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "PAINT",
-     "dir": 1,
-     "stocks": "Asian Paints"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": 1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": -1,
      "stocks": "ONGC, Oil India"
     }
    ]
@@ -312,44 +353,6 @@
    ]
   },
   {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
-   "src": "Reuters",
-   "time": "2026-12-03T20:39:48+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "Reuters"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
    "region": "Russia",
    "flag": "🇷🇺",
    "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
@@ -375,12 +378,102 @@
  ],
  "videos": [
   {
-   "id": "1c3cuFFtNP0",
-   "title": "RBI MPC Decision LIVE: Repo Rate Decision, GDP & Inflation Outlook In Focus | Sanjay Malhotra | N18L",
+   "id": "kH1uRF1AXxo",
+   "title": "JSW Combat Launched In India | Sajjan Jindal | Parth Jindal | Exclusive | LIVE | CNBC TV18",
    "channel": "CNBC-TV18",
-   "published": "2026-12-04T18:42:52+00:00",
-   "thumb": "https://i.ytimg.com/vi/1c3cuFFtNP0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=1c3cuFFtNP0",
+   "published": "2026-12-05T00:20:42+00:00",
+   "thumb": "https://i.ytimg.com/vi/kH1uRF1AXxo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=kH1uRF1AXxo",
+   "business": true
+  },
+  {
+   "id": "AIUgV1r6siI",
+   "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-05T00:09:33+00:00",
+   "thumb": "https://i.ytimg.com/vi/AIUgV1r6siI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=AIUgV1r6siI",
+   "business": true
+  },
+  {
+   "id": "FcrgUlc5URM",
+   "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-05T00:05:19+00:00",
+   "thumb": "https://i.ytimg.com/vi/FcrgUlc5URM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=FcrgUlc5URM",
+   "business": true
+  },
+  {
+   "id": "Kq6XmI4w7L4",
+   "title": "Hugging Face CEO: Three AI Labs Each Have as Much Compute as China",
+   "channel": "Yahoo Finance",
+   "published": "2026-12-05T00:01:21+00:00",
+   "thumb": "https://i.ytimg.com/vi/Kq6XmI4w7L4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Kq6XmI4w7L4",
+   "business": true
+  },
+  {
+   "id": "RnDb2P5EM0Q",
+   "title": "Ukraine allies agree steps against Russian ’shadow fleet’ | BBC News",
+   "channel": "BBC News",
+   "published": "2026-12-04T23:00:04+00:00",
+   "thumb": "https://i.ytimg.com/vi/RnDb2P5EM0Q/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=RnDb2P5EM0Q",
+   "business": false
+  },
+  {
+   "id": "m8mofL9LJJY",
+   "title": "China curbs a risk to AI trade, but quality names remain, says investor",
+   "channel": "Reuters",
+   "published": "2026-12-04T22:58:20+00:00",
+   "thumb": "https://i.ytimg.com/vi/m8mofL9LJJY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=m8mofL9LJJY",
+   "business": false
+  },
+  {
+   "id": "jlaFefUXykU",
+   "title": "Jobs losses raise Fed questions as Big Tech sounds AI alarm | Reuters World News",
+   "channel": "Reuters",
+   "published": "2026-12-04T22:39:11+00:00",
+   "thumb": "https://i.ytimg.com/vi/jlaFefUXykU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=jlaFefUXykU",
+   "business": false
+  },
+  {
+   "id": "mCuYd5MHA5s",
+   "title": "Editors Roundtable | Editors Discuss The Week Gone By & Road Ahead For The Markets",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-04T22:36:35+00:00",
+   "thumb": "https://i.ytimg.com/vi/mCuYd5MHA5s/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=mCuYd5MHA5s",
+   "business": true
+  },
+  {
+   "id": "dpghgAs9qZI",
+   "title": "Mercosur Leaders Meet In Uruguay Amid Uncertainty Over Long-Delayed EU Trade Deal",
+   "channel": "Moneycontrol",
+   "published": "2026-12-04T21:39:14+00:00",
+   "thumb": "https://i.ytimg.com/vi/dpghgAs9qZI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=dpghgAs9qZI",
+   "business": true
+  },
+  {
+   "id": "iOWni-T37VE",
+   "title": "Why India and Pakistan's latest battle is over Netflix | DW News",
+   "channel": "DW News",
+   "published": "2026-12-04T20:45:14+00:00",
+   "thumb": "https://i.ytimg.com/vi/iOWni-T37VE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=iOWni-T37VE",
+   "business": false
+  },
+  {
+   "id": "0UkttZ3BuDk",
+   "title": "Is Quantum Computing a Threat to Your Bank, Not Just Bitcoin?",
+   "channel": "Yahoo Finance",
+   "published": "2026-12-04T20:00:33+00:00",
+   "thumb": "https://i.ytimg.com/vi/0UkttZ3BuDk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=0UkttZ3BuDk",
    "business": true
   },
   {
@@ -390,87 +483,6 @@
    "published": "2026-12-04T18:39:40+00:00",
    "thumb": "https://i.ytimg.com/vi/thu4Bu_TrRE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=thu4Bu_TrRE",
-   "business": false
-  },
-  {
-   "id": "BkO2d57BN0E",
-   "title": "Market Hang (12:30–1:30 p.m. ET)",
-   "channel": "Yahoo Finance",
-   "published": "2026-12-04T18:37:28+00:00",
-   "thumb": "https://i.ytimg.com/vi/BkO2d57BN0E/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=BkO2d57BN0E",
-   "business": true
-  },
-  {
-   "id": "uDhsDNosHtg",
-   "title": "US Jobs Shock, AI Trade Rattles Markets",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-04T18:34:22+00:00",
-   "thumb": "https://i.ytimg.com/vi/uDhsDNosHtg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=uDhsDNosHtg",
-   "business": true
-  },
-  {
-   "id": "Gg6iRxuRCuk",
-   "title": "India's Climate Finance Gap, Astrobase Space Raises $75 M & Why Industry Must Invest In R&D",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-04T18:06:30+00:00",
-   "thumb": "https://i.ytimg.com/vi/Gg6iRxuRCuk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Gg6iRxuRCuk",
-   "business": true
-  },
-  {
-   "id": "dpghgAs9qZI",
-   "title": "Mercosur Leaders Meet In Uruguay Amid Uncertainty Over Long-Delayed EU Trade Deal",
-   "channel": "Moneycontrol",
-   "published": "2026-12-04T16:57:29+00:00",
-   "thumb": "https://i.ytimg.com/vi/dpghgAs9qZI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=dpghgAs9qZI",
-   "business": true
-  },
-  {
-   "id": "lnHkxVsJ4sI",
-   "title": "Hassett Doesn't See Pressure on Fed to Raise Rates",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-04T16:41:47+00:00",
-   "thumb": "https://i.ytimg.com/vi/lnHkxVsJ4sI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=lnHkxVsJ4sI",
-   "business": true
-  },
-  {
-   "id": "O-HwBBhpeHw",
-   "title": "LIVE: NASDAQ opens lower as Nvidia, OpenAI fuel fresh AI jitters",
-   "channel": "Reuters",
-   "published": "2026-12-04T16:13:12+00:00",
-   "thumb": "https://i.ytimg.com/vi/O-HwBBhpeHw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=O-HwBBhpeHw",
-   "business": false
-  },
-  {
-   "id": "hiO4a3fv_Dc",
-   "title": "The economy lost 6,000 jobs, and Nvidia is expected to delay its quarterly filing | Sozzi Unleashed",
-   "channel": "Yahoo Finance",
-   "published": "2026-12-04T15:23:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/hiO4a3fv_Dc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=hiO4a3fv_Dc",
-   "business": true
-  },
-  {
-   "id": "8VKkeLqG7Tc",
-   "title": "Massive Baghdad Rally Backs Government’s Push to Disarm Militias",
-   "channel": "Al Jazeera English",
-   "published": "2026-12-04T11:37:31+00:00",
-   "thumb": "https://i.ytimg.com/vi/8VKkeLqG7Tc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=8VKkeLqG7Tc",
-   "business": false
-  },
-  {
-   "id": "-ZuEdWldvPE",
-   "title": "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News",
-   "channel": "DW News",
-   "published": "2026-12-03T23:18:45+00:00",
-   "thumb": "https://i.ytimg.com/vi/-ZuEdWldvPE/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=-ZuEdWldvPE",
    "business": false
   }
  ],
@@ -487,20 +499,6 @@
  ],
  "live": [
   {
-   "name": "CNBC TV (US)",
-   "id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "video_id": "mbPlu0-fmYQ",
-   "embeddable": true,
-   "verified": true
-  },
-  {
-   "name": "Fox Business",
-   "id": "UCCXoCcu9Rp7NPbTzIvogpZg",
-   "video_id": "fmB8aO6hEuo",
-   "embeddable": true,
-   "verified": true
-  },
-  {
    "name": "Benzinga",
    "id": "UCqQs28K2zj2dOsc5NfXUKEg",
    "video_id": "geTBEk95yvM",
@@ -515,7 +513,7 @@
   },
   {
    "name": "CNBC TV (US)",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   },
   {
    "name": "CNBC-TV18",
@@ -551,7 +549,7 @@
   },
   {
    "name": "Fox Business",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   },
   {
    "name": "Benzinga",
