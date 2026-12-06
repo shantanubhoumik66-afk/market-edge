@@ -1,22 +1,50 @@
 {
- "generated": "2026-12-05T18:55:44.651823+00:00",
+ "generated": "2026-12-06T00:52:24.759454+00:00",
  "bias": {
-  "score": -5.53,
-  "label": "Risk-off for India",
+  "score": -1.36,
+  "label": "Mixed / neutral",
   "sectors": [
    {
     "sector": "NEWAGE",
-    "score": -4.7,
+    "score": -1.88,
     "stocks": "Zomato, Paytm, Nykaa"
    },
    {
     "sector": "IT",
-    "score": -3.33,
+    "score": -1.24,
     "stocks": "TCS, Infosys, Wipro"
    }
   ]
  },
  "news": [
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Fed rate hike seen next week, with two on tap in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVEZ4VFVtSXpTMnI4THBDdUFYQnRHejhTR2FBWmt6OWZZLU82ODVLQzdTODM4OHh0MHpVVVRLbHNhUW9IaTdjQW5DaWM0dHh1SVd5MjNJNm1QZWxjZDZvVFlYWVo2d2dPb25VNXA1UTBIekNaazBwVldHOGg0RXpJRDR4eVhqOVQ3YWx6TEY2aW00WlZuN0FsOXFKVkZLU2llNjJCNnUwaEN3RjBEN2oyMW85bk9zOXQ1ME9uYm1VeEQxdzVHTTdINtIBzgFBVV95cUxPb29tRkl2ald1aVpZQ21VUjczU2UteXE1WUxleHRhd3FsWnRldWt5d2dRak1LYURkSzlLU3oxMzdmUzNWbThlcm9FWVBmQzBIRjRXY0tjSmdLeUpZV1JvWEpEMDFWSlJTWHlYbGt1T3REbjc0TG1DRGZvTXVaNXVXb3JqUHRhMWxnNXZlX080dGpjcTU1MU9xSVFUUDhsTXRCNFZrUmo3ZHgzYXhpRTB3ZElwaW1MSVFGMHJyYVlmNkdYWm1Xamp2UjlnSkp5QQ?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-05T03:54:16+00:00",
+   "level": "Medium",
+   "score": 1.28,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
   {
    "region": "Russia",
    "flag": "🇷🇺",
@@ -25,186 +53,12 @@
    "src": "BBC",
    "time": "2026-12-05T10:21:13+00:00",
    "level": "Medium",
-   "score": 1.5,
+   "score": 1.2,
    "label": "Global equity selloff",
    "why": "Global risk-off usually pulls the Nifty lower the next session.",
    "confirmed_by": 1,
    "sources": [
     "BBC"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Fed rate hike seen next week, with two on tap in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-   "src": "Reuters",
-   "time": "2026-12-05T03:54:16+00:00",
-   "level": "Medium",
-   "score": 1.47,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 2,
-   "sources": [
-    "Reuters",
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
-   "src": "Bloomberg.com",
-   "time": "2026-12-04T20:49:58+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "Bloomberg.com"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeHBUVG94dHpGXzE3ck82RjE5SzZtWG9QLVI0X09pb3VUb0Y2c0Vwb0dHRE5ITkdCRjl6Z0Y5dW9oZ3pUV21vNm5jbFJiaXlpRXJWb2VRY21BYlU2ejdKZFhqLWdGWTVHUXNCTERNYTNNQlhvVl9DaXIyMmZlRlVRa1FTVENBd3RVT1hTblB1SXNtUzY4VnZUZEJLeFo1eUxBTWEtUm9sczRKbWtpUGk3TmZYVEl0OHgyeXhpTjJzWUJvUWhNSzdEZm9aZ0lYVWg0Vm5qeUlxZXNoMTE4dmfSAeMBQVVfeXFMTU5RTmtBZzhVbXBwd3JrOHlaRWhMYTBMYkFXRVEzdnNQMTBnaDZnUjFuenVuV0tvRFlrVWF0M2poOW5LSkJjQkFweWFhWG4xOUd1Qm03VTJqUXp0Y1FUTUI3QmdqQTJuSTY0ZnA5cDRvaUlURndPYlZlQURQMzdPVFVOZTM5NWhCbk1odnJFN280OVpQbUtHbURLYy1GcG4wejFZaTJaaF9FaktCYWdRVmtjX2VCRU16RDZuMU1BOVJQZDJQRTFBOEsxMGlsenptM1p3c2ZsS2JIT2hKTGx6SE1BV0E?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-12-04T20:23:42+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
-   "src": "WSJ",
-   "time": "2026-12-04T19:45:00+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates easing",
-   "why": "Lower US rates usually bring foreign inflows into Indian equities.",
-   "confirmed_by": 1,
-   "sources": [
-    "WSJ"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": 1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": 1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    },
-    {
-     "sector": "BANK",
-     "dir": 1,
-     "stocks": "HDFC Bank, ICICI Bank"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWY5am9ZcXo0aUhmcjVpY0haa0E3eVNHN3MtT0RFX2VjYVBaWUdZZjJvZjhwWF9Pa3hHYUxnREY4QjhZcnhDeExldlVCZzhMMnhhQXFLd01rMFI5REtFbTJBSmpqZ0VROXpVM3hCSy14NVcxd3NrLUlxRWtUZ2pHNlMtQXhUTDBXLU5IcUJabW56Y0ZNdDl3bVNDRQ?oc=5",
-   "src": "Bloomberg.com",
-   "time": "2026-12-05T00:08:03+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Global equity selloff",
-   "why": "Global risk-off usually pulls the Nifty lower the next session.",
-   "confirmed_by": 1,
-   "sources": [
-    "Bloomberg.com"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Nasdaq plunges 550 pts, S&P falls 1% as AI stocks erase Wall St's gains for the week",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbzNaVklSU3lEVUpBWFZ0WTFUQWNaQ3ppYU4yWkE4bnpjVUItRDByX2FFbE1LT3RJWmtCU0RIUzhlZkxtQmpWc3YyTFNjUW14UFRIalA5YjBRSW55eFRFMVZ4eFVhenJSSFFULWthNUw0M0NfVkxLcHVsdVdBQ3BMSmxSR2RPanlwc1ZnM1Nud25XakFZV2I4cDl0QnpWcE1oTDZLc3E1NzNfeVhLTWR5cUp1WEpzbXZmX0JtamtMSVhMT2prWHRvU2ExTGVWU0ZuVnVKMUpVR2hPdWpFWjRqUUdyVW5FamMyVUZQTHA5SmhUS3Q1bFNqMjFoY2lNVm_SAYQCQVVfeXFMUGQ3N1NxNWpjUWZRdlphNXdraWZuYVAydmxqMVdsX1RrNFJwVzNyS2VYNi1wTndkblJ3anNvaVRRaTEzTHJwRUhqWUItNmdnZXQweURQVFdzek1IeUNqcGQ2Rml1SnZjdC16X201RkVtMWIyYUtEUTUxajhsaE5WbkwwTzA3TjVwNXBTQ0hDQnZFQzJtY1JkLU9MT1pDRkNoUURoTlZnZzRCc1ZtU184U2xrSU5uQlJIaUtScUtjdUFTWllwenNmYVYtWHYtQW5GNTlNX2xZSVhYMjV1NGpKY0NIXzFpOEJzSk8xdl9kV09WMDBCWGZXZXZMU0hkSlRWRHFiYUs?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-12-04T21:13:20+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Global equity selloff",
-   "why": "Global risk-off usually pulls the Nifty lower the next session.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
    ],
    "sectors": [
     {
@@ -245,6 +99,24 @@
  ],
  "videos": [
   {
+   "id": "tVFuI4g5QBU",
+   "title": "HEATED SHOWDOWN!Massie And Bondi Have Shocking Fight As He Accuses Her Of Epstein Files 'Cover-Up'",
+   "channel": "Moneycontrol",
+   "published": "2026-12-05T22:00:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/tVFuI4g5QBU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=tVFuI4g5QBU",
+   "business": true
+  },
+  {
+   "id": "iGuan_UFya0",
+   "title": "Nirmala Sitharaman Exclusive LIVE: Finance Minister On Economy | Delimitation | Nari Shakti | N18L",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-05T20:08:06+00:00",
+   "thumb": "https://i.ytimg.com/vi/iGuan_UFya0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=iGuan_UFya0",
+   "business": true
+  },
+  {
    "id": "mj8bAWEsiHc",
    "title": "Why one AI investor fears human extinction 'within years' | BBC News",
    "channel": "BBC News",
@@ -260,15 +132,6 @@
    "published": "2026-12-05T17:30:08+00:00",
    "thumb": "https://i.ytimg.com/vi/PLrv8dB_UE0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=PLrv8dB_UE0",
-   "business": true
-  },
-  {
-   "id": "UsMDjUJorak",
-   "title": "Editors Roundtable | Editors Discuss The Week Gone By & Road Ahead For The Markets | CNBC TV18",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-05T16:30:09+00:00",
-   "thumb": "https://i.ytimg.com/vi/UsMDjUJorak/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=UsMDjUJorak",
    "business": true
   },
   {
@@ -314,24 +177,6 @@
    "published": "2026-12-05T15:00:08+00:00",
    "thumb": "https://i.ytimg.com/vi/pvEMkhEQAEo/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=pvEMkhEQAEo",
-   "business": true
-  },
-  {
-   "id": "aarPsgPKTG8",
-   "title": "AI Investment Boom At Its Peak? Sitharaman Speaks On FPI Outflows From India | Breaking",
-   "channel": "Moneycontrol",
-   "published": "2026-12-05T12:45:05+00:00",
-   "thumb": "https://i.ytimg.com/vi/aarPsgPKTG8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=aarPsgPKTG8",
-   "business": true
-  },
-  {
-   "id": "dtAWIK0Ar_k",
-   "title": "Nirmala Sitharaman On India’s Economy, Union Budget 2027, GDP Growth & Tata Crisis | Full Interview",
-   "channel": "Moneycontrol",
-   "published": "2026-12-05T11:45:42+00:00",
-   "thumb": "https://i.ytimg.com/vi/dtAWIK0Ar_k/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=dtAWIK0Ar_k",
    "business": true
   },
   {
