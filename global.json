@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-06T08:42:06.227323+00:00",
+ "generated": "2026-12-06T17:46:29.254113+00:00",
  "bias": {
-  "score": -3.5,
+  "score": -4.18,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "NEWAGE",
-    "score": -2.2,
+    "score": -2.88,
     "stocks": "Zomato, Paytm, Nykaa"
-   },
-   {
-    "sector": "IT",
-    "score": -1.4,
-    "stocks": "TCS, Infosys, Wipro"
    },
    {
     "sector": "DEFENCE",
@@ -28,6 +23,11 @@
     "sector": "AVIATION",
     "score": -0.98,
     "stocks": "IndiGo"
+   },
+   {
+    "sector": "IT",
+    "score": -0.84,
+    "stocks": "TCS, Infosys, Wipro"
    }
   ]
  },
@@ -35,17 +35,78 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "Fed rate hike expected next week, with two more projected in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW1kQmFGRjdCY2lUcFJSNno4SlFjVnZJQlp5QkxoN1lWa1hMR3JDVnB5dVpKbl91dXRRdUVUVTI3VjR5czA0SVBlYkZKTGZhVkEwN1pyYXV6dVJMcmtpU29rZDJtY2tMWjlwbjVoMjJmUVE1MUNMcTRiQ3VkS1luM3ZjdHp1OGd1Z1lmRXNuNGx2TFJJMkJ4cnVWbHJPOEdOOEdhNVNOb0owVFJoWEIzSE4zY2VYVzJEYmpEZ0FLaGMyYUkteXVGNtIBzgFBVV95cUxPOWlKLW5HbHExM0dfVmF2OEl0OG9tVV80TVZKbkphdkNqckxySnBpbzJ3UExuQUlKQ2M4dm45Z0FRS21GN0hKazIwRzYyTjBYbnN0eV96SnhHRDBpem9nMWpza3hVZlBhOV9ZS3RTMzY4eTJtNEJuZDhCWWp3VXV4amFlcGVzVjR5Mk1xa19UenhrcjJEalZ5VTZqRGEzWXp0ZHF3eHdCLVhSVXpvcDRHb2NwR0NGNDVXX1ZFSlNjeGxfM2VDNmM5ZmloRmRWdw?oc=5",
-   "src": "Business Standard",
-   "time": "2026-12-06T04:47:29+00:00",
+   "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+   "src": "Bloomberg.com",
+   "time": "2026-12-06T16:14:51+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates easing",
+   "why": "Lower US rates usually bring foreign inflows into Indian equities.",
+   "confirmed_by": 1,
+   "sources": [
+    "Bloomberg.com"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": 1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": 1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    },
+    {
+     "sector": "BANK",
+     "dir": 1,
+     "stocks": "HDFC Bank, ICICI Bank"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXNCdEZIN2xGTXJwY3NodUozc3c0bUNRdUJwNl9taVpIOWx6LXB4UUpkeDc3bmoyUTNhWFNZOEtyWUJCamFVTmIyRmVCVUFQU1VnazlzWnM4WkdsZmVVclF0RUd1TFRDdWhkTlhrX1Z2b0pFZGVmX1R1SXVzS1NBaEVwcU1UZjVsN1l2RHlZSGItUDJJbWZsbTRqTzR3UzhLUzBEb3J3ZnBnSnZDaE0zTG5ZdGFobzhhTUdKbWZjOGhNVE9OeEoxWHN0Y0xlRW1sdjU0V0hzbEV4NnJYMF9ubUxPYUFyU2IwUHJ30gHwAUFVX3lxTE04WmVIeTVVeU1hMnZUMmZOeDVFa1pDZm9XdUV0VnZON3pGT0diUnJQdV9jTlFRamE1QlNULU8xYkF3VXRfRElrcVZoa3hCRkZNeDBiVXduMnBQa1U0NzhUbmJaeWNkM2oxM0JuX2ZGcTlPdGZZMjNVV1FQcE92dTQxVGpYWGp6aU81aS1INllFOXNQOGdxU0NhekQxTFpqZWZ0c3k0STgzVS0zSTl3YzBpZlEyZHdScXY5TGpKVkdGU3NHc1VhTmswTUJwQ1VyQUlzTXpfZ2xrVldQU3dtR0RfZ3Q2UjhXdXBCMnhkRFRGVA?oc=5",
+   "src": "Livemint",
+   "time": "2026-12-06T09:58:52+00:00",
    "level": "High",
    "score": 1.6,
    "label": "US rates / yields rising",
    "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
    "sources": [
-    "Business Standard"
+    "Livemint"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "src": "WSJ",
+   "time": "2026-12-06T09:48:22+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "WSJ"
    ],
    "sectors": [
     {
@@ -99,19 +160,19 @@
    ]
   },
   {
-   "region": "Russia",
-   "flag": "🇷🇺",
-   "title": "Council concerned over Russian 'shadow fleet' tanker",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZVRFN3llZEJKQ3pZUEt6Q0l5WkxVUTNNV0NqUWxwSXIyd0dQZFU2TU5RNFNmaWg5ZFF5anc1cS13VExmRDE0eGZmSU53Z0pDNnRGQmRwRE04WjQ?oc=5",
-   "src": "BBC",
-   "time": "2026-12-05T10:21:13+00:00",
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Fed rate hike expected next week, with two more projected in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW1kQmFGRjdCY2lUcFJSNno4SlFjVnZJQlp5QkxoN1lWa1hMR3JDVnB5dVpKbl91dXRRdUVUVTI3VjR5czA0SVBlYkZKTGZhVkEwN1pyYXV6dVJMcmtpU29rZDJtY2tMWjlwbjVoMjJmUVE1MUNMcTRiQ3VkS1luM3ZjdHp1OGd1Z1lmRXNuNGx2TFJJMkJ4cnVWbHJPOEdOOEdhNVNOb0owVFJoWEIzSE4zY2VYVzJEYmpEZ0FLaGMyYUkteXVGNtIBzgFBVV95cUxPOWlKLW5HbHExM0dfVmF2OEl0OG9tVV80TVZKbkphdkNqckxySnBpbzJ3UExuQUlKQ2M4dm45Z0FRS21GN0hKazIwRzYyTjBYbnN0eV96SnhHRDBpem9nMWpza3hVZlBhOV9ZS3RTMzY4eTJtNEJuZDhCWWp3VXV4amFlcGVzVjR5Mk1xa19UenhrcjJEalZ5VTZqRGEzWXp0ZHF3eHdCLVhSVXpvcDRHb2NwR0NGNDVXX1ZFSlNjeGxfM2VDNmM5ZmloRmRWdw?oc=5",
+   "src": "Business Standard",
+   "time": "2026-12-06T04:47:29+00:00",
    "level": "Medium",
-   "score": 1.2,
-   "label": "Global equity selloff",
-   "why": "Global risk-off usually pulls the Nifty lower the next session.",
+   "score": 1.28,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
    "sources": [
-    "BBC"
+    "Business Standard"
    ],
    "sectors": [
     {
@@ -125,43 +186,98 @@
      "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
+   "src": "MarketWatch",
+   "time": "2026-12-06T13:00:00+00:00",
+   "level": "Medium",
+   "score": 1.2,
+   "label": "Stronger dollar",
+   "why": "A strong dollar weakens the rupee and can trigger foreign outflows, while IT and pharma exporters gain.",
+   "confirmed_by": 1,
+   "sources": [
+    "MarketWatch"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": 1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "PHARMA",
+     "dir": 1,
+     "stocks": "Sun Pharma, Cipla"
+    }
+   ]
   }
  ],
  "videos": [
   {
-   "id": "u6IPw8tzabw",
-   "title": "‘He Was Winking At Me’, India’s ‘AI Kid’ Reveals Inside Story Of Viral Selfie With Vladimir Putin",
-   "channel": "Moneycontrol",
-   "published": "2026-12-06T08:31:04+00:00",
-   "thumb": "https://i.ytimg.com/vi/u6IPw8tzabw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=u6IPw8tzabw",
-   "business": true
-  },
-  {
-   "id": "WyBNPbD_B7Y",
-   "title": "'EUROPE TOOK ADVANTAGE OF US', Hegseth Demands 5% GDP Defense Spending From NATO | Breaking",
-   "channel": "Moneycontrol",
-   "published": "2026-12-06T07:36:28+00:00",
-   "thumb": "https://i.ytimg.com/vi/WyBNPbD_B7Y/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=WyBNPbD_B7Y",
-   "business": true
-  },
-  {
-   "id": "ZYy9OqMNAE4",
-   "title": "'India 2026 Wrapped': PM Modi Showcases GDP Growth, Women's Quota & Key Milestones",
+   "id": "Lwzst9oI27s",
+   "title": "'EUROPE IS LOST': France's Leader Marine Le Pen Slams Von der Leyen's EU Degrowth Policy | N18G",
    "channel": "CNBC-TV18",
-   "published": "2026-12-06T07:32:49+00:00",
-   "thumb": "https://i.ytimg.com/vi/ZYy9OqMNAE4/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=ZYy9OqMNAE4",
+   "published": "2026-12-06T17:20:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/Lwzst9oI27s/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Lwzst9oI27s",
    "business": true
   },
   {
-   "id": "sP5VBx7acH4",
-   "title": "JSW Motors Debuts In India | JSW Combat-First Look | Overdrive | Car Review",
+   "id": "JtuI4tom9vM",
+   "title": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
+   "channel": "BBC News",
+   "published": "2026-12-06T17:01:46+00:00",
+   "thumb": "https://i.ytimg.com/vi/JtuI4tom9vM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=JtuI4tom9vM",
+   "business": false
+  },
+  {
+   "id": "Q6zk3IAKOSM",
+   "title": "India Sugar Industry: The Road Ahead | Sugar Prices | Commodity Champion",
    "channel": "CNBC-TV18",
-   "published": "2026-12-06T07:30:09+00:00",
-   "thumb": "https://i.ytimg.com/vi/sP5VBx7acH4/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=sP5VBx7acH4",
+   "published": "2026-12-06T16:00:07+00:00",
+   "thumb": "https://i.ytimg.com/vi/Q6zk3IAKOSM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Q6zk3IAKOSM",
+   "business": true
+  },
+  {
+   "id": "YxFwkUw7pmo",
+   "title": "Wall Street Moves to 23-Hour Trading",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-06T15:48:03+00:00",
+   "thumb": "https://i.ytimg.com/vi/YxFwkUw7pmo/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=YxFwkUw7pmo",
+   "business": true
+  },
+  {
+   "id": "Kc_w4HJvolg",
+   "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-06T15:39:40+00:00",
+   "thumb": "https://i.ytimg.com/vi/Kc_w4HJvolg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Kc_w4HJvolg",
+   "business": true
+  },
+  {
+   "id": "8LmpYcyZMXQ",
+   "title": "Video appears to show hostages taken in attack on Pakistan gold mine",
+   "channel": "Reuters",
+   "published": "2026-12-06T13:12:56+00:00",
+   "thumb": "https://i.ytimg.com/vi/8LmpYcyZMXQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=8LmpYcyZMXQ",
+   "business": false
+  },
+  {
+   "id": "6Ic8o7xd1jY",
+   "title": "Aerial Visuals: PM Modi Circles Thiruparankundram Hill, Showers Flowers on Deepathoon | India News",
+   "channel": "Moneycontrol",
+   "published": "2026-12-06T12:30:33+00:00",
+   "thumb": "https://i.ytimg.com/vi/6Ic8o7xd1jY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=6Ic8o7xd1jY",
    "business": true
   },
   {
@@ -174,48 +290,12 @@
    "business": false
   },
   {
-   "id": "aQ3OQM9sGX4",
-   "title": "Attack on major copper and gold project raises security fears | DW News",
-   "channel": "DW News",
-   "published": "2026-12-05T16:23:38+00:00",
-   "thumb": "https://i.ytimg.com/vi/aQ3OQM9sGX4/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=aQ3OQM9sGX4",
-   "business": false
-  },
-  {
-   "id": "X6vwVvXT59I",
-   "title": "eBay Bets on Gen Z and the Resale Market",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-05T15:48:46+00:00",
-   "thumb": "https://i.ytimg.com/vi/X6vwVvXT59I/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=X6vwVvXT59I",
-   "business": true
-  },
-  {
-   "id": "SPavR0H_wcw",
-   "title": "Is AI coming for your online banking? | DW News",
-   "channel": "DW News",
-   "published": "2026-12-05T15:15:20+00:00",
-   "thumb": "https://i.ytimg.com/vi/SPavR0H_wcw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=SPavR0H_wcw",
-   "business": false
-  },
-  {
    "id": "TGFUb6w1hCo",
    "title": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most?",
    "channel": "CNBC",
    "published": "2026-12-05T15:00:18+00:00",
    "thumb": "https://i.ytimg.com/vi/TGFUb6w1hCo/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=TGFUb6w1hCo",
-   "business": true
-  },
-  {
-   "id": "pvEMkhEQAEo",
-   "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-05T15:00:08+00:00",
-   "thumb": "https://i.ytimg.com/vi/pvEMkhEQAEo/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=pvEMkhEQAEo",
    "business": true
   },
   {
