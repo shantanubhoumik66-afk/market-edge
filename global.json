@@ -1,33 +1,18 @@
 {
- "generated": "2026-12-06T17:46:29.254113+00:00",
+ "generated": "2026-12-07T00:03:55.521869+00:00",
  "bias": {
-  "score": -4.18,
+  "score": -1.8,
   "label": "Risk-off for India",
   "sectors": [
    {
-    "sector": "NEWAGE",
-    "score": -2.88,
-    "stocks": "Zomato, Paytm, Nykaa"
-   },
-   {
     "sector": "DEFENCE",
-    "score": 1.4,
+    "score": 1.12,
     "stocks": "HAL, BEL"
    },
    {
-    "sector": "OMC",
-    "score": -0.98,
-    "stocks": "BPCL, IOC, HPCL"
-   },
-   {
-    "sector": "AVIATION",
-    "score": -0.98,
-    "stocks": "IndiGo"
-   },
-   {
-    "sector": "IT",
-    "score": -0.84,
-    "stocks": "TCS, Infosys, Wipro"
+    "sector": "BANK",
+    "score": 0.96,
+    "stocks": "HDFC Bank, ICICI Bank"
    }
   ]
  },
@@ -35,9 +20,42 @@
   {
    "region": "US",
    "flag": "🇺🇸",
+   "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
+   "src": "Al Jazeera",
+   "time": "2026-12-06T23:29:06+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates easing",
+   "why": "Lower US rates usually bring foreign inflows into Indian equities.",
+   "confirmed_by": 1,
+   "sources": [
+    "Al Jazeera"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": 1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": 1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    },
+    {
+     "sector": "BANK",
+     "dir": 1,
+     "stocks": "HDFC Bank, ICICI Bank"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
    "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
-   "src": "Bloomberg.com",
+   "src": "Bloomberg",
    "time": "2026-12-06T16:14:51+00:00",
    "level": "High",
    "score": 1.6,
@@ -45,7 +63,7 @@
    "why": "Lower US rates usually bring foreign inflows into Indian equities.",
    "confirmed_by": 1,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg"
    ],
    "sectors": [
     {
@@ -72,8 +90,8 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXNCdEZIN2xGTXJwY3NodUozc3c0bUNRdUJwNl9taVpIOWx6LXB4UUpkeDc3bmoyUTNhWFNZOEtyWUJCamFVTmIyRmVCVUFQU1VnazlzWnM4WkdsZmVVclF0RUd1TFRDdWhkTlhrX1Z2b0pFZGVmX1R1SXVzS1NBaEVwcU1UZjVsN1l2RHlZSGItUDJJbWZsbTRqTzR3UzhLUzBEb3J3ZnBnSnZDaE0zTG5ZdGFobzhhTUdKbWZjOGhNVE9OeEoxWHN0Y0xlRW1sdjU0V0hzbEV4NnJYMF9ubUxPYUFyU2IwUHJ30gHwAUFVX3lxTE04WmVIeTVVeU1hMnZUMmZOeDVFa1pDZm9XdUV0VnZON3pGT0diUnJQdV9jTlFRamE1QlNULU8xYkF3VXRfRElrcVZoa3hCRkZNeDBiVXduMnBQa1U0NzhUbmJaeWNkM2oxM0JuX2ZGcTlPdGZZMjNVV1FQcE92dTQxVGpYWGp6aU81aS1INllFOXNQOGdxU0NhekQxTFpqZWZ0c3k0STgzVS0zSTl3YzBpZlEyZHdScXY5TGpKVkdGU3NHc1VhTmswTUJwQ1VyQUlzTXpfZ2xrVldQU3dtR0RfZ3Q2UjhXdXBCMnhkRFRGVA?oc=5",
    "src": "Livemint",
    "time": "2026-12-06T09:58:52+00:00",
-   "level": "High",
-   "score": 1.6,
+   "level": "Medium",
+   "score": 1.28,
    "label": "US rates / yields rising",
    "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
@@ -100,8 +118,8 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
    "src": "WSJ",
    "time": "2026-12-06T09:48:22+00:00",
-   "level": "High",
-   "score": 1.6,
+   "level": "Medium",
+   "score": 1.28,
    "label": "US rates / yields rising",
    "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
@@ -118,44 +136,6 @@
      "sector": "NEWAGE",
      "dir": -1,
      "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2pFdmNFcU1vMEdwUldvT3FRSm03NWgzRzFQQmYtRXR5b3ZNYUR1a2E5WEdQUkNUdWd6YUdpUHdzLVI4QXZLSHNmbjUxWGE3LVFhSjh1NEFKdmtpNlZqU3BHNkt0Vm92UUZFQWRNUkRsWHl1aFBwbGRab3ptNk1GZVNPaDQ2dWVHdmRsMjR1bDNXa19Ec0Y3OHRlMFY2VE1Qel9Ya3h4SG9YSG04NnI4c0pyNXc?oc=5",
-   "src": "The Business Standard",
-   "time": "2026-12-06T05:52:17+00:00",
-   "level": "Medium",
-   "score": 1.4,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Business Standard"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
     }
    ]
   },
@@ -214,6 +194,44 @@
      "stocks": "Sun Pharma, Cipla"
     }
    ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2pFdmNFcU1vMEdwUldvT3FRSm03NWgzRzFQQmYtRXR5b3ZNYUR1a2E5WEdQUkNUdWd6YUdpUHdzLVI4QXZLSHNmbjUxWGE3LVFhSjh1NEFKdmtpNlZqU3BHNkt0Vm92UUZFQWRNUkRsWHl1aFBwbGRab3ptNk1GZVNPaDQ2dWVHdmRsMjR1bDNXa19Ec0Y3OHRlMFY2VE1Qel9Ya3h4SG9YSG04NnI4c0pyNXc?oc=5",
+   "src": "The Business Standard",
+   "time": "2026-12-06T05:52:17+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Business Standard"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
   }
  ],
  "videos": [
@@ -221,7 +239,7 @@
    "id": "Lwzst9oI27s",
    "title": "'EUROPE IS LOST': France's Leader Marine Le Pen Slams Von der Leyen's EU Degrowth Policy | N18G",
    "channel": "CNBC-TV18",
-   "published": "2026-12-06T17:20:08+00:00",
+   "published": "2026-12-06T19:00:10+00:00",
    "thumb": "https://i.ytimg.com/vi/Lwzst9oI27s/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=Lwzst9oI27s",
    "business": true
@@ -234,15 +252,6 @@
    "thumb": "https://i.ytimg.com/vi/JtuI4tom9vM/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=JtuI4tom9vM",
    "business": false
-  },
-  {
-   "id": "Q6zk3IAKOSM",
-   "title": "India Sugar Industry: The Road Ahead | Sugar Prices | Commodity Champion",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-06T16:00:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/Q6zk3IAKOSM/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Q6zk3IAKOSM",
-   "business": true
   },
   {
    "id": "YxFwkUw7pmo",
@@ -321,7 +330,6 @@
   "CNBC",
   "Bloomberg Markets and Finance",
   "Reuters",
-  "Wall Street Journal",
   "Al Jazeera English",
   "BBC News",
   "DW News",
