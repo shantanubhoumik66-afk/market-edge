@@ -1949,5 +1949,47 @@
   "dir": "DOWN",
   "net": -2.1,
   "confidence": "Low"
+ },
+ {
+  "date": "2026-12-09",
+  "sym": "ADANIPORTS",
+  "dir": "UP",
+  "net": 3.58,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-09",
+  "sym": "DIXON",
+  "dir": "UP",
+  "net": 3.46,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-09",
+  "sym": "BEL",
+  "dir": "UP",
+  "net": 3.22,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-09",
+  "sym": "JUBLFOOD",
+  "dir": "DOWN",
+  "net": -3.4,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-09",
+  "sym": "BAJAJ-AUTO",
+  "dir": "DOWN",
+  "net": -2.88,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-09",
+  "sym": "TVSMOTOR",
+  "dir": "DOWN",
+  "net": -2.65,
+  "confidence": "Medium"
  }
 ]
