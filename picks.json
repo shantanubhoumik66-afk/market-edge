@@ -1,102 +1,108 @@
 {
- "generated": "2026-12-04T20:05:54.888577+00:00",
- "date": "2026-12-05",
+ "generated": "2026-12-08T00:58:53.917660+00:00",
+ "date": "2026-12-08",
  "picks_up": [
   {
-   "sym": "BEL",
-   "sector": "DEFENCE",
-   "net": 4.7,
-   "event_score": 0.0,
-   "sector_score": 1.6,
-   "sources": 0,
-   "reasons": [],
-   "sector_reasons": [
+   "sym": "ADANIPORTS",
+   "sector": "INFRA",
+   "net": 4.18,
+   "event_score": 2.32,
+   "sector_score": 0.0,
+   "sources": 2,
+   "reasons": [
     {
-     "label": "Geopolitical tension",
-     "title": "US-Israel-Iran War Latest Live Updates: Why Are Global Oil Prices Falling Despite Attacks On Gulf Tankers And Energy Facilities? Brent Drops To $91.68 As US Stockpiles Rise",
-     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPZmZtSkpZbnFDV1NoN2ZzVHd5bklYSXpVNjZDMVVCMmpycW4tWWMzbEVnSEFiUHZ0c3hqRU1ZUkVHTmt2Um5xZ2xGUGNzclZ2YWYxY0JXWGx2TnRYYVJiYzRCd21fUXIzMG9yU1dya2FzcXJzaDJ2VjgtQW5jN0h5aV81UHFXdG40V1ZLV2x3bXplOWhJQ2dSNEVVT1lKbjEwR0ZSTlBWOW9XQ3lxVzd4VVJWS2tJY3Bmbnp0TUVoRXpEZFFieDF1YndfRDlRNko2dUgxQUYwM2pHNnhUdFZpQWQtQm00S2dxcXZLa1BNQzdmMWo3UEc3YlRyaTNReUVvRHBTaXlqQzNOS3VlbTZoYWlSVDc3UldFdVhpTDRhcDhqWkhXaVpiSi1nUHJ1TXBPdktJd3ZacUpRN0NKNHfSAb4CQVVfeXFMT2ZmbUpKWW5xQ1dTaDdmc1R3eW5JWEl6VTY2QzFVQjJqcnFuLVljM2xFZ0hBYlB2dHN4akVNWVJFR05rdlJucWdsRlBjc3JWdmFmMWNCV1hsdk50WGFSYmM0QndtX1FyMzBvclNXcmthc3Fyc2gydlY4LUFuYzdIeWlfNVBxV3RuNFdWS1dsd216ZTloSUNnUjRFVU9ZSm4xMEdGUk5QVjlvV0N5cVc3eFVSVktrSWNwZm56dE1FaEV6RGRRYngxdWJ3X0Q5UTZKNnVIMUFGMDNqRzZ4VHRWaUFkLUJtNEtncXF2S2tQTUM3ZjFqN1BHN2JUcmkzUXlFb0RwU2l5akMzTkt1ZW02aGFpUlQ3N1JXRXVYaUw0YXA4alpIV2laYkotZ1BydU1wT3ZLSXd2WnFKUTdDSjR3?oc=5",
-     "src": "The Sunday Guardian",
-     "time": "2026-12-04T10:19:15+00:00"
+     "label": "Broker upgrade",
+     "title": "Adani Ports completes Rs 682-crore Karanja Terminal acquisition; Jefferies raises target price above Rs 2,200",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV19QUTBaUVNodVpaZEdpTFBUWF9KTGhyWUpJeTFqZ2pfQy02WC11dHFiZWVMdDBmb2ctYlh6aHNuaU9qZ0FqSVJNcktlbVNWeHg0YlltTzEySjRvVWg0SEJzYkE4c3ZyOXdtTUdmNkZrTUlpU3liV2hWUVJNX1hmZkxZQTNTdlFPZmtuYnhmSDhEYWNaT0tRTlljSnFfd2hhSTZhSVd4cnp3TlBTc0hGSEM0N21DYmJwTkNHaU14UGhWN3poVURXV3JXU1pUdTZGY0lpZFFCS3VhN3ZYajAyU3MyTXcxUHdfbnk4OGptR2FBcTRyeFU5R9IB-AFBVV95cUxOV19QUTBaUVNodVpaZEdpTFBUWF9KTGhyWUpJeTFqZ2pfQy02WC11dHFiZWVMdDBmb2ctYlh6aHNuaU9qZ0FqSVJNcktlbVNWeHg0YlltTzEySjRvVWg0SEJzYkE4c3ZyOXdtTUdmNkZrTUlpU3liV2hWUVJNX1hmZkxZQTNTdlFPZmtuYnhmSDhEYWNaT0tRTlljSnFfd2hhSTZhSVd4cnp3TlBTc0hGSEM0N21DYmJwTkNHaU14UGhWN3poVURXV3JXU1pUdTZGY0lpZFFCS3VhN3ZYajAyU3MyTXcxUHdfbnk4OGptR2FBcTRyeFU5Rw?oc=5",
+     "src": "Business Today",
+     "time": "2026-12-07T05:51:00+00:00"
     },
     {
-     "label": "Defence orders / approvals",
-     "title": "BEML Secures Rs 767.54 Crore Defence Contract for Indigenous Self-Propelled Mine Burier Production",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRk1QVVRoNnh0U0pOOVpid3RETHBhREZON09YYkczM2FyY2tTeTN2LWxHa3Q1U3ZZWVM1S3lwM1hIS1hrVDdUWlR2RVRrVjVhcmItYjBGbkNieTJaVnl1Z0tzazNJaTQyblJOZEtjbEFZSEd5V1lOQk1fdnVVWFFaN1dnTHNpT1U3WmNPSGZrbVdnNlNOTndUU216aXJSNElPbUFHS2U0T2xKNUdPeDg3d0M0SHN2UTc5RDdlNTEzS0FSY0RwMHNqTFZMTldDcFd6OUhfdEYwUFNoRmVF?oc=5",
-     "src": "Kalkine Media",
-     "time": "2026-12-03T09:20:00+00:00"
+     "label": "Acquisition / partnership",
+     "title": "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000 crore expansion | Mumbai news",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZi1scXhQMDc2dDVRbng4czBuOWc2UlZfamZJeG5uUHVJVkhKQ09pemlaY0tpVUp3Mjc5RjcxT1NuaGNUaGJKZGU1TjBqcE9xSkRHSkxtUnc1ZEV0UmthV0RDMDBnTFZsUEFpR1BtdmI0bFBLMmVXRFJ6LW9YT2xXTFh1WUROOFhZUzlBZDZycGoxekZ0MXdBWlpJT1REaTVLdENvNGgtX3RWTDdKejNHUFJsZmNJNFdkcEIzZHJaMmlPYWl5dzZHOWg2QkYtSHVsMG00Y2ZJMmlpWHhaQU5EM0NyNjfSAeoBQVVfeXFMT2ZsX0w0WFlTbkZaNzhaNWNHMWowcFpOckVab3RYT3F6UE5sam9CWmw5dVVHb1d0cXd0MHZ1cm9WUHdubnlyWmpvYmphZThnWlNxLUd0UllhRjFOTHRKd2Z0cThrRGlkT29VcnItdVhGSW9LdEhZMTlhcDRlZHZTUktudFZzTEVFRHpqT2Nwb19Ga0pzT2xhZklnakNsbk4ybXpoQmZpRjkzd0c4ZGJuVzNqb19tYXFpWnFGeFZIRWVsRWZSWHFPZ3lHUG1RVUVoT1ZfS3VFdEtzX0xTcGF3WnJCQ29UTGxDS0ln?oc=5",
+     "src": "Hindustan Times",
+     "time": "2026-12-07T02:16:20+00:00"
+    },
+    {
+     "label": "Regulatory approval",
+     "title": "Adani Ports Gets Approval To Acquire Karanja Terminal For Rs 682 Crore",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFIyb0FpbVM0UW5ia256VjBGbUI2TGR5WDgwS2tBdVVzS29VMDJOelRDVHBGWkFoa1c5RjFVOENBUXhwRUpaSGtPRkhLS3NZYXFJS01XZ2QtZG5pelhkLVFLaHhVLTVaeWM5OEEtemhqbjJBcFVFeHNqVUlMS3ctSW5DUUgwUk1VLTZyV3FBblJIMUphSkxudE0wRTFnVmQ1d3JBRE5YaXY2N1c3MGZLVtIBuAFBVV95cUxPc003bWszRHg4MkdYWW9OY3dvZ2dvWE1JZEdGRWNLdEZoYmUzb1BMU2hvMXpQdm5ZTDNXdG4wbENla0ZpcHdBZjZMV3pMY2ZZM3ppY0hXd3l5aVZ1aTdIbWtaSU9yQlBTZGZTSjUybFZlNml2TENuQ3hNUzlEa2dpWkNqT2tDOGFtZkpyZTFaQ0xmaF9tbmxhT21jVDRweldaU3pCV0loRTZrRDBoTEFsZlpxTWNrM0V0?oc=5",
+     "src": "NDTV",
+     "time": "2026-12-06T07:10:58+00:00"
     }
    ],
-   "today_chg": 1.6,
-   "two_day_chg": 1.11,
-   "vol_ratio": 1.58,
-   "close": 424.2,
-   "close_date": "2026-12-03",
+   "sector_reasons": [],
+   "today_chg": -0.25,
+   "two_day_chg": 0.68,
+   "vol_ratio": 0.48,
+   "close": 1917.0,
+   "close_date": "2026-12-04",
    "layers": {
-    "news": 0.0,
-    "sector": 1.6,
-    "technical": 2,
-    "relative": 0.5,
-    "flow": 0.6,
-    "market": 0.0
+    "news": 2.32,
+    "sector": 0.0,
+    "technical": 1.19,
+    "relative": 0.27,
+    "flow": 0.0,
+    "market": 0.4
    },
    "tech_notes": [
-    "uptrend (above 20 and 50-day averages)",
-    "20-day breakout on volume",
-    "volume 1.6x average on a +1.6% day"
+    "uptrend (above 20 and 50-day averages)"
    ],
    "agree": 4,
    "dir": "UP",
-   "confidence": "Medium"
+   "confidence": "High"
   },
   {
-   "sym": "MAZDOCK",
-   "sector": "DEFENCE",
+   "sym": "AXISBANK",
+   "sector": "BANK",
    "net": 4.1,
-   "event_score": 0.0,
-   "sector_score": 1.6,
+   "event_score": 0.48,
+   "sector_score": 0.72,
    "sources": 0,
-   "reasons": [],
-   "sector_reasons": [
+   "reasons": [
     {
-     "label": "Geopolitical tension",
-     "title": "US-Israel-Iran War Latest Live Updates: Why Are Global Oil Prices Falling Despite Attacks On Gulf Tankers And Energy Facilities? Brent Drops To $91.68 As US Stockpiles Rise",
-     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPZmZtSkpZbnFDV1NoN2ZzVHd5bklYSXpVNjZDMVVCMmpycW4tWWMzbEVnSEFiUHZ0c3hqRU1ZUkVHTmt2Um5xZ2xGUGNzclZ2YWYxY0JXWGx2TnRYYVJiYzRCd21fUXIzMG9yU1dya2FzcXJzaDJ2VjgtQW5jN0h5aV81UHFXdG40V1ZLV2x3bXplOWhJQ2dSNEVVT1lKbjEwR0ZSTlBWOW9XQ3lxVzd4VVJWS2tJY3Bmbnp0TUVoRXpEZFFieDF1YndfRDlRNko2dUgxQUYwM2pHNnhUdFZpQWQtQm00S2dxcXZLa1BNQzdmMWo3UEc3YlRyaTNReUVvRHBTaXlqQzNOS3VlbTZoYWlSVDc3UldFdVhpTDRhcDhqWkhXaVpiSi1nUHJ1TXBPdktJd3ZacUpRN0NKNHfSAb4CQVVfeXFMT2ZmbUpKWW5xQ1dTaDdmc1R3eW5JWEl6VTY2QzFVQjJqcnFuLVljM2xFZ0hBYlB2dHN4akVNWVJFR05rdlJucWdsRlBjc3JWdmFmMWNCV1hsdk50WGFSYmM0QndtX1FyMzBvclNXcmthc3Fyc2gydlY4LUFuYzdIeWlfNVBxV3RuNFdWS1dsd216ZTloSUNnUjRFVU9ZSm4xMEdGUk5QVjlvV0N5cVc3eFVSVktrSWNwZm56dE1FaEV6RGRRYngxdWJ3X0Q5UTZKNnVIMUFGMDNqRzZ4VHRWaUFkLUJtNEtncXF2S2tQTUM3ZjFqN1BHN2JUcmkzUXlFb0RwU2l5akMzTkt1ZW02aGFpUlQ3N1JXRXVYaUw0YXA4alpIV2laYkotZ1BydU1wT3ZLSXd2WnFKUTdDSjR3?oc=5",
-     "src": "The Sunday Guardian",
-     "time": "2026-12-04T10:19:15+00:00"
-    },
-    {
-     "label": "Defence orders / approvals",
-     "title": "BEML Secures Rs 767.54 Crore Defence Contract for Indigenous Self-Propelled Mine Burier Production",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRk1QVVRoNnh0U0pOOVpid3RETHBhREZON09YYkczM2FyY2tTeTN2LWxHa3Q1U3ZZWVM1S3lwM1hIS1hrVDdUWlR2RVRrVjVhcmItYjBGbkNieTJaVnl1Z0tzazNJaTQyblJOZEtjbEFZSEd5V1lOQk1fdnVVWFFaN1dnTHNpT1U3WmNPSGZrbVdnNlNOTndUU216aXJSNElPbUFHS2U0T2xKNUdPeDg3d0M0SHN2UTc5RDdlNTEzS0FSY0RwMHNqTFZMTldDcFd6OUhfdEYwUFNoRmVF?oc=5",
-     "src": "Kalkine Media",
-     "time": "2026-12-03T09:20:00+00:00"
+     "label": "Broker upgrade",
+     "title": "MarketsMOJO Upgrades Axis Bank Ltd. to Buy on Strong Technical and Financial Performance",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0R6eXo1Yjc1MUZ6S0s5OTUwNUVfa090Z1M4aDg4eFpCX0RZY0Z5VHhpcVY4bDNaaFpibEprRENCLXFqTmxnamwwZEY4X2E5Z3l4V3B3d2Fab0hob0RkM2FqZmFYTUk5em9ubzlaRGw3aUlaU2g2VTE1aG1fcDZEa28wVHMtcWxZN0VYR0ZKZzRlcjVHVzNJeWNkUUowa28wR0NwQV84NVVEQlQ4aXdQUExuQ1cxb0F4TFRFMkE5aEhKS3AxUlVkWWJMMHI0eUU4X2ZCUDh2enNyQ2Y4N2pEclh0bw?oc=5",
+     "src": "MarketsMojo",
+     "time": "2026-12-07T16:14:14+00:00"
     }
    ],
-   "today_chg": 2.05,
-   "two_day_chg": 0.32,
-   "vol_ratio": 1.76,
-   "close": 1946.0,
-   "close_date": "2026-12-03",
+   "sector_reasons": [
+    {
+     "label": "RBI rate cut",
+     "title": "RBI Cuts Repo Rate For Fourth Time This Year, EMIs Set To Get Lower",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnoxN2tTNUZrMGotYTFQX005MkNxNmNmVlpKalJlU2U2VS1qQmwtN09sMDZpZEZhdUJUa2JlUVVaS2VPcTZUUGNKMW1jOVpNSnVrT2VKMjVUZXdxckEwWl92SUhtS0QxX3ZrU3BNT01HNTh1LTVHaXhQSGF3NDY1bjRTRjNPTWl4ak83dHc2bmc2aWpVdGhjUnFkZ0Q0SU14VWYzN0YxbHRvcE00V2FLSXJ2NVJheVRySWtr?oc=5",
+     "src": "NDTV Profit",
+     "time": "2026-12-06T16:25:00+00:00"
+    }
+   ],
+   "today_chg": 2.52,
+   "two_day_chg": 2.43,
+   "vol_ratio": 1.6,
+   "close": 1443.0,
+   "close_date": "2026-12-04",
    "layers": {
-    "news": 0.0,
-    "sector": 1.6,
+    "news": 0.48,
+    "sector": 0.72,
     "technical": 1.4,
     "relative": 0.5,
     "flow": 0.6,
-    "market": 0.0
+    "market": 0.4
    },
    "tech_notes": [
-    "20-day breakout on volume",
-    "volume 1.8x average on a +2.0% day"
+    "uptrend (above 20 and 50-day averages)",
+    "volume 1.6x average on a +2.5% day"
    ],
-   "agree": 4,
+   "agree": 6,
    "dir": "UP",
    "confidence": "Medium"
   },
   {
    "sym": "HAL",
    "sector": "DEFENCE",
-   "net": 3.1,
+   "net": 3.5,
    "event_score": 0.0,
    "sector_score": 1.6,
    "sources": 0,
@@ -104,71 +110,71 @@
    "sector_reasons": [
     {
      "label": "Geopolitical tension",
-     "title": "US-Israel-Iran War Latest Live Updates: Why Are Global Oil Prices Falling Despite Attacks On Gulf Tankers And Energy Facilities? Brent Drops To $91.68 As US Stockpiles Rise",
-     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPZmZtSkpZbnFDV1NoN2ZzVHd5bklYSXpVNjZDMVVCMmpycW4tWWMzbEVnSEFiUHZ0c3hqRU1ZUkVHTmt2Um5xZ2xGUGNzclZ2YWYxY0JXWGx2TnRYYVJiYzRCd21fUXIzMG9yU1dya2FzcXJzaDJ2VjgtQW5jN0h5aV81UHFXdG40V1ZLV2x3bXplOWhJQ2dSNEVVT1lKbjEwR0ZSTlBWOW9XQ3lxVzd4VVJWS2tJY3Bmbnp0TUVoRXpEZFFieDF1YndfRDlRNko2dUgxQUYwM2pHNnhUdFZpQWQtQm00S2dxcXZLa1BNQzdmMWo3UEc3YlRyaTNReUVvRHBTaXlqQzNOS3VlbTZoYWlSVDc3UldFdVhpTDRhcDhqWkhXaVpiSi1nUHJ1TXBPdktJd3ZacUpRN0NKNHfSAb4CQVVfeXFMT2ZmbUpKWW5xQ1dTaDdmc1R3eW5JWEl6VTY2QzFVQjJqcnFuLVljM2xFZ0hBYlB2dHN4akVNWVJFR05rdlJucWdsRlBjc3JWdmFmMWNCV1hsdk50WGFSYmM0QndtX1FyMzBvclNXcmthc3Fyc2gydlY4LUFuYzdIeWlfNVBxV3RuNFdWS1dsd216ZTloSUNnUjRFVU9ZSm4xMEdGUk5QVjlvV0N5cVc3eFVSVktrSWNwZm56dE1FaEV6RGRRYngxdWJ3X0Q5UTZKNnVIMUFGMDNqRzZ4VHRWaUFkLUJtNEtncXF2S2tQTUM3ZjFqN1BHN2JUcmkzUXlFb0RwU2l5akMzTkt1ZW02aGFpUlQ3N1JXRXVYaUw0YXA4alpIV2laYkotZ1BydU1wT3ZLSXd2WnFKUTdDSjR3?oc=5",
-     "src": "The Sunday Guardian",
-     "time": "2026-12-04T10:19:15+00:00"
+     "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5",
+     "src": "EnergyNow.com",
+     "time": "2026-12-07T14:50:59+00:00"
     },
     {
      "label": "Defence orders / approvals",
-     "title": "BEML Secures Rs 767.54 Crore Defence Contract for Indigenous Self-Propelled Mine Burier Production",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRk1QVVRoNnh0U0pOOVpid3RETHBhREZON09YYkczM2FyY2tTeTN2LWxHa3Q1U3ZZWVM1S3lwM1hIS1hrVDdUWlR2RVRrVjVhcmItYjBGbkNieTJaVnl1Z0tzazNJaTQyblJOZEtjbEFZSEd5V1lOQk1fdnVVWFFaN1dnTHNpT1U3WmNPSGZrbVdnNlNOTndUU216aXJSNElPbUFHS2U0T2xKNUdPeDg3d0M0SHN2UTc5RDdlNTEzS0FSY0RwMHNqTFZMTldDcFd6OUhfdEYwUFNoRmVF?oc=5",
-     "src": "Kalkine Media",
-     "time": "2026-12-03T09:20:00+00:00"
+     "title": "PAC calls for stronger defence contract protections after LCS missile disruption",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVdBWFA2cGNjYlg1U1Y3S1BFZHNmTmt3Y3ZZbmtLNmdHQTUyMUk5VEttWUtIZXVnUTBUMWN0aTVCNHRJZWhYX0J3V0xLYzRlZ2lPeTlrZ1k1UUJFWGtNeHdmWF9SRUtXdGdGaTJKZDJ6Q04tTW1EUzY0MDdxRWFFTmFhWkgxaThHeUhhQnJnR2x5d1FhZ2lyYWhIR09KUQ?oc=5",
+     "src": "Traders Union",
+     "time": "2026-12-07T05:25:39+00:00"
     }
    ],
-   "today_chg": 0.18,
-   "two_day_chg": 1.11,
-   "vol_ratio": 0.67,
-   "close": 5470.0,
-   "close_date": "2026-12-03",
+   "today_chg": -0.33,
+   "two_day_chg": -0.15,
+   "vol_ratio": 0.61,
+   "close": 5452.0,
+   "close_date": "2026-12-04",
    "layers": {
     "news": 0.0,
     "sector": 1.6,
     "technical": 1.0,
     "relative": 0.5,
     "flow": 0.0,
-    "market": 0.0
+    "market": 0.4
    },
    "tech_notes": [
     "uptrend (above 20 and 50-day averages)",
-    "RSI 79, overbought"
+    "RSI 80, overbought"
    ],
-   "agree": 3,
+   "agree": 4,
    "dir": "UP",
    "confidence": "Medium"
   }
  ],
  "picks_down": [
   {
-   "sym": "BAJAJ-AUTO",
-   "sector": "AUTO",
-   "net": -3.05,
-   "event_score": 0.0,
-   "sector_score": -1.15,
-   "sources": 0,
-   "reasons": [],
-   "sector_reasons": [
+   "sym": "JUBLFOOD",
+   "sector": null,
+   "net": -2.6,
+   "event_score": -1.35,
+   "sector_score": 0,
+   "sources": 1,
+   "reasons": [
     {
-     "label": "RBI rate hike",
-     "title": "RBI Repo Rate Hike to 6%: Impact on Inflation, Rupee, Loans & Stock Markets",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbl9NajVrbGc2ZXgzbFlFVi1veG5NaWU0UDAzbHB4NU9wZmZobUhzRGNkRDhSWGZJcHNfc05md01RZ2FsbXZiakp4aFNOMDJOakRjR2xjZkZkTVR5UEtfY0c5SGVyVlhCRHI1TC1QLWxzaHpLQUVjWUNBRnNwQlZuMGJjYTRFRjE2THNhUTI2MElfSVNTb2JkY3lkTlI4V25COVhZSDVZdzhWREM3T3p3UHRneXFkTTQ?oc=5",
-     "src": "TaxGuru",
-     "time": "2026-12-04T12:05:03+00:00"
+     "label": "Management exit",
+     "title": "India's Jubilant Foodworks CFO resigns",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLTlHX1hfc05QSVdjQ2xxZm1vTnUzOXNJcGpMOEdPN1Z3V2VNTHA2M2dKeTExZWJ1SS1JMDZIUVpwWUVJOGxXWGl5V1NNMlRmWDNBY1ZPdm1IQ1NleWRHbHRWOEdfbWU2QnMyMENVZUJvdjJvVVJxZHZOZkM0TERzWXFSTmdackFDQmNpTFNvb25Ockww?oc=5",
+     "src": "Reuters",
+     "time": "2026-12-07T05:39:44+00:00"
     }
    ],
-   "today_chg": -1.19,
-   "two_day_chg": -0.63,
-   "vol_ratio": 0.84,
-   "close": 10170.0,
-   "close_date": "2026-12-03",
+   "sector_reasons": [],
+   "today_chg": -1.46,
+   "two_day_chg": -1.51,
+   "vol_ratio": 0.45,
+   "close": 413.65,
+   "close_date": "2026-12-04",
    "layers": {
-    "news": 0.0,
-    "sector": -1.15,
-    "technical": -1.4,
-    "relative": -0.5,
+    "news": -1.35,
+    "sector": 0,
+    "technical": -1.23,
+    "relative": -0.42,
     "flow": 0.0,
-    "market": 0.0
+    "market": 0.4
    },
    "tech_notes": [
     "downtrend (below 20 and 50-day averages)"
@@ -178,113 +184,115 @@
    "confidence": "Medium"
   },
   {
-   "sym": "MPHASIS",
-   "sector": "IT",
-   "net": -2.95,
-   "event_score": -0.3,
-   "sector_score": -0.75,
-   "sources": 0,
-   "reasons": [
-    {
-     "label": "Supply / stake sale",
-     "title": "Mphasis share: Blackstone stake sale review, 30.53%",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY3VaM05WOERPb2FBQjlqQjhlU09DU1NuUzRWMDNtMl9hX3VzNjVudG9EN2RUcDBxdkV5bUNRX2VoSENYNm80dTdqYndfanlOZTZ3N0l1TnNhYXdieVVFSHE1WmFZdHlZaU9SVlJXZnpzYzlrSk4zY0o4WkFIWWkxRmt2UWpWaHEwT0JTaEw2aHNZNm0yNFZZejZNOXBRUlpoSHhva0lJYWs3Q21TQll2ZWNMQUE4b1RDUllTd2huUEZtZjJqRkljeUxtbF8xRmo1cFZJb2o3eUFRRFZQblNzRmtPSi1Xd3B1MUZmYmxkRVBqR1dycm80?oc=5",
-     "src": "Business Upturn",
-     "time": "2026-12-04T05:20:04+00:00"
-    }
-   ],
-   "sector_reasons": [
-    {
-     "label": "Fed tightening / yields up",
-     "title": "Fed rate hike seen next week, with two on tap in 2027",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-     "src": "Reuters",
-     "time": "2026-12-04T18:46:33+00:00"
-    },
-    {
-     "label": "Rupee strengthening",
-     "title": "Rupee rises 13 paise to 92.84 against U.S. dollar ahead of RBI policy",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVptcG15RzdUblBRd2FQS3RpUnhucEdfWlF4ejIwdjI2aXVEWVhxVEVtMHB4SV8wazY0NTlXYlB5OG9CZndBNnlBZDNhQ3RhWWcyTGJYdWJuNWhhdzRDZVVOVFZ0WFBmdVJFeXViLUZwRXBHY21fVjdfbmpoQWJLMnpmQk1rSDVOR0FiS3U2YmtiZUtVNnZPSXFLdXJsY0FBSHpmeVRPZTNTc1VaN2k2cTdCb1pYZHY4eDkwWkM3OGNRUkxSTlQ0b1dqVkx0ZUHSAdYBQVVfeXFMTXlaRGtkakdOcHdoMVd6LTE0UDlOdWVaY0pCb1l5Mk04eEM4M1ZwaGpNMzkwUy1tdDB6SWFadDhwQ1lWcTJlSGxtckg2NUJINEl0N29NRi03WFc4VEpVVVlnS2xUZGlucFYzNk8zUWxDbG9JYnZjV3ZtdUtELWl1NUJldV9LN0F3Z1BES0psRnVJandMbmMwM3ZsX0dhNDJNRHlVVkEzZTk1TlJ6aVNscjFieF9JYWJzbnJ2YkNuV3FFQWJiNHMyQ1RtUmV2RGpydGFCVmxHdw?oc=5",
-     "src": "The Hindu",
-     "time": "2026-12-04T04:49:49+00:00"
-    }
-   ],
-   "today_chg": -1.84,
-   "two_day_chg": -3.57,
-   "vol_ratio": 0.87,
-   "close": 2380.0,
-   "close_date": "2026-12-03",
-   "layers": {
-    "news": -0.3,
-    "sector": -0.75,
-    "technical": -1.4,
-    "relative": -0.5,
-    "flow": 0.0,
-    "market": 0.0
-   },
-   "tech_notes": [
-    "downtrend (below 20 and 50-day averages)"
-   ],
-   "agree": 4,
-   "dir": "DOWN",
-   "confidence": "Medium"
-  },
-  {
-   "sym": "HEROMOTOCO",
+   "sym": "BAJAJ-AUTO",
    "sector": "AUTO",
-   "net": -2.69,
-   "event_score": -0.44,
-   "sector_score": -1.15,
+   "net": -2.51,
+   "event_score": 0.32,
+   "sector_score": -1.33,
    "sources": 0,
    "reasons": [
     {
-     "label": "Regulatory / legal action",
-     "title": "Hero Motocorp Xoom vs Tvs Raider 125 (2026) - Price, Mileage & Features",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM1BGZmRZWTJxRy0yYWFuVUlJQ1laY0hKems0UVBpVWFCaXgycmpfOEg1Y3dKUW51RWxEem1KUDB1V01weUNwNUhuQWVVWFdZaXhxLWVNMVNpZk52Zy1NbktwUzVGTU5jaUV0RkgyNFp4Q09UcHlEYlRwbFUtSTZBSU1MQjg3dw?oc=5",
-     "src": "Autocar India",
-     "time": "2026-12-02T21:13:37+00:00"
+     "label": "Merger / restructuring",
+     "title": "Top Stories: Late rally lifts D-Street, Bajaj Auto tops EV sales, Tesla-SpaceX merger off",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeC1GT0gxQXRRaHQ5aUtyZDZ6NkJ4NGlGWjItWDRMTkpvQXNId2p6LTRGYWJOaGluV1I3TkRvbXhGYTRwLS1xNE5aSnN3UlFnQms4ZTRBZ0tMNnpvdVJpZ3lfb05XZTBJaTVDRDFiWk10TE9adFN3M201cXBTZVNGNW96eHl4d21yN085YzhkWGJBRC1Fb29BVGRSblNOa0tu?oc=5",
+     "src": "LinkedIn",
+     "time": "2026-12-07T16:31:44+00:00"
     }
    ],
    "sector_reasons": [
     {
      "label": "RBI rate hike",
-     "title": "RBI Repo Rate Hike to 6%: Impact on Inflation, Rupee, Loans & Stock Markets",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbl9NajVrbGc2ZXgzbFlFVi1veG5NaWU0UDAzbHB4NU9wZmZobUhzRGNkRDhSWGZJcHNfc05md01RZ2FsbXZiakp4aFNOMDJOakRjR2xjZkZkTVR5UEtfY0c5SGVyVlhCRHI1TC1QLWxzaHpLQUVjWUNBRnNwQlZuMGJjYTRFRjE2THNhUTI2MElfSVNTb2JkY3lkTlI4V25COVhZSDVZdzhWREM3T3p3UHRneXFkTTQ?oc=5",
-     "src": "TaxGuru",
-     "time": "2026-12-04T12:05:03+00:00"
+     "title": "RBI repo rate hike: What it means for your debt mutual fund investments now",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeFoyMnpnQnpIYXktM1RsMmR3UWtBN3pRc2lMXzlTUkItT1Q2ZzhCSHlIeEExVTdJRFRZSTVnOVJDa0N0TUg0LVZCVmhUQ0Z1UzNIM0Y1SndvRHhMSTZ6T2hFS0lhb1NHWmFZUFZ4QzhSYkdrUEQ2MTVBVEc4aGRVUEZaTWxoaDFnd3YtWFYtTHdFT0ZVaURJQTlvbzhCY0UyN1E0UG5PTG53OEdaTlZod25rMlhBWU9qRTNvdlNvQjBjNnpUakdqLU45T0ZDaGZKd250ZGhleXM2R2VL?oc=5",
+     "src": "Upstox",
+     "time": "2026-12-07T21:26:19+00:00"
+    },
+    {
+     "label": "Weak monsoon",
+     "title": "Bombay High Court seeks proof that drought aid is reaching farmers",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjVRMncyUTdiNVZHcG9ZZGdxNFAtdlRGXzJ0NmtMblZMQ21vX09oUzd0Vmx0VFRTc3NKOEpSNkFGUE9ENXFqZDhmXzhvaGgxeWFqdUZrb2NDNUJUZlhycFQybE9JbFlCVUROeUV3OWsteVFsUFNJSVFvOU5sV21IS3FaWQ?oc=5",
+     "src": "PRESS Insider",
+     "time": "2026-12-07T18:50:00+00:00"
     }
    ],
-   "today_chg": 0.15,
-   "two_day_chg": -1.65,
-   "vol_ratio": 0.91,
-   "close": 5360.0,
-   "close_date": "2026-12-03",
+   "today_chg": -1.41,
+   "two_day_chg": -2.58,
+   "vol_ratio": 0.65,
+   "close": 10027.0,
+   "close_date": "2026-12-04",
    "layers": {
-    "news": -0.44,
-    "sector": -1.15,
-    "technical": -0.6,
+    "news": 0.32,
+    "sector": -1.33,
+    "technical": -1.4,
     "relative": -0.5,
     "flow": 0.0,
-    "market": 0.0
+    "market": 0.4
    },
-   "tech_notes": [],
-   "agree": 4,
+   "tech_notes": [
+    "downtrend (below 20 and 50-day averages)"
+   ],
+   "agree": 3,
    "dir": "DOWN",
    "confidence": "Medium"
+  },
+  {
+   "sym": "ASHOKLEY",
+   "sector": "AUTO",
+   "net": -2.1,
+   "event_score": 0.0,
+   "sector_score": -1.33,
+   "sources": 0,
+   "reasons": [],
+   "sector_reasons": [
+    {
+     "label": "RBI rate hike",
+     "title": "RBI repo rate hike: What it means for your debt mutual fund investments now",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeFoyMnpnQnpIYXktM1RsMmR3UWtBN3pRc2lMXzlTUkItT1Q2ZzhCSHlIeEExVTdJRFRZSTVnOVJDa0N0TUg0LVZCVmhUQ0Z1UzNIM0Y1SndvRHhMSTZ6T2hFS0lhb1NHWmFZUFZ4QzhSYkdrUEQ2MTVBVEc4aGRVUEZaTWxoaDFnd3YtWFYtTHdFT0ZVaURJQTlvbzhCY0UyN1E0UG5PTG53OEdaTlZod25rMlhBWU9qRTNvdlNvQjBjNnpUakdqLU45T0ZDaGZKd250ZGhleXM2R2VL?oc=5",
+     "src": "Upstox",
+     "time": "2026-12-07T21:26:19+00:00"
+    },
+    {
+     "label": "Weak monsoon",
+     "title": "Bombay High Court seeks proof that drought aid is reaching farmers",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjVRMncyUTdiNVZHcG9ZZGdxNFAtdlRGXzJ0NmtMblZMQ21vX09oUzd0Vmx0VFRTc3NKOEpSNkFGUE9ENXFqZDhmXzhvaGgxeWFqdUZrb2NDNUJUZlhycFQybE9JbFlCVUROeUV3OWsteVFsUFNJSVFvOU5sV21IS3FaWQ?oc=5",
+     "src": "PRESS Insider",
+     "time": "2026-12-07T18:50:00+00:00"
+    }
+   ],
+   "today_chg": -1.23,
+   "two_day_chg": -2.17,
+   "vol_ratio": 0.71,
+   "close": 148.48,
+   "close_date": "2026-12-04",
+   "layers": {
+    "news": 0.0,
+    "sector": -1.33,
+    "technical": -0.79,
+    "relative": -0.38,
+    "flow": 0.0,
+    "market": 0.4
+   },
+   "tech_notes": [
+    "downtrend (below 20 and 50-day averages)",
+    "RSI 24, oversold (bounce risk)"
+   ],
+   "agree": 3,
+   "dir": "DOWN",
+   "confidence": "Low"
   }
  ],
  "stats": {
   "all": {
-   "total": 128,
-   "hits": 66
+   "total": 134,
+   "hits": 69
   },
   "up": {
-   "total": 66,
-   "hits": 40
+   "total": 69,
+   "hits": 41
   },
   "down": {
-   "total": 62,
-   "hits": 26
+   "total": 65,
+   "hits": 28
   },
   "tiers": {
    "High": {
@@ -292,8 +300,8 @@
     "hits": 6
    },
    "Medium": {
-    "total": 70,
-    "hits": 35
+    "total": 76,
+    "hits": 38
    },
    "Low": {
     "total": 42,
@@ -306,6 +314,48 @@
   }
  },
  "recent": [
+  {
+   "date": "2026-12-08",
+   "sym": "ASHOKLEY",
+   "dir": "DOWN",
+   "net": -2.1,
+   "confidence": "Low"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "BAJAJ-AUTO",
+   "dir": "DOWN",
+   "net": -2.51,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "JUBLFOOD",
+   "dir": "DOWN",
+   "net": -2.6,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "HAL",
+   "dir": "UP",
+   "net": 3.5,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "AXISBANK",
+   "dir": "UP",
+   "net": 4.1,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-08",
+   "sym": "ADANIPORTS",
+   "dir": "UP",
+   "net": 4.18,
+   "confidence": "High"
+  },
   {
    "date": "2026-12-05",
    "sym": "HEROMOTOCO",
@@ -353,42 +403,72 @@
    "sym": "ASHOKLEY",
    "dir": "DOWN",
    "net": -2.62,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-04",
+    "chg": -1.23,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-03",
    "sym": "HEROMOTOCO",
    "dir": "DOWN",
    "net": -2.91,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-04",
+    "chg": 0.99,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-03",
    "sym": "BAJAJ-AUTO",
    "dir": "DOWN",
    "net": -3.33,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-04",
+    "chg": -1.41,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-03",
    "sym": "CIPLA",
    "dir": "UP",
    "net": 3.47,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-04",
+    "chg": 0.41,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-03",
    "sym": "MAZDOCK",
    "dir": "UP",
    "net": 4.1,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-04",
+    "chg": -0.57,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-03",
    "sym": "BEL",
    "dir": "UP",
    "net": 4.7,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-04",
+    "chg": -0.86,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-02",
@@ -413,88 +493,18 @@
     "chg": -1.84,
     "hit": true
    }
-  },
-  {
-   "date": "2026-12-02",
-   "sym": "BAJAJ-AUTO",
-   "dir": "DOWN",
-   "net": -3.92,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-03",
-    "chg": -1.19,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "sym": "DIXON",
-   "dir": "UP",
-   "net": 3.21,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-03",
-    "chg": 0.1,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "sym": "BEL",
-   "dir": "UP",
-   "net": 3.5,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-03",
-    "chg": 1.6,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "sym": "HAL",
-   "dir": "UP",
-   "net": 4.1,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-03",
-    "chg": 0.18,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "sym": "SWIGGY",
-   "dir": "DOWN",
-   "net": -2.74,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-02",
-    "chg": 0.33,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "sym": "BAJAJ-AUTO",
-   "dir": "DOWN",
-   "net": -3.1,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-02",
-    "chg": -0.13,
-    "hit": true
-   }
   }
  ],
  "scanned": 111,
- "market_regime": 0,
+ "market_regime": 1,
  "sector_effects": {
   "DEFENCE": 2.0,
-  "IT": -0.94,
-  "NEWAGE": -1.12,
-  "REALTY": -1.44,
-  "AUTO": -1.44,
-  "METALS": 1.17
+  "IT": -0.96,
+  "PHARMA": -0.96,
+  "METALS": 1.44,
+  "REALTY": -0.54,
+  "AUTO": -1.66,
+  "BANK": 0.9,
+  "FMCG": -1.12
  }
 }

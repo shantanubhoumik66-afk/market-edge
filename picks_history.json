@@ -1799,42 +1799,72 @@
   "sym": "BEL",
   "dir": "UP",
   "net": 4.7,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-04",
+   "chg": -0.86,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-03",
   "sym": "MAZDOCK",
   "dir": "UP",
   "net": 4.1,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-04",
+   "chg": -0.57,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-03",
   "sym": "CIPLA",
   "dir": "UP",
   "net": 3.47,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-04",
+   "chg": 0.41,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-03",
   "sym": "BAJAJ-AUTO",
   "dir": "DOWN",
   "net": -3.33,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-04",
+   "chg": -1.41,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-03",
   "sym": "HEROMOTOCO",
   "dir": "DOWN",
   "net": -2.91,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-04",
+   "chg": 0.99,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-03",
   "sym": "ASHOKLEY",
   "dir": "DOWN",
   "net": -2.62,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-04",
+   "chg": -1.23,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-05",
@@ -1877,5 +1907,47 @@
   "dir": "DOWN",
   "net": -2.69,
   "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "ADANIPORTS",
+  "dir": "UP",
+  "net": 4.18,
+  "confidence": "High"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "AXISBANK",
+  "dir": "UP",
+  "net": 4.1,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 3.5,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "JUBLFOOD",
+  "dir": "DOWN",
+  "net": -2.6,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "BAJAJ-AUTO",
+  "dir": "DOWN",
+  "net": -2.51,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-08",
+  "sym": "ASHOKLEY",
+  "dir": "DOWN",
+  "net": -2.1,
+  "confidence": "Low"
  }
 ]
