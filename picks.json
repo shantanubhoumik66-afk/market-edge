@@ -1,263 +1,287 @@
 {
- "generated": "2026-12-08T22:49:07.871667+00:00",
- "date": "2026-12-09",
+ "generated": "2026-12-10T01:58:25.748999+00:00",
+ "date": "2026-12-10",
  "picks_up": [
   {
-   "sym": "ADANIPORTS",
-   "sector": "INFRA",
-   "net": 3.58,
-   "event_score": 1.68,
-   "sector_score": 0.0,
+   "sym": "HAL",
+   "sector": "DEFENCE",
+   "net": 5.54,
+   "event_score": 2.52,
+   "sector_score": 1.6,
    "sources": 2,
    "reasons": [
     {
-     "label": "Broker upgrade",
-     "title": "Adani Ports shares: Jefferies sees 18% upside in this Adani Group stock despite 150% 5-year rally; raises target price",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWnZyVEpWQkFmSFQyQ1U2YjhsWGZ2UzVBc3hTWjYtM3Z3WkRncFBXdnBfU25RXzJ3d2xJS0t4OXlKbnFNeXZGX3hsS2NmY2xmdE1IYjJveG1zT0VjRE41UU9pV25iNFFuUzlVTVh5NUhZOGtSSXg2N3JUMHBuRXNzWnAtOU1IQ0V5NG9KWEpHbWhWT0lIZE5XVWNBOHlHMEM1LVZvWEVaeUk3OWtFX21DUWVLbzZuRVlqMWRWQXE2d0xkOXM2SEhWaEdlZU1ISWMwNGJvV3BPX2VGZUQ5REdxQzRpRUw3V0YwVE9RYzlfWnU4eHhfMHEwUFRUMGh6OS1DU3hjTk9WV2Q5OTd1ZzJpMDhn0gGXAkFVX3lxTE5HS3huek56cGtleWNIWVM5U0RaYkFpTGJoSlFmdGhEZDN1bHJkUzJodDBVMFZmZ3EyUzctQzhLamJEZjl0czZPdlFHYTFzUlMybVJkZGxNRG1mOG5MNFQ1S2FRdURHRDdSN3U0VVFfcWZGVzNlUVliWWxaRWhlUjMtSExBbXVMV2lzaERDRGxOLVdNZ3V1aXVTanN2VkxqVFlOQ25EYk14TnhORnN4c2lNM0YxTmpQMTl1X2xRT2h2T0pvbzBDeDRkVkwtRWVnLWxPZURoODdjS2U2NGViQklaR1NVMVVOamgtRVBGa3JMQ01BczEtZGpadEhLZ2ZyM094TVpObkNidW05MnhXVGhvNWFJckt1TQ?oc=5",
-     "src": "Livemint",
-     "time": "2026-12-08T08:42:48+00:00"
+     "label": "Order / contract win",
+     "title": "HAL bags Rs 650 crore defence contract for 32 Dornier aircraft",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1hpM0luT0EwbklSYXNRYXNyVGxrZkVIS1RsUnl5ank5d0xDUDJXN0F1MzEyeC13YWpZaGNzall2b2VackNkMkF4WTlIc0kwSkdMc05ycDRsdmFYMzAxUzI3NFoybFBGODN3U2hfN3BPeDk2UHd2ZUF5WEFfa0xCMk9VUThPbktZNUxrWjcyR0NHdVBHQTc1MklMbjZucTNpTi1yOWExVVplMzJkMlp2Wmlvd1A3MHN1YWNhTHIwa9IBxgFBVV95cUxOMUpPNGRoRkY5ZGxTR2RuTXpScVF2OXpnMUUwamx5Ump4cWZ6RzdKNmp5RFFnWHYtQndiYXE4RWNObVBjcEZKMEFqRlplZGNzRmRQQThxMWVXWFdmWmVrTEFWbkVHb2ZyMkRrUkVWNlp4N1diTnNyUkkwdlhnb3R3Z0RLeUhDZTJ5R3Rua25hYXhDSEVlaEh4UF9JTklIYWE0cUFLaUZHekVsQ2VSVHBPM3hrcllsUGdTWF9hOTlBZVBEY3A5d0E?oc=5",
+     "src": "The Financial Express",
+     "time": "2026-12-09T10:54:27+00:00"
     },
     {
-     "label": "Acquisition / partnership",
-     "title": "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000 crore expansion | Mumbai news",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZi1scXhQMDc2dDVRbng4czBuOWc2UlZfamZJeG5uUHVJVkhKQ09pemlaY0tpVUp3Mjc5RjcxT1NuaGNUaGJKZGU1TjBqcE9xSkRHSkxtUnc1ZEV0UmthV0RDMDBnTFZsUEFpR1BtdmI0bFBLMmVXRFJ6LW9YT2xXTFh1WUROOFhZUzlBZDZycGoxekZ0MXdBWlpJT1REaTVLdENvNGgtX3RWTDdKejNHUFJsZmNJNFdkcEIzZHJaMmlPYWl5dzZHOWg2QkYtSHVsMG00Y2ZJMmlpWHhaQU5EM0NyNjfSAeoBQVVfeXFMT2ZsX0w0WFlTbkZaNzhaNWNHMWowcFpOckVab3RYT3F6UE5sam9CWmw5dVVHb1d0cXd0MHZ1cm9WUHdubnlyWmpvYmphZThnWlNxLUd0UllhRjFOTHRKd2Z0cThrRGlkT29VcnItdVhGSW9LdEhZMTlhcDRlZHZTUktudFZzTEVFRHpqT2Nwb19Ga0pzT2xhZklnakNsbk4ybXpoQmZpRjkzd0c4ZGJuVzNqb19tYXFpWnFGeFZIRWVsRWZSWHFPZ3lHUG1RVUVoT1ZfS3VFdEtzX0xTcGF3WnJCQ29UTGxDS0ln?oc=5",
-     "src": "Hindustan Times",
-     "time": "2026-12-07T02:16:20+00:00"
-    }
-   ],
-   "sector_reasons": [],
-   "today_chg": 0.29,
-   "two_day_chg": 0.03,
-   "vol_ratio": 0.54,
-   "close": 1922.5,
-   "close_date": "2026-12-07",
-   "layers": {
-    "news": 1.68,
-    "sector": 0.0,
-    "technical": 1.4,
-    "relative": 0.5,
-    "flow": 0.0,
-    "market": 0.0
-   },
-   "tech_notes": [
-    "uptrend (above 20 and 50-day averages)"
-   ],
-   "agree": 3,
-   "dir": "UP",
-   "confidence": "Medium"
-  },
-  {
-   "sym": "DIXON",
-   "sector": null,
-   "net": 3.46,
-   "event_score": 0.6,
-   "sector_score": 0,
-   "sources": 0,
-   "reasons": [
-    {
-     "label": "Strong results / margins",
-     "title": "Dixon Technologies Q1 Results: Revenue at ₹156B, Net Profit Surges to ₹6.6B",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDNtR3RHMm92R3RJWG5mMXVyWm8xMkhpVEFKbTBycG9EelpENUVQczd2WlJlWkNmcFpxMGdzc21CbGNpMWR5Ri1FWi1NYVhFYnNRdG5ONzZpV0J0cGUzV01lbGpGTXVtckxxVDhrQzZIdUFzMVpIeUNNajhaX2x3cGVDOHlDcGNFOWdCUkNrTWJaWk4xTXJFN1FEUFhwdmJobUZ1UWxBUzgyV1hmV1ZBaXY0cGF2STFxWjlTd25xNA?oc=5",
-     "src": "scanx.trade",
-     "time": "2026-12-08T02:15:18+00:00"
-    }
-   ],
-   "sector_reasons": [],
-   "today_chg": 5.41,
-   "two_day_chg": 2.1,
-   "vol_ratio": 2.13,
-   "close": 13477.0,
-   "close_date": "2026-12-07",
-   "flag": "Already moved 5.4% today, part of the news may be priced in",
-   "layers": {
-    "news": 0.36,
-    "sector": 0,
-    "technical": 2,
-    "relative": 0.5,
-    "flow": 0.6,
-    "market": 0.0
-   },
-   "tech_notes": [
-    "uptrend (above 20 and 50-day averages)",
-    "20-day breakout on volume",
-    "volume 2.1x average on a +5.4% day"
-   ],
-   "agree": 4,
-   "dir": "UP",
-   "confidence": "Medium"
-  },
-  {
-   "sym": "BEL",
-   "sector": "DEFENCE",
-   "net": 3.22,
-   "event_score": 0.4,
-   "sector_score": 1.02,
-   "sources": 0,
-   "reasons": [
-    {
-     "label": "Strong results / margins",
-     "title": "Bharat Electronics Q2FY27 Results: Net profit rises to ₹1,540.4 crore consolidated",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWm5feDE3eDM3NjNnbV9XMFZCcHN6VUNkRnl2ckdmS0YzWG9KTjJHbGZlcVQtNzh5bFgxTmRUOGk3ZWdZemFYQktfT1Z6dXMtaFBiLWdqYWVnLTF1OTlGbU5wenpQNFhLRGdLaGx5UHMwQVJGQ1RRemF1bmVyS2F6SDFyc0pVTWpLMzJ4LV9YbnJKWU9scDdpUkZ2LXNWVnQtckw5OXJvZkk0amZ0RkV3ZlVMUkpTNE14SmgxVWpB?oc=5",
-     "src": "scanx.trade",
-     "time": "2026-12-07T04:11:08+00:00"
+     "label": "Broker upgrade",
+     "title": "Aatmanirbhar Bharat: MoD inks Rs 650 crore contract with HAL for procurement, installation & integration of upgraded Electro Optical Infra-Red system on 32 ICG Dornier aircraft",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSW05elJfYXRCMkhsT0M0UXV0dXcwZ0FxU3NfNFBBZHJpMW5Jcms3d0EwaldsTDItTEtoWGoyd3BWcmM1RmNodllKOEY0cXVVR3M5NUZCR0Nxb1ZsdWxlR1hvVEI1eE03?oc=5",
+     "src": "www.pib.gov.in",
+     "time": "2026-12-09T08:55:00+00:00"
     }
    ],
    "sector_reasons": [
     {
      "label": "Geopolitical tension",
-     "title": "WTI and Brent Crude Oil Prices Decline as Saudi-Yemen Tensions Escalate Ahead of Fed Rate Decision",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRTlvaEttcEpuMWZ5VndEY0gyWDJyYjdzdUdrVnBkaGIyZVREeklBN3pxazBPaFJfTVRtWGtsaFRRQWdIcWM2SHk3MlluclY3UVlKUGNlREN5bHpTSzdkNzBDN0dOTzE2emI5WGh1MjlRVWFweDgwcFNNSV8yem1fdkg1MnhkSHJxeUR6R0JZRlBHRmRtV092VjVXQ3VvWW0tMXMzcGZGU1JCVFFZNTdZcURNbUpUNmJTN2FKZWppRDlCUzhETS1hakdVT0l0TjhIcEZZWW02TU4?oc=5",
-     "src": "FXLeaders",
-     "time": "2026-12-06T23:47:21+00:00"
+     "title": "Oil prices rose in the oil market: Escalating tensions in the Middle East heightened concerns",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaC1TbDJKX2ZYLUpWellTUTBoTnBzNFcwZlNuaEo2NlptR3RBYm9HTlZqVVRuX0EyWlNaamEyOHJ5bGt6RnNtbzVlR2R1VllDMlA5X3VxQjNGZjhVaXpRVFBTU09OQ1p5VXdVUlNZZVR1cE1iMDVqMVVZOFY2ZmY2MzgzYnhlV0ZyM3lsXzR6dnNrZDVPSjUzSzBqLXlyc2lCeWJpTHlQTGo4VmI5NkpkekhkVmVVblNVQ2YxYmtId1c?oc=5",
+     "src": "Zamon.uz",
+     "time": "2026-12-09T15:51:13+00:00"
+    },
+    {
+     "label": "Defence orders / approvals",
+     "title": "HAL Signs Major Defence Deal to Replace CoMPASS-III Systems on 32 Dornier Aircraft",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkpOTXJRV0VJeVpBMi1YQ0R6b3QtSURfNWRMeGlKQU5FQVdmUV9tU0djVkUxU3ZUSm1WT3VOYkFqU2pTNklRMF9BbXlWMjZHZkh0UGlvQUlmRk8td3pHX2pONDZ4VzdmRGZrRmRJQm9uWl8zVGVTaXBIN0Q5cjEwVmZXSDhQdi1QTm5TNjdtMlcyZ1pFYVRlRDNfbzVEb2JxaWVSb1FlNmJHWVQzbVlGSTZLYk51X3U0eU9kTA?oc=5",
+     "src": "https://defence.newsd.in/",
+     "time": "2026-12-09T16:39:08+00:00"
     }
    ],
-   "today_chg": 0.08,
-   "two_day_chg": -0.78,
-   "vol_ratio": 0.52,
-   "close": 420.9,
-   "close_date": "2026-12-07",
+   "today_chg": 1.1,
+   "two_day_chg": 0.97,
+   "vol_ratio": 0.85,
+   "close": 5505.0,
+   "close_date": "2026-12-08",
    "layers": {
-    "news": 0.4,
-    "sector": 1.02,
-    "technical": 1.3,
-    "relative": 0.5,
+    "news": 2.52,
+    "sector": 1.6,
+    "technical": 0.75,
+    "relative": 0.27,
     "flow": 0.0,
-    "market": 0.0
+    "market": 0.4
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)",
+    "RSI 87, overbought"
+   ],
+   "agree": 5,
+   "dir": "UP",
+   "confidence": "High"
+  },
+  {
+   "sym": "HINDALCO",
+   "sector": "METALS",
+   "net": 3.84,
+   "event_score": 0.48,
+   "sector_score": 1.6,
+   "sources": 0,
+   "reasons": [
+    {
+     "label": "Order / contract win",
+     "title": "HCC secures INR 204.50 crore repeat order from Hindalco for Odisha project",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEpUbGpjbVJGS2lRTmhCcFZ2aFd0ZHU2bXpWRkRSZEJLQmJqbXdyR2tQSU5zMk9HNlZwdjY3YXZBdlQtNkNUWEl6eTYxTmhuaWlaNTNtNnc4NXAzS01kalByQVlhYk9TNzk2a2IzSEVfRldweExKak0yOHVUa0pzTExSSFFhd1dBaDlQTDl6elllVWFPeGNDLUtZSTdkb3NWSFp4WFQzVUo4dG9tTjJFYUpMZUJaRTRpb29ySTVJZmNsVnNI?oc=5",
+     "src": "PropNewsTime",
+     "time": "2026-12-09T06:49:50+00:00"
+    }
+   ],
+   "sector_reasons": [
+    {
+     "label": "Metals prices rising",
+     "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXFhUEZ1R1l3WmdaVDE3d09mMTRCMlV6cm5LT0V2QmlubnlYS3RRWVpUV09WNlVFU2VEM242b3V1MGV5a3Rubjdmd0RlU3Y0b3NRb1U1RXlyVEFabHBkNGdPSG9fR2dfWHpRQmlFeklEa2NNMGZENTFVOFdramVfSWFoQTQxQUgtY1dQTS13akdDQ3JXMFhRa2xpeUgtRHA3YkVzaU5QVlI?oc=5",
+     "src": "Mining.com",
+     "time": "2026-12-08T19:16:05+00:00"
+    },
+    {
+     "label": "Steel import duties",
+     "title": "CESTAT excludes lithograde aluminium coils above 1,150 mm from anti-dumping duty",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGVjdU5oT0cxYmNNMmw1OU5IbjhWUU5lRDM1SXdpc1YteTFZQ0ZSN05OOGphOXBybmFCOHNtb2RuODBPaWNfbjF3eXhRLW95WEoxbS1uQjVEckFuZzNOZjV6YVZVMzJrSHI0TFlSQ3RXY2hHMW9iY0x5Ykh5NjA5X0JLa3NVeXk0STUtcTVyb2sxZ1p0ZDZxajJ4T054X25QTnBnRUZGNTdNUFA5RkhVM0VqRGZJWG1P?oc=5",
+     "src": "AL Circle",
+     "time": "2026-12-08T14:00:00+00:00"
+    }
+   ],
+   "today_chg": -0.13,
+   "two_day_chg": 1.9,
+   "vol_ratio": 0.47,
+   "close": 924.7,
+   "close_date": "2026-12-08",
+   "layers": {
+    "news": 0.48,
+    "sector": 1.6,
+    "technical": 1.12,
+    "relative": 0.24,
+    "flow": 0.0,
+    "market": 0.4
    },
    "tech_notes": [
     "uptrend (above 20 and 50-day averages)"
    ],
-   "agree": 4,
+   "agree": 5,
+   "dir": "UP",
+   "confidence": "Medium"
+  },
+  {
+   "sym": "MAZDOCK",
+   "sector": "DEFENCE",
+   "net": 3.73,
+   "event_score": 0.0,
+   "sector_score": 1.6,
+   "sources": 0,
+   "reasons": [],
+   "sector_reasons": [
+    {
+     "label": "Geopolitical tension",
+     "title": "Oil prices rose in the oil market: Escalating tensions in the Middle East heightened concerns",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaC1TbDJKX2ZYLUpWellTUTBoTnBzNFcwZlNuaEo2NlptR3RBYm9HTlZqVVRuX0EyWlNaamEyOHJ5bGt6RnNtbzVlR2R1VllDMlA5X3VxQjNGZjhVaXpRVFBTU09OQ1p5VXdVUlNZZVR1cE1iMDVqMVVZOFY2ZmY2MzgzYnhlV0ZyM3lsXzR6dnNrZDVPSjUzSzBqLXlyc2lCeWJpTHlQTGo4VmI5NkpkekhkVmVVblNVQ2YxYmtId1c?oc=5",
+     "src": "Zamon.uz",
+     "time": "2026-12-09T15:51:13+00:00"
+    },
+    {
+     "label": "Defence orders / approvals",
+     "title": "HAL Signs Major Defence Deal to Replace CoMPASS-III Systems on 32 Dornier Aircraft",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTkpOTXJRV0VJeVpBMi1YQ0R6b3QtSURfNWRMeGlKQU5FQVdmUV9tU0djVkUxU3ZUSm1WT3VOYkFqU2pTNklRMF9BbXlWMjZHZkh0UGlvQUlmRk8td3pHX2pONDZ4VzdmRGZrRmRJQm9uWl8zVGVTaXBIN0Q5cjEwVmZXSDhQdi1QTm5TNjdtMlcyZ1pFYVRlRDNfbzVEb2JxaWVSb1FlNmJHWVQzbVlGSTZLYk51X3U0eU9kTA?oc=5",
+     "src": "https://defence.newsd.in/",
+     "time": "2026-12-09T16:39:08+00:00"
+    }
+   ],
+   "today_chg": 0.41,
+   "two_day_chg": 0.67,
+   "vol_ratio": 1.89,
+   "close": 1948.0,
+   "close_date": "2026-12-08",
+   "layers": {
+    "news": 0.0,
+    "sector": 1.6,
+    "technical": 1.69,
+    "relative": 0.04,
+    "flow": 0.0,
+    "market": 0.4
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)",
+    "20-day breakout on volume"
+   ],
+   "agree": 3,
    "dir": "UP",
    "confidence": "Medium"
   }
  ],
  "picks_down": [
   {
-   "sym": "JUBLFOOD",
-   "sector": null,
-   "net": -3.4,
-   "event_score": -0.9,
-   "sector_score": 0,
-   "sources": 1,
-   "reasons": [
-    {
-     "label": "Management exit",
-     "title": "India's Jubilant Foodworks CFO resigns",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLTlHX1hfc05QSVdjQ2xxZm1vTnUzOXNJcGpMOEdPN1Z3V2VNTHA2M2dKeTExZWJ1SS1JMDZIUVpwWUVJOGxXWGl5V1NNMlRmWDNBY1ZPdm1IQ1NleWRHbHRWOEdfbWU2QnMyMENVZUJvdjJvVVJxZHZOZkM0TERzWXFSTmdackFDQmNpTFNvb25Ockww?oc=5",
-     "src": "Reuters",
-     "time": "2026-12-07T05:39:44+00:00"
-    }
-   ],
-   "sector_reasons": [],
-   "today_chg": -0.69,
-   "two_day_chg": -2.14,
-   "vol_ratio": 1.45,
-   "close": 410.8,
-   "close_date": "2026-12-07",
-   "layers": {
-    "news": -0.9,
-    "sector": 0,
-    "technical": -2,
-    "relative": -0.5,
-    "flow": 0.0,
-    "market": 0.0
-   },
-   "tech_notes": [
-    "downtrend (below 20 and 50-day averages)",
-    "20-day breakdown on volume"
-   ],
-   "agree": 3,
-   "dir": "DOWN",
-   "confidence": "Medium"
-  },
-  {
-   "sym": "BAJAJ-AUTO",
-   "sector": "AUTO",
-   "net": -2.88,
-   "event_score": 0.16,
-   "sector_score": -1.15,
+   "sym": "SWIGGY",
+   "sector": "NEWAGE",
+   "net": -2.75,
+   "event_score": -1.08,
+   "sector_score": -0.17,
    "sources": 0,
    "reasons": [
     {
-     "label": "Merger / restructuring",
-     "title": "Top Stories: Late rally lifts D-Street, Bajaj Auto tops EV sales, Tesla-SpaceX merger off",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeC1GT0gxQXRRaHQ5aUtyZDZ6NkJ4NGlGWjItWDRMTkpvQXNId2p6LTRGYWJOaGluV1I3TkRvbXhGYTRwLS1xNE5aSnN3UlFnQms4ZTRBZ0tMNnpvdVJpZ3lfb05XZTBJaTVDRDFiWk10TE9adFN3M201cXBTZVNGNW96eHl4d21yN085YzhkWGJBRC1Fb29BVGRSblNOa0tu?oc=5",
-     "src": "LinkedIn",
-     "time": "2026-12-07T16:31:44+00:00"
+     "label": "Losses widening",
+     "title": "Swiggy Instamart plans exit from 10 smaller cities as losses widen",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZllWM1F0QWZEREZ2c0MyVkZQdnVaVTBzRVoxclhsNS00RGZLSjRVeVNTa002SHNPOVZHYWRNUmw5OTlETG02RnhSWDhjR1RHaTBnTTZucmtpR2R2OTRvZjlvNTVqVXB4RmxKd1IxeHo1T1diQ2NJOTl6cTJWZ3lWQl80dHJiMU5HYmkyZkRlb1FuNWdfT1JfeEFFQUF5OUwwNThHWWdSbS1Nb0VtbEVMOXpZQzJrZHdzZGJ0bGU5MXVhXzVLclBLN2lKZVJnTVHSAdQBQVVfeXFMUG1QWFl1RUw1ZG1UTkp2S1Z0MzQ2LWlfUWpBTDNOMWRYLTJIRWRMT0h3TmMwR3RQSFpmZ3JYVE8xWDdOa3FfNUk1YTdUTkFTMzFQNDZuR2U5dlJURGtIeDNCUHJNRXU1anpkVEE1NnlFbW52ZkNNWXlxT2RDTThjZkMyVVNDeVU1WHl3dHI4TF92cVZLVlNhMU91TTJYd2NBZ2dCbjlYdkxucUN4dXA5cDNjS0M4UGtlYy00ZWlXMG91T0o1ZVlKQ3BELWZIWUZBMXB5ZFY?oc=5",
+     "src": "India Today",
+     "time": "2026-12-09T02:53:49+00:00"
+    },
+    {
+     "label": "Cost pressure",
+     "title": "Instamart Set To Exit 10 Cities To Lower Cost Pressure; Swiggy Shares Surge 10%",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeXlHcGFzUjhKbC1WcjlVYUdpTjVZdEU3blFZdGF2V2N1cVplVVEtaThnZ1FyOGJEZDBqVDdmZFQtMjg4Ty1Ua1pBZENFZ0s4MXBWWDJCdFgwaWtheHd1Umcyd2ZmVmxmNnZ3QWs5YVV3OEVrcEdRQ19IOTFnaHdFRGQzZXdKcklZWUFFeEgyRGx4X3B2WnRVLXc5N05qOXpBSlNsbjZkaDZDTDZTRU9wTGZTdzZndmtyUEJoYVlEdUR1ajMxYVFCNjF0Uk40aGEzdllLUThSWEFfcHBW0gHjAUFVX3lxTE5sS2ZvcjdYOWJMNFhvZy11UmdrbGhnRkVZdHFJOWRiT2lqNHpObmMxWDgxOWZWTFVzZ2dzZFdRVHZJTnlvSHJtV2cwa0hiRkluNWZ2UTZ2RXB5a2ZyM2ZITHhyVnNlN1hhR1ZaQzdiWlNndEpLdzJ4TmxrZ19RRmVVaFU0XzBvQmdYNVJma3RJb1J3WnFHQlVTZGlfcVBna1Ewc1BxcUtUNFVqcTg0a3ZTemlTY196ZGVZWnkwQ00yOGlSeUFHUWw4cE5feER6TllEWVBFNEFZUi1KdFBMcks0ZFpN?oc=5",
+     "src": "The Daily Jagran",
+     "time": "2026-12-09T05:07:00+00:00"
     }
    ],
    "sector_reasons": [
     {
-     "label": "RBI rate hike",
-     "title": "Federal Bank revises term deposit rates after RBI repo rate hike: Senior citizens can earn up to 7.75% interest",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMElTeU03V2tqUVdEb2ctcFlUWDNoWWZnUlhIVVYxakJNS2EtdXBVOUN1TWFDM2dmcHBxUlJiN1hRWFk1TEo5VTZOd19vOFpKUzVJSGt2NWdLdW9vVmZHTm1JczdsaFN4aHV3MWg2dVh0ZXpmNnI5N2tnSUpZSTRfdW0zQjVRVmZRT2d5Uk96bVI5LUItalpoeU5YVm9sQ0Z1Vm9CbU00M3lrel9VTWRsX1hlVDVaYVdCRXdkRjNoTG5NWmZFZVBHVGRUNFo1M3FvT3NLWnhiT2tLVk00Z1BaV1g2anlBeE51ZEVkTHA3dTJaUUJneEJnNVhwb0J3bEcwWWMxbVlGNDjSAY4CQVVfeXFMUEdFMXBOYnRETUZGU3I2SFoxaUc0aVVHc0d5QTBkLTdpX0g2RXNEcmFXR0FaeUpxNkJtRmx2OE5jVWpqVHFCdGt3WlV6RjJpdHdCRm1DNjhySUFQSDh6RFpWZmRvbkFRX3JWeTNTS21sLV9tazBXOU9oTmRXaDZaNENKdElia195QWJybGlFM0c4WGxSeFdSTmpnSDE5RzRXZk9LMnNvXzJYWG0xcmxERjhReWI1aDVUT0d5bDBiQm5ROHRlckE5V1hUalJTS3AyZE1xTlU3dEI5YzBXX2pkanhkblNyR1YtSnFFS1JabkhLdW1mSmlpM3VrTWt1ZmNjQ0MxUnlDZEpGbWZaaWN3?oc=5",
-     "src": "Livemint",
-     "time": "2026-12-08T14:05:04+00:00"
+     "label": "Fed tightening / yields up",
+     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+     "src": "BBC",
+     "time": "2026-12-09T21:02:37+00:00"
     }
    ],
-   "today_chg": 1.23,
-   "two_day_chg": -0.2,
-   "vol_ratio": 1.34,
-   "close": 10150.0,
-   "close_date": "2026-12-07",
+   "today_chg": -1.3,
+   "two_day_chg": -1.5,
+   "vol_ratio": 0.65,
+   "close": 174.7,
+   "close_date": "2026-12-08",
    "layers": {
-    "news": 0.16,
-    "sector": -1.15,
+    "news": -1.08,
+    "sector": -0.17,
     "technical": -1.4,
-    "relative": -0.49,
+    "relative": -0.5,
     "flow": 0.0,
-    "market": 0.0
+    "market": 0.4
    },
    "tech_notes": [
     "downtrend (below 20 and 50-day averages)"
    ],
-   "agree": 3,
+   "agree": 4,
    "dir": "DOWN",
    "confidence": "Medium"
   },
   {
-   "sym": "TVSMOTOR",
-   "sector": "AUTO",
-   "net": -2.65,
-   "event_score": -0.4,
+   "sym": "LODHA",
+   "sector": "REALTY",
+   "net": -1.85,
+   "event_score": 0.0,
    "sector_score": -1.15,
    "sources": 0,
-   "reasons": [
-    {
-     "label": "Supply / stake sale",
-     "title": "TVS Motor subsidiary completes Killwatt stake sale for USD 17 million",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUhvLWhYdkkzRkF2QmtBcVJsWmdlZDVLVXRNXzlJVGlMZjAtWXp5endhemo1VE9vbzRmeENEWk5uVVdIdUxsWWg3VzRYVVROWmJ3TzdpTFZ3UU9xcGx6Sl9TeHhiZWhpMk90RGt5VVZYQkNhQWRqY3drVm1fWUtLN1Y5UFFBT2pxMFgzaW5ueWQxc1ZHTFVVelp6b2IyLVhFRUZqMUtnWVplQXp4N1dZU0V5S0RBRFU?oc=5",
-     "src": "scanx.trade",
-     "time": "2026-12-08T12:58:04+00:00"
-    }
-   ],
+   "reasons": [],
    "sector_reasons": [
     {
      "label": "RBI rate hike",
-     "title": "Federal Bank revises term deposit rates after RBI repo rate hike: Senior citizens can earn up to 7.75% interest",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMElTeU03V2tqUVdEb2ctcFlUWDNoWWZnUlhIVVYxakJNS2EtdXBVOUN1TWFDM2dmcHBxUlJiN1hRWFk1TEo5VTZOd19vOFpKUzVJSGt2NWdLdW9vVmZHTm1JczdsaFN4aHV3MWg2dVh0ZXpmNnI5N2tnSUpZSTRfdW0zQjVRVmZRT2d5Uk96bVI5LUItalpoeU5YVm9sQ0Z1Vm9CbU00M3lrel9VTWRsX1hlVDVaYVdCRXdkRjNoTG5NWmZFZVBHVGRUNFo1M3FvT3NLWnhiT2tLVk00Z1BaV1g2anlBeE51ZEVkTHA3dTJaUUJneEJnNVhwb0J3bEcwWWMxbVlGNDjSAY4CQVVfeXFMUEdFMXBOYnRETUZGU3I2SFoxaUc0aVVHc0d5QTBkLTdpX0g2RXNEcmFXR0FaeUpxNkJtRmx2OE5jVWpqVHFCdGt3WlV6RjJpdHdCRm1DNjhySUFQSDh6RFpWZmRvbkFRX3JWeTNTS21sLV9tazBXOU9oTmRXaDZaNENKdElia195QWJybGlFM0c4WGxSeFdSTmpnSDE5RzRXZk9LMnNvXzJYWG0xcmxERjhReWI1aDVUT0d5bDBiQm5ROHRlckE5V1hUalJTS3AyZE1xTlU3dEI5YzBXX2pkanhkblNyR1YtSnFFS1JabkhLdW1mSmlpM3VrTWt1ZmNjQ0MxUnlDZEpGbWZaaWN3?oc=5",
+     "title": "FD interest up to 7.75%: Banks revise rates after RBI repo rate hike; check latest slabs for senior citizens",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1hBTFRFT0tJcXpwN2VlN1ZhVnF3dzFBNk1DeEFTdElDMEtiTFRZUVk3MUhMTEtxLUVPdkphMkRPYVpuVzRLQWc0dGFiT0wyWHNXZmtleWVNQXFxelIxZUJnMTl5QmlDa0pOZlVoZUJpdVBkZWJzbDlmaDk0T1FSRlpUVHBnZVN0YzNQbk1hbXJnTzlITkQyWHdqWkptWWZQWTloRHk3Vk42eTFxQmZuMEpuUE9WQ0djdUFseUcweHc1TlloVGxnOEZhWFk5eDdxVjlVLWJBZTc3WkNaV2I5c0lhLVU4ZlROaEVvdVB6VXFmT0lCMUFab2RfTkcxNWtFMFBv0gGIAkFVX3lxTE4xS05CZWVsUHpYVEVuZjF2b2xFODRrdG9fWnpIZGhOTEE2SFdEVDFCc1BSWmYxODc5Y2dtQUJmN0xrNmtLZHFIZ3phamZQVl9BV2VRV0oyZVlVMFJGekVFcXI3MDlyRG8xT2ZWQmlFRDlfbUY2bzRJTWlaanNnaEtpMTBnUWRFR3ptZDQtTDFvSGFxTlJDZ3ExLW1FWlFJdWEwUFFFNnRMcWFWdWVTbENNUmJMSGJzS01SUDBWVnVENmh1OF9vbEpUcTFjWW9xSUZqSklsVXN2OFgzVzVrY0FMVlNpYmVOdlZrZFNKeFQ0SkRtbGRudEVrSWluVFEzQnFuaDE2Tl9VOA?oc=5",
      "src": "Livemint",
-     "time": "2026-12-08T14:05:04+00:00"
+     "time": "2026-12-09T14:05:50+00:00"
     }
    ],
-   "today_chg": -0.23,
-   "two_day_chg": -0.57,
-   "vol_ratio": 0.69,
-   "close": 4365.0,
-   "close_date": "2026-12-07",
+   "today_chg": -0.18,
+   "two_day_chg": -3.7,
+   "vol_ratio": 1.04,
+   "close": 1198.0,
+   "close_date": "2026-12-08",
    "layers": {
-    "news": -0.4,
+    "news": 0.0,
     "sector": -1.15,
     "technical": -0.6,
     "relative": -0.5,
     "flow": 0.0,
-    "market": 0.0
+    "market": 0.4
    },
    "tech_notes": [],
-   "agree": 4,
+   "agree": 3,
    "dir": "DOWN",
-   "confidence": "Medium"
+   "confidence": "Low"
+  },
+  {
+   "sym": "RELIANCE",
+   "sector": null,
+   "net": -1.3,
+   "event_score": -0.6,
+   "sector_score": 0,
+   "sources": 1,
+   "reasons": [
+    {
+     "label": "Broker downgrade",
+     "title": "Reliance Industries: Citi downgrades large cap stock to 'Neutral', says this",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbWh1R1BZTEFLQ0NJMl9YQWJ4Znc0dWZqRDBUd05zS0cta0g4YXc0YUViUVJqSE1Ta19IMmhudnNaZWVWUG1GUml0U3JJU3RhY3ZEekdmOU9kWGNIQmhuMlBab2lRNWZfeFdSM3dEeEJ3ZVU4a29GdFJqQ0pOa1hRaDJFM215OG9pVk5iYmJSeS01OG81akR5ZThOVk5GTWtsc21oM2M0WXJ2NkkzWmhKeDN1aklMaFJHWTVtT3hVZllmOWdkN3lkQkdVbjd6YjNlc2Jwc0p2UmE1c0kw0gHcAUFVX3lxTE1taHVHUFlMQUtDQ0kyX1hBYnhmdzR1ZmpEMFR3TnNLRy1rSDhhdzRhRWJRUmpITVNrX0gyaG52c1plZVZQbUZSaXRTcklTdGFjdkR6R2Y5T2RYY0hCaG4yUFpvaVE1Zl94V1Izd0R4QndlVThrb0Z0UmpDSk5rWFFoMkUzbXk4b2lWTmJiYlJ5LTU4bzVqRHllOE5WTkZNa2xzbWgzYzRZcnY2STNaaEp4M3VqSUxoUkdZNW1PeFVmWWY5Z2Q3eWRCR1VuN3piM2VzYnBzSnZSYTVzSTA?oc=5",
+     "src": "Business Today",
+     "time": "2026-12-08T10:29:37+00:00"
+    }
+   ],
+   "sector_reasons": [],
+   "today_chg": -0.89,
+   "two_day_chg": -1.08,
+   "vol_ratio": 1.38,
+   "close": 1327.1,
+   "close_date": "2026-12-08",
+   "layers": {
+    "news": -0.6,
+    "sector": 0,
+    "technical": -0.6,
+    "relative": -0.5,
+    "flow": 0.0,
+    "market": 0.4
+   },
+   "tech_notes": [],
+   "agree": 3,
+   "dir": "DOWN",
+   "confidence": "Weak signal"
   }
  ],
  "stats": {
@@ -293,6 +317,48 @@
   }
  },
  "recent": [
+  {
+   "date": "2026-12-10",
+   "sym": "RELIANCE",
+   "dir": "DOWN",
+   "net": -1.3,
+   "confidence": "Weak signal"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "LODHA",
+   "dir": "DOWN",
+   "net": -1.85,
+   "confidence": "Low"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "SWIGGY",
+   "dir": "DOWN",
+   "net": -2.75,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "MAZDOCK",
+   "dir": "UP",
+   "net": 3.73,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "HINDALCO",
+   "dir": "UP",
+   "net": 3.84,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-10",
+   "sym": "HAL",
+   "dir": "UP",
+   "net": 5.54,
+   "confidence": "High"
+  },
   {
    "date": "2026-12-09",
    "sym": "TVSMOTOR",
@@ -390,68 +456,16 @@
    "dir": "DOWN",
    "net": -2.95,
    "confidence": "Medium"
-  },
-  {
-   "date": "2026-12-05",
-   "sym": "BAJAJ-AUTO",
-   "dir": "DOWN",
-   "net": -3.05,
-   "confidence": "Medium"
-  },
-  {
-   "date": "2026-12-05",
-   "sym": "HAL",
-   "dir": "UP",
-   "net": 3.1,
-   "confidence": "Medium"
-  },
-  {
-   "date": "2026-12-05",
-   "sym": "MAZDOCK",
-   "dir": "UP",
-   "net": 4.1,
-   "confidence": "Medium"
-  },
-  {
-   "date": "2026-12-05",
-   "sym": "BEL",
-   "dir": "UP",
-   "net": 4.7,
-   "confidence": "Medium"
-  },
-  {
-   "date": "2026-12-03",
-   "sym": "ASHOKLEY",
-   "dir": "DOWN",
-   "net": -2.62,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-04",
-    "chg": -1.23,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "sym": "HEROMOTOCO",
-   "dir": "DOWN",
-   "net": -2.91,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-04",
-    "chg": 0.99,
-    "hit": false
-   }
   }
  ],
  "scanned": 111,
- "market_regime": 0,
+ "market_regime": 1,
  "sector_effects": {
-  "DEFENCE": 1.28,
-  "IT": -1.3,
-  "PHARMA": -0.96,
+  "DEFENCE": 2.0,
+  "IT": -0.57,
   "METALS": 2.0,
   "REALTY": -1.44,
-  "AUTO": -1.44
+  "AUTO": -0.54,
+  "FMCG": 0.9
  }
 }
