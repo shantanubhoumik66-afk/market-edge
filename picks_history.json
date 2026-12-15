@@ -2069,7 +2069,12 @@
   "sym": "HINDALCO",
   "dir": "UP",
   "net": 3.84,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-11",
+   "chg": -0.54,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-10",
@@ -2124,41 +2129,113 @@
   "sym": "HAL",
   "dir": "UP",
   "net": 4.33,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-14",
+   "chg": 0.11,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-11",
   "sym": "BEL",
   "dir": "UP",
   "net": 3.66,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-14",
+   "chg": 0.81,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-11",
   "sym": "IOC",
   "dir": "UP",
   "net": 1.92,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-12-14",
+   "chg": -0.61,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-11",
   "sym": "PAYTM",
   "dir": "DOWN",
   "net": -2.53,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-14",
+   "chg": -3.02,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-11",
   "sym": "SAIL",
   "dir": "DOWN",
   "net": -2.34,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-12-14",
+   "chg": -0.61,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-11",
   "sym": "LODHA",
   "dir": "DOWN",
   "net": -2.25,
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-12-14",
+   "chg": 4.44,
+   "hit": false
+  }
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "LT",
+  "dir": "UP",
+  "net": 5.0,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "BEL",
+  "dir": "UP",
+  "net": 3.9,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "AXISBANK",
+  "dir": "UP",
+  "net": 3.19,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "HEROMOTOCO",
+  "dir": "DOWN",
+  "net": -2.3,
+  "confidence": "Low"
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "TATAELXSI",
+  "dir": "DOWN",
+  "net": -2.28,
+  "confidence": "Low"
+ },
+ {
+  "date": "2026-12-15",
+  "sym": "ASHOKLEY",
+  "dir": "DOWN",
+  "net": -2.09,
   "confidence": "Low"
  }
 ]
