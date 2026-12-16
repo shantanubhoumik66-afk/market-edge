@@ -2309,5 +2309,47 @@
   "dir": "DOWN",
   "net": -1.72,
   "confidence": "Low"
+ },
+ {
+  "date": "2026-12-17",
+  "sym": "LT",
+  "dir": "UP",
+  "net": 3.81,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-17",
+  "sym": "INDUSINDBK",
+  "dir": "UP",
+  "net": 3.77,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-17",
+  "sym": "BEL",
+  "dir": "UP",
+  "net": 3.5,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-17",
+  "sym": "HEROMOTOCO",
+  "dir": "DOWN",
+  "net": -3.06,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-17",
+  "sym": "PNB",
+  "dir": "DOWN",
+  "net": -2.58,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-17",
+  "sym": "BANDHANBNK",
+  "dir": "DOWN",
+  "net": -1.83,
+  "confidence": "Low"
  }
 ]
