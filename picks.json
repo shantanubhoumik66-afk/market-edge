@@ -1,57 +1,11 @@
 {
- "generated": "2026-12-15T09:10:04.545812+00:00",
- "date": "2026-12-15",
+ "generated": "2026-12-16T05:24:34.073640+00:00",
+ "date": "2026-12-16",
  "picks_up": [
-  {
-   "sym": "LT",
-   "sector": "INFRA",
-   "net": 5.0,
-   "event_score": 1.64,
-   "sector_score": 0.0,
-   "sources": 1,
-   "reasons": [
-    {
-     "label": "Acquisition / partnership",
-     "title": "Larsen & Toubro shares in focus as Nvidia acquires 14% stake in AI infra subsidiary for Rs 218.6 crore",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUHhoYlJPUXJkR2tqLUdZdGJBdnNVRHMta1dXblFGd01nYXFGU2dEb2lTRkRpR09zYUFZTUdjZnBZUVBzOTZVT0VVOG9mU3dHU3NVcDVvQU9QWmZ1WUdIaDN1S0RQQVFzQkR6R2Uyc3VFc1lKazBBTXA5QWhPQkhURUZVZmM4YTFHNXhzaDJXdThUSllxTHNXSUFNYXVUT3VyMklhd3BnM19WYUV1TDdDTkh1WW5NSUR1S01hc2VfWVFDWUtMVnVXZl91RzlldXhvT0ZRNVh4R2JKcDNQc1EwOGpqV3dYUUNNdWRmSXpka2F4NkxjeFd3RHg3X2JiNkd2bWtB0gGIAkFVX3lxTE1Mbkd5bmpQcWV4cHc2WG1qYXRwSGk2bk0tbVdLcGRKTjFhNHFGRXptZlFGVzZBMFRfVFZmX1NRUlZxVGYxMzR3cFdfUGFRNks2Yl85SGI2Tng3R2o3N18tMERpWU53MnZydXRpQUZBanI0Zkp2ZVVINXlFeUtuZEl4cDhPeEdHY2tRci0xci11LXVUWjh2amZYVFBsclJkNzNsS3JZc1ZNNzlHLVZMZ2l0eGVGM1J3RnRyNGxmVm1tYzROSEdGX1FZb252NWstQWp0Tm8wM3RGWHRVLTBhUThtUU83SVg3R1FDMkNhSFNPb2p4bGxwQXFBZXZmd0x0VzFsUzMyU0w2ag?oc=5",
-     "src": "The Economic Times",
-     "time": "2026-12-15T03:59:52+00:00"
-    },
-    {
-     "label": "Order / contract win",
-     "title": "L&T Technology Services secures $50 million cybersecurity contract from global enterprise",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3R5VENDV2llVVJ1THY0cmlpV0NFMmw4Q1JjNk5EWkxsUmZrXzNCd2N0RDdjNlRsa1JUb1lXN0w2LTRvSTZxbFRidEMwWmJGamUwZkxBcXJJVlg2Vm1ER0UzeVppZFotVUtsZ0NrcmZFeEhZaVZaczdRLTNvNUNBOTFQQmYyTzRFeFhSR2RCMnJBOVJDS1AxU3hSNjZHSlE1dE95YjJPbVBpWV9RM2RkWG1WV1dmaUtwSG81eHBzdlNvcUk?oc=5",
-     "src": "Business Upturn",
-     "time": "2026-12-15T08:08:25+00:00"
-    }
-   ],
-   "sector_reasons": [],
-   "today_chg": 1.77,
-   "two_day_chg": 2.06,
-   "vol_ratio": 1.58,
-   "close": 4249.2,
-   "close_date": "2026-12-15",
-   "layers": {
-    "news": 1.64,
-    "sector": 0.0,
-    "technical": 2,
-    "relative": 0.36,
-    "flow": 0.6,
-    "market": 0.4
-   },
-   "tech_notes": [
-    "uptrend (above 20 and 50-day averages)",
-    "20-day breakout on volume",
-    "volume 1.6x average on a +1.8% day"
-   ],
-   "agree": 5,
-   "dir": "UP",
-   "confidence": "Medium"
-  },
   {
    "sym": "BEL",
    "sector": "DEFENCE",
-   "net": 3.9,
+   "net": 3.5,
    "event_score": 0.0,
    "sector_score": 1.6,
    "sources": 0,
@@ -72,32 +26,32 @@
      "time": "2026-12-14T07:39:06+00:00"
     }
    ],
-   "today_chg": 0.16,
-   "two_day_chg": 0.97,
-   "vol_ratio": 0.42,
-   "close": 425.1,
-   "close_date": "2026-12-15",
+   "today_chg": -0.3,
+   "two_day_chg": 0.28,
+   "vol_ratio": 0.17,
+   "close": 425.6,
+   "close_date": "2026-12-16",
    "layers": {
     "news": 0.0,
     "sector": 1.6,
     "technical": 1.4,
     "relative": 0.5,
     "flow": 0.0,
-    "market": 0.4
+    "market": 0.0
    },
    "tech_notes": [
     "uptrend (above 20 and 50-day averages)"
    ],
-   "agree": 4,
+   "agree": 3,
    "dir": "UP",
    "confidence": "Medium"
   },
   {
    "sym": "AXISBANK",
    "sector": "BANK",
-   "net": 3.19,
-   "event_score": 0.92,
-   "sector_score": 0.0,
+   "net": 3.1,
+   "event_score": 0.64,
+   "sector_score": 0.72,
    "sources": 0,
    "reasons": [
     {
@@ -115,19 +69,72 @@
      "time": "2026-12-15T08:19:23+00:00"
     }
    ],
-   "sector_reasons": [],
-   "today_chg": 0.4,
-   "two_day_chg": 0.08,
-   "vol_ratio": 0.51,
-   "close": 1468.7,
-   "close_date": "2026-12-15",
+   "sector_reasons": [
+    {
+     "label": "RBI rate cut",
+     "title": "Will the RBI Cut Rates? Six 2026 Decisions, Zero Cuts",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ha2g5VERQQzBaakRxX001X19PdE05M2l4cmVQQXlhY2VKOE5mU0NzVHJsQlRwcENjRFdHWVFYRU5Gc1Q1S2hwdmF6ekxHdzFxYWVKVk5rM1k?oc=5",
+     "src": "Phemex",
+     "time": "2026-12-15T15:30:46+00:00"
+    }
+   ],
+   "today_chg": -0.8,
+   "two_day_chg": -0.84,
+   "vol_ratio": 0.32,
+   "close": 1450.6,
+   "close_date": "2026-12-16",
    "layers": {
-    "news": 0.92,
-    "sector": 0.0,
-    "technical": 1.38,
-    "relative": 0.49,
+    "news": 0.64,
+    "sector": 0.72,
+    "technical": 1.26,
+    "relative": 0.48,
     "flow": 0.0,
-    "market": 0.4
+    "market": 0.0
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)"
+   ],
+   "agree": 4,
+   "dir": "UP",
+   "confidence": "Medium"
+  },
+  {
+   "sym": "INDUSINDBK",
+   "sector": "BANK",
+   "net": 3.1,
+   "event_score": 0.48,
+   "sector_score": 0.72,
+   "sources": 0,
+   "reasons": [
+    {
+     "label": "Broker upgrade",
+     "title": "IndusInd Bank Shares: Motilal Oswal Upgrades Rating, Sees Up To 30% Upside; Check Revised Target Price",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RSEZCZThjRS1kTXhveldjZ3l4Q1pmVHJGTFV2ZHlKWGI4QlJHQWRjd1p1QndERkZyWHRPLWppRVlZQTF5elZWVWlKMmxRQ0pQU1hz?oc=5",
+     "src": "شبكة تواصل الإخبارية",
+     "time": "2026-12-16T04:18:46+00:00"
+    }
+   ],
+   "sector_reasons": [
+    {
+     "label": "RBI rate cut",
+     "title": "Will the RBI Cut Rates? Six 2026 Decisions, Zero Cuts",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ha2g5VERQQzBaakRxX001X19PdE05M2l4cmVQQXlhY2VKOE5mU0NzVHJsQlRwcENjRFdHWVFYRU5Gc1Q1S2hwdmF6ekxHdzFxYWVKVk5rM1k?oc=5",
+     "src": "Phemex",
+     "time": "2026-12-15T15:30:46+00:00"
+    }
+   ],
+   "today_chg": -2.02,
+   "two_day_chg": -0.89,
+   "vol_ratio": 0.24,
+   "close": 966.1,
+   "close_date": "2026-12-16",
+   "layers": {
+    "news": 0.48,
+    "sector": 0.72,
+    "technical": 1.4,
+    "relative": 0.5,
+    "flow": 0.0,
+    "market": 0.0
    },
    "tech_notes": [
     "uptrend (above 20 and 50-day averages)"
@@ -139,146 +146,161 @@
  ],
  "picks_down": [
   {
-   "sym": "HEROMOTOCO",
-   "sector": "AUTO",
-   "net": -2.3,
-   "event_score": 0.0,
-   "sector_score": -1.6,
-   "sources": 0,
-   "reasons": [],
-   "sector_reasons": [
-    {
-     "label": "Weak monsoon",
-     "title": "Maharashtra Cabinet Approves ₹5,000 Advance Aid for 1.5 Crore Drought-Hit Farmers",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTc4eWFIdkttWVRvQ3RFdHVHWE1sQU1KVkY0d3hvQ204N2Y1VW5qbEdpOTlBR3QtMlhrSFBMZEJEZDhSYUhYRU9hcDVFX29wVXp1aGllbEZQRTd2QlBsTFgzTTNFRXJSNWhzQTJvVnJJTVFxQnNydmhkSk1DMUZTX0JEbmUxTF8zSndtZ1FCTEd3Tlk2bmNmeHUySnRUck5xTy03NEc2Vm1OREF5TWpreTl2ZlQ?oc=5",
-     "src": "DD News",
-     "time": "2026-12-14T12:58:39+00:00"
-    },
-    {
-     "label": "RBI rate hike",
-     "title": "NBFC FD Rates Turn Attractive After RBI Repo Rate Hike: Check Top Offers",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFlhdEhKTTQ5cHkyWF9DdmRPQm9Seklfa0hOYlhKcVRyQWtwM2psUVkzNERrNnlaYjNiZkE4R1hFZUw1blpXcHZlanVWOXZsMVNLYmU2T252MVlWaUVNNzk0RHo5VEtXSUdfT0Rsd0Y0Q0lJNjl2QkZJUDA3RnZKR3B5c0JTRV9pNFg4Rm10ZEJUZDlWSGh1V0YybUF5YzRqU1h4WWR1Mks3MnpZR3VSNHg2b0RwT3lqY3dKYUVkU1dUQdIBygFBVV95cUxNamRfem9mYksxYkd2dTJ2Y0toemFlZW9LaXF0bm9zM1JycmpodkpOMUhycWtyY2g4cE9CNUNtNzBYRURsSGRkcmtYb3YzdjJqZGdxdjhUQzN3ZFc3aXVQNjk2a0NfX2N3anBqUmRqSlhvTmU4dmRENVVPMURkYnUwVlRNNHIxbldLZDBSbllnVUJncXpVcENnR3hGNFRPWkROZllUQ00yX0VLbURpLVdIeEdFY1loZEpqaXl6NU5EcWtEbExUaFZfelZn?oc=5",
-     "src": "NDTV Profit",
-     "time": "2026-12-14T05:39:01+00:00"
-    }
-   ],
-   "today_chg": 1.69,
-   "two_day_chg": -2.84,
-   "vol_ratio": 0.7,
-   "close": 5346.5,
-   "close_date": "2026-12-15",
-   "layers": {
-    "news": 0.0,
-    "sector": -1.6,
-    "technical": -0.6,
-    "relative": -0.5,
-    "flow": 0.0,
-    "market": 0.4
-   },
-   "tech_notes": [],
-   "agree": 3,
-   "dir": "DOWN",
-   "confidence": "Low"
-  },
-  {
-   "sym": "TATAELXSI",
+   "sym": "INFY",
    "sector": "IT",
-   "net": -2.28,
+   "net": -2.52,
    "event_score": 0.0,
-   "sector_score": -1.6,
+   "sector_score": -0.62,
    "sources": 0,
    "reasons": [],
    "sector_reasons": [
     {
      "label": "Fed tightening / yields up",
-     "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
-     "src": "WSJ",
-     "time": "2026-12-15T05:53:00+00:00"
+     "title": "Gold eases on prospects of further Fed rate hikes",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1p0RENsNXZYWGR0eU5QR1BfUW44WjRPemVXQTZibFJBS2FEQnNzS2hmSEY5ZmluODZkV0F2ekctSGtlOUFWOF9Qd1Z6dUdVYmtXVGJmVkZIRk5Gbi15T2h1RFN4cHBEUDh6dDZmc2sxZEw1RlhzaWpGMGZXc1VTVTlUbzlfa3h4Zy1VbmtKNC04TFZ4em1IVFRmNjZ1STJwRU1yYjZkX2xkQlVqQlJmTdIBtgFBVV95cUxPSDNMU0plZVk2VEt1Ml9LM3lyU19uWnhOdS1icV9fdTI3NGY0WjQyZGh1VXV5R20teG9Ga2loVEVSVFBvcW9rbWtSNkxIOUVoajB3X3NON2xQQ20zaHhKQzVqZUN0UUQ2TDB6YzJhT1BHdlFORXA5Z1FvRk16WmxQQ29lSUtqaHdBQUJaN1hSODJkU2k2NHFDbEhITUsxRkZpZGtQNDJXcDVsakFRLTlzN2NfY19BZw?oc=5",
+     "src": "The Economic Times",
+     "time": "2026-12-16T02:02:52+00:00"
     },
     {
      "label": "Rupee strengthening",
-     "title": "Rupee rises 15 paise to 92.02 against US dollar in early trade",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcEJBdXF0ejI1ZXVmaDhDZVcwUy1aWnZvUUcyLXVTNHFQZ3g1QmlfZDc1X1JpUm0yUWxMbEd0cTB4SGk0b09mSXdtREZycnlHNlM4V1RSMlFyaHdJWDBELXRmbFR0UU1JZ05fa3l5R2tkNkVmWU1STjdtRXREa1hYZGdhS05MRThjOEM1a0ttYkhhMzJVZjFHWl9vSTZ5MmwtWDlmSDF3M2pPcDltYV90aUZIdWdId9IBwwFBVV95cUxQdmdvQVV3OUV1Tl9rUXNZcmRqcnRmYzhCWFlaUUMyOF9JbHZjalVNcWJXVDRPekxnSDR2akMycmNCOVJNY0E1NDlkNnpFZWZOamtKVnVuUEJRU0pxVVJlbEJISXhCTDZlblVJSF9nRGlZN1B6Z011MWRwT3RrWXg3NUhENzE2cG81aDVZTnk1V3lrZVpJOEQ5eWk2NjZxaXIxalB5WDZPQmFjYzVHcUREeWpBTUNqNkRiQjVuRXdkUmpTNE0?oc=5",
-     "src": "The New Indian Express",
-     "time": "2026-12-15T04:23:10+00:00"
+     "title": "Rupee Rises 34 Paise Against US Dollar Amid Inflows",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUZndllVR1BZMnZMQWhSYllxLWNoUHNXLXRWazR6ZkUwcmNRbXJJSjUzRG9tYVlJcjY2YjNJNjVlem83MmxhR1FvNkxKbXJVRFF1b2Jqd0QwalhJTHo1eDZVLTluQkpnT1hveXh4amllXzgxVUkxa1ZERGxWWG1kUnBnb0JmYXYwLWpDQTFET0tvUV9YMU9pbFdCOWhURy1P0gGmAUFVX3lxTE40RVhLNFU5RUNtcVVON3htdkxqTkRST0lCck9WdjQ4M0R1UjFLYUk4Sl9fTjVmZzJWS2FaT1RiTnhNMkpESlRVLUltOVJpMndGbnA1UXVEMUVoejBUMXpPMTNrQnVfY19CSGJsX2F4QV9YOFhWb2pVTWZDMXFHN0dpSzdjY2hfRGJ2Qm1ta2xDUFVOaEdNRGF3Yk9fVl9CdllDSXRUTXc?oc=5",
+     "src": "Rediff MoneyWiz",
+     "time": "2026-12-14T17:37:30+00:00"
     }
    ],
-   "today_chg": 0.39,
-   "two_day_chg": -2.66,
-   "vol_ratio": 0.58,
-   "close": 3810.8,
-   "close_date": "2026-12-15",
+   "today_chg": -2.78,
+   "two_day_chg": -4.84,
+   "vol_ratio": 0.31,
+   "close": 1131.7,
+   "close_date": "2026-12-16",
    "layers": {
     "news": 0.0,
-    "sector": -1.6,
-    "technical": -0.59,
-    "relative": -0.49,
+    "sector": -0.62,
+    "technical": -1.4,
+    "relative": -0.5,
     "flow": 0.0,
-    "market": 0.4
-   },
-   "tech_notes": [],
-   "agree": 3,
-   "dir": "DOWN",
-   "confidence": "Low"
-  },
-  {
-   "sym": "ASHOKLEY",
-   "sector": "AUTO",
-   "net": -2.09,
-   "event_score": 0.0,
-   "sector_score": -1.6,
-   "sources": 0,
-   "reasons": [],
-   "sector_reasons": [
-    {
-     "label": "Weak monsoon",
-     "title": "Maharashtra Cabinet Approves ₹5,000 Advance Aid for 1.5 Crore Drought-Hit Farmers",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTc4eWFIdkttWVRvQ3RFdHVHWE1sQU1KVkY0d3hvQ204N2Y1VW5qbEdpOTlBR3QtMlhrSFBMZEJEZDhSYUhYRU9hcDVFX29wVXp1aGllbEZQRTd2QlBsTFgzTTNFRXJSNWhzQTJvVnJJTVFxQnNydmhkSk1DMUZTX0JEbmUxTF8zSndtZ1FCTEd3Tlk2bmNmeHUySnRUck5xTy03NEc2Vm1OREF5TWpreTl2ZlQ?oc=5",
-     "src": "DD News",
-     "time": "2026-12-14T12:58:39+00:00"
-    },
-    {
-     "label": "RBI rate hike",
-     "title": "NBFC FD Rates Turn Attractive After RBI Repo Rate Hike: Check Top Offers",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFlhdEhKTTQ5cHkyWF9DdmRPQm9Seklfa0hOYlhKcVRyQWtwM2psUVkzNERrNnlaYjNiZkE4R1hFZUw1blpXcHZlanVWOXZsMVNLYmU2T252MVlWaUVNNzk0RHo5VEtXSUdfT0Rsd0Y0Q0lJNjl2QkZJUDA3RnZKR3B5c0JTRV9pNFg4Rm10ZEJUZDlWSGh1V0YybUF5YzRqU1h4WWR1Mks3MnpZR3VSNHg2b0RwT3lqY3dKYUVkU1dUQdIBygFBVV95cUxNamRfem9mYksxYkd2dTJ2Y0toemFlZW9LaXF0bm9zM1JycmpodkpOMUhycWtyY2g4cE9CNUNtNzBYRURsSGRkcmtYb3YzdjJqZGdxdjhUQzN3ZFc3aXVQNjk2a0NfX2N3anBqUmRqSlhvTmU4dmRENVVPMURkYnUwVlRNNHIxbldLZDBSbllnVUJncXpVcENnR3hGNFRPWkROZllUQ00yX0VLbURpLVdIeEdFY1loZEpqaXl6NU5EcWtEbExUaFZfelZn?oc=5",
-     "src": "NDTV Profit",
-     "time": "2026-12-14T05:39:01+00:00"
-    }
-   ],
-   "today_chg": 0.31,
-   "two_day_chg": -0.59,
-   "vol_ratio": 0.48,
-   "close": 151.4,
-   "close_date": "2026-12-15",
-   "layers": {
-    "news": 0.0,
-    "sector": -1.6,
-    "technical": -0.85,
-    "relative": -0.04,
-    "flow": 0.0,
-    "market": 0.4
+    "market": 0.0
    },
    "tech_notes": [
     "downtrend (below 20 and 50-day averages)"
    ],
-   "agree": 2,
+   "agree": 3,
+   "dir": "DOWN",
+   "confidence": "Medium"
+  },
+  {
+   "sym": "DRREDDY",
+   "sector": "PHARMA",
+   "net": -1.85,
+   "event_score": -0.46,
+   "sector_score": -0.29,
+   "sources": 0,
+   "reasons": [
+    {
+     "label": "Tax / debt / penalty",
+     "title": "Dr Reddy's Labs Faces Rs 12.11 Lakh GST Penalty Over RCM, ITC Issues for FY23",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORF9MLWpaWGFaYTF4Mi1raE5hWEVSZlBTakV0ajVCdEY5N282bEtYVm1CS3Ixd3FjNFZxT1c5ZzhUclRhTWt1Vjh1SUcta1MwSFNyR0xxRkFYVHM2ZldXUThXOHhrZUU4aXJUUm13S3pUVG5YdjdkTTVJRlhCZHJiVnpaam5vSEJRR1MxckRqOTBvNmtCdG1MbVMtR2RQTmNEdDFZdUJqWEJhcU5ybDIxQkN0ZkkyZHdOVElONWJSTGd3MEVsV09NOUd30gHPAUFVX3lxTE5HQkRCX2pRRk5NZmdaLW9vclctdXZ1a2Y2QVFuYTk3aW83V2dmbXNOQ3B0WHJQSnIwQWZfeDc2THFENTJRRU5LVTh6dElaTzN4eV9CY3M1d19yU1R1OE1mR1ZEbzZ6dnV4aEJPSVJsUnY0U0RDcTRXRlBQR3RXMEE1Z2x4M3ZqR3lFUm9sak4yN1BpWDR4VTNBNXU2Y3l5M2pfVEthT0RIQV9xWWpxNVY5bGxnZnRreTgxeUtiMGNiN3p2WEdvSlUtdndzejg5MA?oc=5",
+     "src": "Medical Dialogues",
+     "time": "2026-12-15T08:15:00+00:00"
+    },
+    {
+     "label": "USFDA / plant issue",
+     "title": "Dr. Reddy’s Resumes Operations After CTO-6 Plant Fire | RDY SEC Filing - Form 6-K",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTg4XzhmWWNFYUxaNU9EMUdJWkpTVHZGUWRxdWhKTlJTdndhMTVYVmVWS00yQlM0NXVxY2RncWl5dlZQWFFxc0hMZnNlVUpwSGFURHVOSDNYM0txYVZuWExtSHYycUo3UzBiaUZGREhZTkFTblhYNUJ2elNHOGxRV3R6bmlkWU9Sci1xX3p1dGJ1aE80UGNtZ1RSa195YVBPamFRby15STV6azk3N3hIRHhWOGF1aG1KN1dUcXlB?oc=5",
+     "src": "StockTitan",
+     "time": "2026-12-14T11:31:38+00:00"
+    },
+    {
+     "label": "Order / contract win",
+     "title": "Dr Reddy's receives ₹12.11 lakh GST penalty order from Odisha authority",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ3RMenl5MThlQkFQWC1TNWVpRVY2QlRuVWRCVlhRWUUyTUZQNWdvRWN2VmZKQUtPOUp6dUtlLW9lNGlySUVteEhyMkY4RElVVVRIcmxIYTZnUS1mcEl0ZG02c1dtcnhmYjhveFdtcWhCR0hkSnNDVFl0VlRLYWFqMng0VU1RVXR4N0JRY2h4SGdrdURWVXI0RTVRTF9wQlFuc2Y5bEpZanY1Y2hkMmdoVjFhVU1kSnUxOGJfS1FlSQ?oc=5",
+     "src": "scanx.trade",
+     "time": "2026-12-14T11:08:16+00:00"
+    }
+   ],
+   "sector_reasons": [
+    {
+     "label": "Rupee strengthening",
+     "title": "Rupee Rises 34 Paise Against US Dollar Amid Inflows",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUZndllVR1BZMnZMQWhSYllxLWNoUHNXLXRWazR6ZkUwcmNRbXJJSjUzRG9tYVlJcjY2YjNJNjVlem83MmxhR1FvNkxKbXJVRFF1b2Jqd0QwalhJTHo1eDZVLTluQkpnT1hveXh4amllXzgxVUkxa1ZERGxWWG1kUnBnb0JmYXYwLWpDQTFET0tvUV9YMU9pbFdCOWhURy1P0gGmAUFVX3lxTE40RVhLNFU5RUNtcVVON3htdkxqTkRST0lCck9WdjQ4M0R1UjFLYUk4Sl9fTjVmZzJWS2FaT1RiTnhNMkpESlRVLUltOVJpMndGbnA1UXVEMUVoejBUMXpPMTNrQnVfY19CSGJsX2F4QV9YOFhWb2pVTWZDMXFHN0dpSzdjY2hfRGJ2Qm1ta2xDUFVOaEdNRGF3Yk9fVl9CdllDSXRUTXc?oc=5",
+     "src": "Rediff MoneyWiz",
+     "time": "2026-12-14T17:37:30+00:00"
+    }
+   ],
+   "today_chg": 0.05,
+   "two_day_chg": 0.4,
+   "vol_ratio": 0.12,
+   "close": 1373.3,
+   "close_date": "2026-12-16",
+   "layers": {
+    "news": -0.46,
+    "sector": -0.29,
+    "technical": -0.6,
+    "relative": -0.5,
+    "flow": 0.0,
+    "market": 0.0
+   },
+   "tech_notes": [],
+   "agree": 4,
+   "dir": "DOWN",
+   "confidence": "Low"
+  },
+  {
+   "sym": "WIPRO",
+   "sector": "IT",
+   "net": -1.72,
+   "event_score": 0.0,
+   "sector_score": -0.62,
+   "sources": 0,
+   "reasons": [],
+   "sector_reasons": [
+    {
+     "label": "Fed tightening / yields up",
+     "title": "Gold eases on prospects of further Fed rate hikes",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1p0RENsNXZYWGR0eU5QR1BfUW44WjRPemVXQTZibFJBS2FEQnNzS2hmSEY5ZmluODZkV0F2ekctSGtlOUFWOF9Qd1Z6dUdVYmtXVGJmVkZIRk5Gbi15T2h1RFN4cHBEUDh6dDZmc2sxZEw1RlhzaWpGMGZXc1VTVTlUbzlfa3h4Zy1VbmtKNC04TFZ4em1IVFRmNjZ1STJwRU1yYjZkX2xkQlVqQlJmTdIBtgFBVV95cUxPSDNMU0plZVk2VEt1Ml9LM3lyU19uWnhOdS1icV9fdTI3NGY0WjQyZGh1VXV5R20teG9Ga2loVEVSVFBvcW9rbWtSNkxIOUVoajB3X3NON2xQQ20zaHhKQzVqZUN0UUQ2TDB6YzJhT1BHdlFORXA5Z1FvRk16WmxQQ29lSUtqaHdBQUJaN1hSODJkU2k2NHFDbEhITUsxRkZpZGtQNDJXcDVsakFRLTlzN2NfY19BZw?oc=5",
+     "src": "The Economic Times",
+     "time": "2026-12-16T02:02:52+00:00"
+    },
+    {
+     "label": "Rupee strengthening",
+     "title": "Rupee Rises 34 Paise Against US Dollar Amid Inflows",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUZndllVR1BZMnZMQWhSYllxLWNoUHNXLXRWazR6ZkUwcmNRbXJJSjUzRG9tYVlJcjY2YjNJNjVlem83MmxhR1FvNkxKbXJVRFF1b2Jqd0QwalhJTHo1eDZVLTluQkpnT1hveXh4amllXzgxVUkxa1ZERGxWWG1kUnBnb0JmYXYwLWpDQTFET0tvUV9YMU9pbFdCOWhURy1P0gGmAUFVX3lxTE40RVhLNFU5RUNtcVVON3htdkxqTkRST0lCck9WdjQ4M0R1UjFLYUk4Sl9fTjVmZzJWS2FaT1RiTnhNMkpESlRVLUltOVJpMndGbnA1UXVEMUVoejBUMXpPMTNrQnVfY19CSGJsX2F4QV9YOFhWb2pVTWZDMXFHN0dpSzdjY2hfRGJ2Qm1ta2xDUFVOaEdNRGF3Yk9fVl9CdllDSXRUTXc?oc=5",
+     "src": "Rediff MoneyWiz",
+     "time": "2026-12-14T17:37:30+00:00"
+    }
+   ],
+   "today_chg": -1.28,
+   "two_day_chg": -2.29,
+   "vol_ratio": 0.35,
+   "close": 191.71,
+   "close_date": "2026-12-16",
+   "layers": {
+    "news": 0.0,
+    "sector": -0.62,
+    "technical": -0.6,
+    "relative": -0.5,
+    "flow": 0.0,
+    "market": 0.0
+   },
+   "tech_notes": [],
+   "agree": 3,
    "dir": "DOWN",
    "confidence": "Low"
   }
  ],
  "stats": {
   "all": {
-   "total": 158,
-   "hits": 82
+   "total": 164,
+   "hits": 86
   },
   "up": {
-   "total": 81,
-   "hits": 46
+   "total": 84,
+   "hits": 47
   },
   "down": {
-   "total": 77,
-   "hits": 36
+   "total": 80,
+   "hits": 39
   },
   "tiers": {
    "High": {
@@ -286,12 +308,12 @@
     "hits": 8
    },
    "Medium": {
-    "total": 92,
-    "hits": 46
+    "total": 95,
+    "hits": 47
    },
    "Low": {
-    "total": 47,
-    "hits": 25
+    "total": 50,
+    "hits": 28
    },
    "Weak signal": {
     "total": 10,
@@ -301,46 +323,118 @@
  },
  "recent": [
   {
+   "date": "2026-12-16",
+   "sym": "WIPRO",
+   "dir": "DOWN",
+   "net": -1.72,
+   "confidence": "Low"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "DRREDDY",
+   "dir": "DOWN",
+   "net": -1.85,
+   "confidence": "Low"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "INFY",
+   "dir": "DOWN",
+   "net": -2.52,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "INDUSINDBK",
+   "dir": "UP",
+   "net": 3.1,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "AXISBANK",
+   "dir": "UP",
+   "net": 3.1,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-16",
+   "sym": "BEL",
+   "dir": "UP",
+   "net": 3.5,
+   "confidence": "Medium"
+  },
+  {
    "date": "2026-12-15",
    "sym": "ASHOKLEY",
    "dir": "DOWN",
    "net": -2.09,
-   "confidence": "Low"
+   "confidence": "Low",
+   "result": {
+    "next_date": "2026-12-16",
+    "chg": -1.4,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-15",
    "sym": "TATAELXSI",
    "dir": "DOWN",
    "net": -2.28,
-   "confidence": "Low"
+   "confidence": "Low",
+   "result": {
+    "next_date": "2026-12-16",
+    "chg": -2.03,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-15",
    "sym": "HEROMOTOCO",
    "dir": "DOWN",
    "net": -2.3,
-   "confidence": "Low"
+   "confidence": "Low",
+   "result": {
+    "next_date": "2026-12-16",
+    "chg": -1.18,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-15",
    "sym": "AXISBANK",
    "dir": "UP",
    "net": 3.19,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-16",
+    "chg": -0.78,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-15",
    "sym": "BEL",
    "dir": "UP",
    "net": 3.9,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-16",
+    "chg": -0.2,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-15",
    "sym": "LT",
    "dir": "UP",
    "net": 5.0,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-16",
+    "chg": 2.04,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-11",
@@ -437,89 +531,15 @@
     "chg": -1.28,
     "hit": true
    }
-  },
-  {
-   "date": "2026-12-10",
-   "sym": "SWIGGY",
-   "dir": "DOWN",
-   "net": -2.75,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-11",
-    "chg": 7.32,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "sym": "MAZDOCK",
-   "dir": "UP",
-   "net": 3.73,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-11",
-    "chg": -0.43,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "sym": "HINDALCO",
-   "dir": "UP",
-   "net": 3.84,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-11",
-    "chg": -0.54,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "sym": "HAL",
-   "dir": "UP",
-   "net": 5.54,
-   "confidence": "High",
-   "result": {
-    "next_date": "2026-12-11",
-    "chg": 0.27,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "sym": "TVSMOTOR",
-   "dir": "DOWN",
-   "net": -2.65,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-10",
-    "chg": -1.91,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "sym": "BAJAJ-AUTO",
-   "dir": "DOWN",
-   "net": -2.88,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-11",
-    "chg": -0.36,
-    "hit": true
-   }
   }
  ],
  "scanned": 111,
- "market_regime": 1,
+ "market_regime": 0,
  "sector_effects": {
   "DEFENCE": 2.0,
-  "IT": -2.0,
-  "NEWAGE": -1.12,
-  "PHARMA": -0.96,
-  "FMCG": -0.7,
-  "AUTO": -2.0,
-  "REALTY": -1.44
+  "IT": -0.78,
+  "METALS": 0.64,
+  "REALTY": -0.54,
+  "BANK": 0.9
  }
 }
