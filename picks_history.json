@@ -2273,83 +2273,113 @@
   "sym": "BEL",
   "dir": "UP",
   "net": 3.5,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-17",
+   "chg": -0.05,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-16",
   "sym": "AXISBANK",
   "dir": "UP",
   "net": 3.1,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-17",
+   "chg": -0.72,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-16",
   "sym": "INDUSINDBK",
   "dir": "UP",
   "net": 3.1,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-17",
+   "chg": 0.39,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-16",
   "sym": "INFY",
   "dir": "DOWN",
   "net": -2.52,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-17",
+   "chg": -2.89,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-16",
   "sym": "DRREDDY",
   "dir": "DOWN",
   "net": -1.85,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-12-17",
+   "chg": 1.76,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-16",
   "sym": "WIPRO",
   "dir": "DOWN",
   "net": -1.72,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-12-17",
+   "chg": -0.51,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-17",
   "sym": "LT",
   "dir": "UP",
-  "net": 3.81,
+  "net": 3.72,
   "confidence": "Medium"
  },
  {
   "date": "2026-12-17",
-  "sym": "INDUSINDBK",
+  "sym": "HINDALCO",
   "dir": "UP",
-  "net": 3.77,
-  "confidence": "Medium"
+  "net": 2.53,
+  "confidence": "Low"
  },
  {
   "date": "2026-12-17",
   "sym": "BEL",
   "dir": "UP",
-  "net": 3.5,
-  "confidence": "Medium"
+  "net": 2.43,
+  "confidence": "Low"
  },
  {
   "date": "2026-12-17",
   "sym": "HEROMOTOCO",
   "dir": "DOWN",
-  "net": -3.06,
+  "net": -5.06,
+  "confidence": "High"
+ },
+ {
+  "date": "2026-12-17",
+  "sym": "SBIN",
+  "dir": "DOWN",
+  "net": -2.84,
   "confidence": "Medium"
  },
  {
   "date": "2026-12-17",
-  "sym": "PNB",
+  "sym": "MPHASIS",
   "dir": "DOWN",
-  "net": -2.58,
+  "net": -2.66,
   "confidence": "Medium"
- },
- {
-  "date": "2026-12-17",
-  "sym": "BANDHANBNK",
-  "dir": "DOWN",
-  "net": -1.83,
-  "confidence": "Low"
  }
 ]
