@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-18T15:55:20.592356+00:00",
+ "generated": "2026-12-18T20:27:04.059366+00:00",
  "bias": {
-  "score": -15.99,
+  "score": -16.29,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "NEWAGE",
-    "score": -9.36,
+    "score": -10.23,
     "stocks": "Zomato, Paytm, Nykaa"
    },
    {
+    "sector": "DEFENCE",
+    "score": 9.66,
+    "stocks": "HAL, BEL"
+   },
+   {
     "sector": "OMC",
-    "score": -7.98,
+    "score": -9.15,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -7.98,
+    "score": -9.15,
     "stocks": "IndiGo"
    },
    {
-    "sector": "DEFENCE",
-    "score": 7.98,
-    "stocks": "HAL, BEL"
-   },
-   {
     "sector": "UPSTREAM",
-    "score": 6.52,
+    "score": 7.36,
     "stocks": "ONGC, Oil India"
    },
    {
@@ -37,6 +37,30 @@
   ]
  },
  "news": [
+  {
+   "region": "Japan",
+   "flag": "🇯🇵",
+   "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+   "src": "Reuters",
+   "time": "2026-12-18T16:46:35+00:00",
+   "level": "High",
+   "score": 1.61,
+   "label": "Yen carry-trade risk",
+   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
+   "confirmed_by": 2,
+   "sources": [
+    "Business Standard",
+    "Reuters"
+   ],
+   "sectors": [
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
   {
    "region": "US",
    "flag": "🇺🇸",
@@ -51,6 +75,34 @@
    "confirmed_by": 1,
    "sources": [
     "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
+   "src": "WSJ",
+   "time": "2026-12-18T14:40:28+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "WSJ"
    ],
    "sectors": [
     {
@@ -165,11 +217,49 @@
    ]
   },
   {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "Can Saudi still lure $100 billion a year? Iran war and Houthi attacks shake Vision 2030",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdDFMeG5kMmFKcVZzNFFaX21MZUlwaXVmeEw1QUN1bDNaR0xaQ3A5OC1FYWdKeVdHdFF5THRnVGNOY0JTcXQ2MG04RWZIaGtCaHRvOVo0dHdrUF85MDdfMUNTdzNOVkFTTlliY2hoVDY0VW9OdGFNbGZDZWpQWDduTlZvSGRzM1pIOG1WNTJWWU00MnZUUVh3X0pTbGFYWDJWOXZPQ3hkbVlSNWJyalhIXzU0LWNaMFZvUnlEV0ttMzA5VFowcHk2VVNUbVFqSXpSZjU4VtIB2wFBVV95cUxPd1Q5YS1sVzRVZ2NPalNMNjJqa3U5LVNqZGZqZ25NMjU3alJIMmlIdnBQcnhrbzJHWEpRNWg0QUgzM3lWVnJKWGxudEtMSHlMMjFuRXhjLUhVOEQ1VHJrX3ZJMlR6VldpZ3djeDhBcDNZbFRqa2NiQko1bUxKT05qYUUzdUU0VDFhMHJUa0hrREFLLUlTTG44NXVzQVR0RkpoNFBBVzJOUjJfRGFrU0hSeUdBbnpjc2YtR0RVZFJsWGhLeDZ2QmxITWRtQXR6ZUxuSnZfN210NlRaa0k?oc=5",
+   "src": "The Financial Express",
+   "time": "2026-12-18T16:41:38+00:00",
+   "level": "Medium",
+   "score": 1.4,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Financial Express"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
    "region": "Japan",
    "flag": "🇯🇵",
    "title": "Yen Pares Gains After BOJ Raises Rates With Two Dissents",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5",
-   "src": "Bloomberg.com",
+   "src": "Bloomberg",
    "time": "2026-12-18T14:26:35+00:00",
    "level": "Medium",
    "score": 1.4,
@@ -177,7 +267,7 @@
    "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
    "confirmed_by": 1,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg"
    ],
    "sectors": [
     {
@@ -191,9 +281,9 @@
    "region": "Middle East",
    "flag": "🌍",
    "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5",
    "src": "Al Jazeera",
-   "time": "2026-12-18T13:41:15+00:00",
+   "time": "2026-12-18T13:42:04+00:00",
    "level": "Medium",
    "score": 1.4,
    "label": "Middle East conflict",
@@ -222,29 +312,6 @@
      "sector": "UPSTREAM",
      "dir": 1,
      "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Japan",
-   "flag": "🇯🇵",
-   "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
-   "src": "Reuters",
-   "time": "2026-12-18T13:26:28+00:00",
-   "level": "Medium",
-   "score": 1.4,
-   "label": "Yen carry-trade risk",
-   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
-   "confirmed_by": 1,
-   "sources": [
-    "Reuters"
-   ],
-   "sectors": [
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
   },
@@ -310,11 +377,49 @@
    ]
   },
   {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "ECB raises interest rates for third time in 2026 amid Iran war energy inflation",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMV9NV29YTjBBcXJZVHNpeVYtLUtsSVBfOEc0alp6TkYyWGZNNGk3QmJVZUg2Wk1DMmZwbFBkUktDZzhsdGtXbTdydmh6dEtHdHRoZWhoVGlNdnYxTXktZWF6YlRkcnZLeWJSdHVCLTR6aF9iTmhKWkw5Y1c5UGFUUTl2WS1mcmMzMlhRUGFJQTRGYmx3ZVljSjdBZ9IBmwFBVV95cUxQbEdJREhYa1FxTzZRYzFwZnFZZlRhSE9aMHlIQ0VkRUVJRTQxeWo0cWpHblgyTDdKdno1VVpzVEttUTB4V19VYXFnTExvOVVlTE1ITXJxTnNjY0dET21RMV9RdkQwcm1IeDc3OVBYTW5KN3ljdDM2dUtlTDgyRGVwd0loNUFzQmxrYU5tNUdKbnEzY1YtblE2UkFTbw?oc=5",
+   "src": "DW.com",
+   "time": "2026-12-18T08:54:26+00:00",
+   "level": "Medium",
+   "score": 1.4,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "DW.com"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
    "region": "Japan",
    "flag": "🇯🇵",
    "title": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5",
-   "src": "Bloomberg.com",
+   "src": "Bloomberg",
    "time": "2026-12-18T08:47:51+00:00",
    "level": "Medium",
    "score": 1.4,
@@ -322,7 +427,7 @@
    "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
    "confirmed_by": 1,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg"
    ],
    "sectors": [
     {
@@ -333,48 +438,40 @@
    ]
   },
   {
-   "region": "Japan",
-   "flag": "🇯🇵",
-   "title": "Investors react to BOJ's decision to raise rates",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak5ubGEyMlZsTnJnN3NxMlh2ZmNhM0tOemlTM21DSWRhRnBQOTRqLTl4cU1YcGk5aFZuV2R1YW85a0lyS2ItZ1hFaF9vdXNabFBIRDZzSzNDZWEyRTMzMWZ6REljSHY2dUF3ZnFUdUx6dWJuRHFHMlc2bFlzcDlVLVNCenFFclMzbWxKNlp3YUpTMm5laHc?oc=5",
-   "src": "Reuters",
-   "time": "2026-12-18T07:13:53+00:00",
-   "level": "Medium",
-   "score": 1.4,
-   "label": "Yen carry-trade risk",
-   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
-   "confirmed_by": 1,
-   "sources": [
-    "Reuters"
-   ],
-   "sectors": [
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "Japan",
-   "flag": "🇯🇵",
-   "title": "Bank of Japan raises interest rates to 31-year high of 1.5% as inflation accelerates",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYnRWWkRUNEtfQnFpcmNuaEYtMHAxcC1CTzhKbjhYaFZLbWtORGdKOE1FLVc2M2RaWnozeWpfdV9zT0x1aWo0cjlsa2hPbm9mVTJpb1VMekh3N1JRRWVOdnlmOEtiZDlCODNXSThIZkI3aVg5dGdQQzZEZExQRmtEeHdYaGViT1ZfUUdCVzFqbzYwRXQ5cjlLYjJjRHVueldSNDI2U21JOEVKVjR6S0xRa00zek1PRThKMXY4MHRwVnhoZkZpa2hQUkZ0a3QtTWRNNFhwb05PWkFveHNwVGVsblRpR3ppdC1seWlQUnJ2akZnai0wMm5XM1lUNHpxREtLOGtZ0gGIAkFVX3lxTE9QMVhEWGY5Z3BkYVo5dTVDWGVwaTI3ZTBQVmxKTFp1Q2VPdm9zYzlvVzJXb09tTkNWUlBZMjRvbDlvM2pUOTdxc01iNGVKQ0s1S3A1Z0hwZkdiRFFIZXg2U2R0LTg3N1hpZ05WZTI5VFpiZlBlRUdyOGY0cDM1ZE1aZ3Z5SXd1Mzgyb0dRRFF2WldqWFFfem9hWVdya0dTb1VXU0RnQl9raTh1TXVMTWUzSThsdWZaQzd6aWZ6dTM5cUtsdVQ4RWxmRGFWeXE0Z3NJMFVUSFN5M3VMdF91RC1oblpXYTBaRlFqcFkzdVFkWGtvTE5SZXN6YTFvNkhySHJoa1dZbEZVQg?oc=5",
+   "region": "Global",
+   "flag": "🌐",
+   "title": "Rupee falls 20 paise to 92.29 as dollar, crude prices rise",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXhiRElpeC1oRVVhMUwxNHN1WXNqamZSR3JJY3JESzE1T20tV0Z1TGR1bGxLS3VDTlhlOThiX2kyZ1JYVzZ2bUNBR2hDenVXOHVaUm5MTXh3NV9WaXNlekxuYm9OeXZxUzZYRnZwMEJORjY0RmNhVFdsTFVhYkExNFAwVGhBcGxuUUpkVi1BSk8yLXhzaGNsdnZLSWtvXzFnVWc0ei11UWpUQU9sUjZ3LU5OWVFrNTJ2N0lWVVRaZF9rTWvSAcgBQVVfeXFMTnR3eFZ2OUFSQm5VM3pfRUNnUDZDYkowMnBqa3J1ZzllOEZ3a0VURHVDWTBfSkFldl9aQ1dNT0g0Wjh0V0F4b1BjZEZ3V3J1MWY5MXNFTG1xcmdzSUd4UnRkdTFmd19PRnJZbVlyTnJkb2ljNnd3dlNCMGdrUjcyUlpldVprMEl3cEFOQkc2cVVtV01wNFV4VzRERHBLM0tjWXlfU1lPVGZOSEo2NGUzRDJzVG5JeElncGRubGpXMXZja0tibllfdEg?oc=5",
    "src": "The Economic Times",
-   "time": "2026-12-18T04:42:38+00:00",
+   "time": "2026-12-18T01:27:21+00:00",
    "level": "Medium",
-   "score": 1.4,
-   "label": "Yen carry-trade risk",
-   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
+   "score": 1.28,
+   "label": "Crude oil rising",
+   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
    "confirmed_by": 1,
    "sources": [
     "The Economic Times"
    ],
    "sectors": [
     {
-     "sector": "NEWAGE",
+     "sector": "OMC",
      "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "PAINT",
+     "dir": -1,
+     "stocks": "Asian Paints"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
     }
    ]
   },
@@ -407,40 +504,25 @@
    ]
   },
   {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
-   "src": "CNBC",
-   "time": "2026-12-17T16:04:38+00:00",
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "AI-Fueled Hacks Lift Wall Street? CrowdStrike, Zscaler Jump 7% As Cybersecurity Stocks Push S&P, Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFJaNlN5eEdxYTlMQ2F6NktxZUtpM2tkQ0hsU09lXzV4SzEtOU51Y3N6Qk1BM0JoMm5nZ0Q0VnNLVXVxTzBmcFZMTnU5Y2lrTDZhd3BOazdQSWNGMTVUeVRCaWF5Z045cXEyMjdaRW1vemRqVUJVa1oxc3I0T0d1UTlLTXp4WDhuV05Fc0NtWWFabG1rY2o2d0xhX004bUY5c3JPeU15RXRpWFlPNnpyMmpxZkJXWW5sYldfaV94SUlfLWRtaFcxLVJyakF1SmM1QVVhUHNrZjZoNVHSAeMBQVVfeXFMTjdHNTBXajJkTkdwWmJFai1DMGlyVDVXd3k2VWdkdXROZWZiUnVlLWM5ZE55a2lVYlprVndBZWtwcUpmckJYU3k1cEZFVE1HVWhUQktnbDg2aWJ4ckw0SldxSG5DNWliOXZ4MVczekJqaXFObVFjdVZ4ZjB5eHAxQnpuT3NzTnk5bVphc1FZaXhfR2tidTlwaE03ZjZwdUhKRW8wMlZWQjBjQjRnOHQyRUdJQVFsV1hEdXZ4ZUtPd0g4QURKcGNid3V1T2JseGxjTEd6N05nTV9TTFg5QjZhTXNheFU?oc=5",
+   "src": "NDTV Profit",
+   "time": "2026-12-18T18:25:01+00:00",
    "level": "Medium",
-   "score": 1.28,
-   "label": "Crude oil rising",
-   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "score": 1.2,
+   "label": "Global equity rally",
+   "why": "Global risk-on tends to lift Indian shares, led by IT and large caps.",
    "confirmed_by": 1,
    "sources": [
-    "CNBC"
+    "NDTV Profit"
    ],
    "sectors": [
     {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "PAINT",
-     "dir": -1,
-     "stocks": "Asian Paints"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "UPSTREAM",
+     "sector": "IT",
      "dir": 1,
-     "stocks": "ONGC, Oil India"
+     "stocks": "TCS, Infosys, Wipro"
     }
    ]
   },
@@ -542,6 +624,29 @@
    ]
   },
   {
+   "region": "Japan",
+   "flag": "🇯🇵",
+   "title": "Bank of Japan raises interest rates to 31-year high of 1.5% as inflation accelerates",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYnRWWkRUNEtfQnFpcmNuaEYtMHAxcC1CTzhKbjhYaFZLbWtORGdKOE1FLVc2M2RaWnozeWpfdV9zT0x1aWo0cjlsa2hPbm9mVTJpb1VMekh3N1JRRWVOdnlmOEtiZDlCODNXSThIZkI3aVg5dGdQQzZEZExQRmtEeHdYaGViT1ZfUUdCVzFqbzYwRXQ5cjlLYjJjRHVueldSNDI2U21JOEVKVjR6S0xRa00zek1PRThKMXY4MHRwVnhoZkZpa2hQUkZ0a3QtTWRNNFhwb05PWkFveHNwVGVsblRpR3ppdC1seWlQUnJ2akZnai0wMm5XM1lUNHpxREtLOGtZ0gGIAkFVX3lxTE9QMVhEWGY5Z3BkYVo5dTVDWGVwaTI3ZTBQVmxKTFp1Q2VPdm9zYzlvVzJXb09tTkNWUlBZMjRvbDlvM2pUOTdxc01iNGVKQ0s1S3A1Z0hwZkdiRFFIZXg2U2R0LTg3N1hpZ05WZTI5VFpiZlBlRUdyOGY0cDM1ZE1aZ3Z5SXd1Mzgyb0dRRFF2WldqWFFfem9hWVdya0dTb1VXU0RnQl9raTh1TXVMTWUzSThsdWZaQzd6aWZ6dTM5cUtsdVQ4RWxmRGFWeXE0Z3NJMFVUSFN5M3VMdF91RC1oblpXYTBaRlFqcFkzdVFkWGtvTE5SZXN6YTFvNkhySHJoa1dZbEZVQg?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-18T04:42:38+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Yen carry-trade risk",
+   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
    "region": "US",
    "flag": "🇺🇸",
    "title": "BOJ raises rates to 1.5%; most hikes in a single year since 1989",
@@ -561,6 +666,44 @@
      "sector": "NEWAGE",
      "dir": -1,
      "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "Iran hits at least 8 oil tankers in 24 hours across Gulf, highest daily toll of war",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0tvSjVmbVJvRUJYX1Q1NXZiZWtOQ2xVQmZmcjlMWndiT3NOVDB1Z1ZvX3pzakpVQ1o2dWxoZU1mZUttTDFpNlRLY1BBUDV3LXlNczRMNXJBMWVodW1QVmEtbmVISXB2dk16QmJVcGItTEs3NzJxU0xNSDA5RWdvZ2laUXRhaElBeDhaZ0t6Tlc4VUhqbk52emtUY0hzSkY3OVZpaDloRGltdWxGWVBPVQ?oc=5",
+   "src": "The Business Standard",
+   "time": "2026-12-18T02:55:00+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Business Standard"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
     }
    ]
   },
@@ -607,7 +750,7 @@
    "flag": "🇯🇵",
    "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
-   "src": "Bloomberg.com",
+   "src": "Bloomberg",
    "time": "2026-12-17T23:30:58+00:00",
    "level": "Medium",
    "score": 1.12,
@@ -615,7 +758,7 @@
    "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
    "confirmed_by": 1,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg"
    ],
    "sectors": [
     {
@@ -630,7 +773,7 @@
    "flag": "🇯🇵",
    "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVWNNUWx4MXVwbzNKVEtVM3Axam4yWExodjNndlVRMVIzb2Zqbmd4Q1NwU2pDNExncUI3YzlLaU9MYTRtcEpoSGluY1UtT0JwakppckhGeXFua0JiU3Z3QlV6ZGQybzNDckd3U2dwOFJiZW1IMFRrdEFlSVVLbWszdGkwcEoxXy1pM1kydkE5X25zVy0yN2pILWowVDFkLU1HR09oSVRKamFEUTdTMEZ2Rk1XVzM?oc=5",
-   "src": "Bloomberg.com",
+   "src": "Bloomberg",
    "time": "2026-12-17T23:04:06+00:00",
    "level": "Medium",
    "score": 1.12,
@@ -638,7 +781,7 @@
    "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
    "confirmed_by": 1,
    "sources": [
-    "Bloomberg.com"
+    "Bloomberg"
    ],
    "sectors": [
     {
@@ -653,7 +796,7 @@
    "flag": "🌐",
    "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw?oc=5",
-   "src": "Bloomberg.com",
+   "src": "Bloomberg",
    "time": "2026-12-17T21:50:18+00:00",
    "level": "Medium",
    "score": 1.12,
@@ -661,83 +804,7 @@
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
    "sources": [
-    "Bloomberg.com"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "Iran attacks most tankers in single day since start of war",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
-   "src": "Al Jazeera",
-   "time": "2026-12-17T19:48:29+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "Al Jazeera"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "ECB raises interest rates for third time in 2026 amid Iran war energy inflation",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMV9NV29YTjBBcXJZVHNpeVYtLUtsSVBfOEc0alp6TkYyWGZNNGk3QmJVZUg2Wk1DMmZwbFBkUktDZzhsdGtXbTdydmh6dEtHdHRoZWhoVGlNdnYxTXktZWF6YlRkcnZLeWJSdHVCLTR6aF9iTmhKWkw5Y1c5UGFUUTl2WS1mcmMzMlhRUGFJQTRGYmx3ZVljSjdBZ9IBmwFBVV95cUxQbEdJREhYa1FxTzZRYzFwZnFZZlRhSE9aMHlIQ0VkRUVJRTQxeWo0cWpHblgyTDdKdno1VVpzVEttUTB4V19VYXFnTExvOVVlTE1ITXJxTnNjY0dET21RMV9RdkQwcm1IeDc3OVBYTW5KN3ljdDM2dUtlTDgyRGVwd0loNUFzQmxrYU5tNUdKbnEzY1YtblE2UkFTbw?oc=5",
-   "src": "DW.com",
-   "time": "2026-12-17T15:58:45+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "DW.com"
+    "Bloomberg"
    ],
    "sectors": [
     {
@@ -788,85 +855,85 @@
  ],
  "videos": [
   {
-   "id": "V4TgTGGeAyg",
-   "title": "Share Market Live | Sensex & Nifty LIVE | India Trade Deals | PM Modi | Donald Trump | Dec 18, 2026",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-18T15:10:45+00:00",
-   "thumb": "https://i.ytimg.com/vi/V4TgTGGeAyg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=V4TgTGGeAyg",
-   "business": true
-  },
-  {
-   "id": "_01NWbcOxhU",
-   "title": "Who is to blame for Nvidia chips reaching China? | The 8:30",
+   "id": "zBSRH-h4AQ8",
+   "title": "What Wall Street Is Watching Before the Holidays | Market Hang",
    "channel": "Yahoo Finance",
-   "published": "2026-12-18T14:52:26+00:00",
-   "thumb": "https://i.ytimg.com/vi/_01NWbcOxhU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=_01NWbcOxhU",
+   "published": "2026-12-18T20:12:57+00:00",
+   "thumb": "https://i.ytimg.com/vi/zBSRH-h4AQ8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zBSRH-h4AQ8",
    "business": true
   },
   {
-   "id": "qkOosNi8bi0",
-   "title": "AI-Powered Cyberattacks In US: State Department, Major Banks Face Fresh Threats",
+   "id": "ubmG2UNOfHc",
+   "title": "LIVE: Protesters rally against ICE at LAX airport",
+   "channel": "Reuters",
+   "published": "2026-12-18T20:03:39+00:00",
+   "thumb": "https://i.ytimg.com/vi/ubmG2UNOfHc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ubmG2UNOfHc",
+   "business": false
+  },
+  {
+   "id": "knHD7ax4lBE",
+   "title": "Why did Micron's stock fall after a good quarter? | The 8:30",
+   "channel": "Yahoo Finance",
+   "published": "2026-12-18T20:00:11+00:00",
+   "thumb": "https://i.ytimg.com/vi/knHD7ax4lBE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=knHD7ax4lBE",
+   "business": true
+  },
+  {
+   "id": "hOf3Lsp932w",
+   "title": "LIVE: Protesters rally against ICE at LAX airport",
+   "channel": "Reuters",
+   "published": "2026-12-18T19:15:44+00:00",
+   "thumb": "https://i.ytimg.com/vi/hOf3Lsp932w/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=hOf3Lsp932w",
+   "business": false
+  },
+  {
+   "id": "NuA2cjcR7Q0",
+   "title": "President Milei Urges US Firms To Invest In Argentina | Pitches Vaca Muerta, Copper & AI",
    "channel": "CNBC-TV18",
-   "published": "2026-12-18T14:49:26+00:00",
-   "thumb": "https://i.ytimg.com/vi/qkOosNi8bi0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=qkOosNi8bi0",
+   "published": "2026-12-18T18:30:11+00:00",
+   "thumb": "https://i.ytimg.com/vi/NuA2cjcR7Q0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=NuA2cjcR7Q0",
    "business": true
   },
   {
-   "id": "DSpGOue3mpo",
-   "title": "Goldman’s Kaplan on Fed Policy, US Economy, AI Impact",
+   "id": "6_EXclNoX54",
+   "title": "Micron Outlook Derails Wall Street Rally",
    "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-18T14:19:59+00:00",
-   "thumb": "https://i.ytimg.com/vi/DSpGOue3mpo/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=DSpGOue3mpo",
+   "published": "2026-12-18T18:16:01+00:00",
+   "thumb": "https://i.ytimg.com/vi/6_EXclNoX54/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=6_EXclNoX54",
    "business": true
   },
   {
-   "id": "8k03n7Ze5DQ",
-   "title": "Six Indian Seafarers Stuck on Cargo Ship in Karachi, Families Urge Government to Act",
-   "channel": "Moneycontrol",
-   "published": "2026-12-18T13:45:24+00:00",
-   "thumb": "https://i.ytimg.com/vi/8k03n7Ze5DQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=8k03n7Ze5DQ",
-   "business": true
-  },
-  {
-   "id": "EtW3gRQIttk",
-   "title": "Piyush Goyal Decodes India’s 3 FTAs: Canada, US, EU Open 50% of World Economy for Indian Exports",
-   "channel": "Moneycontrol",
-   "published": "2026-12-18T13:00:06+00:00",
-   "thumb": "https://i.ytimg.com/vi/EtW3gRQIttk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=EtW3gRQIttk",
-   "business": true
-  },
-  {
-   "id": "00zyr0qMcZk",
-   "title": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
+   "id": "HVDm03G76s0",
+   "title": "Where Real Estate Investors See Opportunity",
    "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-18T12:59:03+00:00",
-   "thumb": "https://i.ytimg.com/vi/00zyr0qMcZk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=00zyr0qMcZk",
+   "published": "2026-12-18T18:13:25+00:00",
+   "thumb": "https://i.ytimg.com/vi/HVDm03G76s0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=HVDm03G76s0",
    "business": true
   },
   {
-   "id": "2Dkbk9MaEH8",
-   "title": "Market Talk: 'The Bank of Japan are playing catch-up'",
-   "channel": "Reuters",
-   "published": "2026-12-18T12:38:21+00:00",
-   "thumb": "https://i.ytimg.com/vi/2Dkbk9MaEH8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=2Dkbk9MaEH8",
-   "business": false
+   "id": "RLtfg1ixkGQ",
+   "title": "WATCH: Trump Wants Lower Interest Rates, Expresses Disappointment With Warsh 'SO FAR | N18G",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-18T17:39:36+00:00",
+   "thumb": "https://i.ytimg.com/vi/RLtfg1ixkGQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=RLtfg1ixkGQ",
+   "business": true
   },
   {
-   "id": "xwDr374sOtc",
-   "title": "Japan interest rates, Howard Lutnick and tech stocks Santa rally | Morning Bid",
-   "channel": "Reuters",
-   "published": "2026-12-18T10:37:04+00:00",
-   "thumb": "https://i.ytimg.com/vi/xwDr374sOtc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=xwDr374sOtc",
-   "business": false
+   "id": "bv61jf356Jg",
+   "title": "Golden State Valkyries Honored! What Happened Next Left Everyone Talking",
+   "channel": "Moneycontrol",
+   "published": "2026-12-18T17:34:30+00:00",
+   "thumb": "https://i.ytimg.com/vi/bv61jf356Jg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=bv61jf356Jg",
+   "business": true
   },
   {
    "id": "gF1K2KSO2xE",
@@ -876,24 +943,6 @@
    "thumb": "https://i.ytimg.com/vi/gF1K2KSO2xE/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=gF1K2KSO2xE",
    "business": false
-  },
-  {
-   "id": "uzj5hxUVa3M",
-   "title": "How the US and China pushed Europe towards India | Berlin Briefing Podcast",
-   "channel": "DW News",
-   "published": "2026-12-18T01:15:00+00:00",
-   "thumb": "https://i.ytimg.com/vi/uzj5hxUVa3M/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=uzj5hxUVa3M",
-   "business": false
-  },
-  {
-   "id": "hRbYC7zDbgw",
-   "title": "Wall Street Just Found a Way to Pay for AI | Deirdre Bosa Live",
-   "channel": "Yahoo Finance",
-   "published": "2026-12-17T22:10:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/hRbYC7zDbgw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=hRbYC7zDbgw",
-   "business": true
   }
  ],
  "channels_ok": [
