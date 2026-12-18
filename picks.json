@@ -1,12 +1,117 @@
 {
- "generated": "2026-12-17T17:27:13.374231+00:00",
- "date": "2026-12-17",
+ "generated": "2026-12-18T17:07:21.341425+00:00",
+ "date": "2026-12-18",
  "picks_up": [
+  {
+   "sym": "HAL",
+   "sector": "DEFENCE",
+   "net": 3.84,
+   "event_score": 1.2,
+   "sector_score": 1.6,
+   "sources": 1,
+   "reasons": [
+    {
+     "label": "Broker upgrade",
+     "title": "IAF to accept 25 Tejas Mk1A fighter jets with concessions from HAL: What makes the upgraded aircraft more",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNC1pS0pTZmpuRUotelVMOEpjUnYtdlJLSGFqTlZFNlF3bkwzM2FSVGQzVVZMb0NtQ05ZNE41SzJMN2tGaXlnSUx1dU05MWhyandKSDA2SVFxampsZ3FqYzhfRGxTeldLblhCVzhtVDllTUZELUF5VDR3RWNQYS1rZW9ySWhPaWRwbGQ1c0lhU3ZGUUxBWG1UOVo4RWQ2SUNwUnRDenQ3RE5tSnZXLXNFZjRJdThXV3h0cFFMS0xUN0I4T2NSZEFtTG5DakEtXzNnMGF5YU9MM2szWnM1RXFRLVI4aS1YSURtSENUOURrOHUwR2I0eWtkNVk3MXFGQU12OFZyLW9UeUVIeGkyTENORGo0SzlNUGw5ZDh1R3BB0gGjAkFVX3lxTE1JQkZrSmNYNHdNakFReDNHcUNfRXdVTE5oY2hFRFR2LVRSWGQwU3oyYlNHaW5pMUpLMEFwRHd2bVE3UGoxdGlnbDhOcDdZYThvVlBBNUlIWjB0dHhRTy1KRnJDaGlybllBT29tblBxQmdHQTRfMnAxNndoLTVhUVZWTUhaUVhISl9EOHpCX2N6MFRic2ZGc0tHbG1mdFJfOVBQdHp5VjJVZklkZ0NVMXRkRWdlcmNnSnM1NHRObmxVYUtMcXFNN3Jra3VvWldOMlFoWnZ5QklZdGltTHlUWWxjdDdVZzFmUG9CdVJBRGJsaXVrenhnX0hrUm1BYTRQajFSZTRRR281YnZNTVNEWm9hZEV5N1RZUU9ISzJrR1JUX0cxcw?oc=5",
+     "src": "The Economic Times",
+     "time": "2026-12-18T13:43:52+00:00"
+    }
+   ],
+   "sector_reasons": [
+    {
+     "label": "Geopolitical tension",
+     "title": "Crude Oil Prices Rise 1.7% as Middle East Tensions Escalate",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0VWa1F6SEQxblRkUzhSVWtSbVl2ejhKZHR4U2lWVHdzZ1p2Zy1HS0lBRk9paWlVUWNaWld0OXlVX1hzZ0JDN1oxRk1mTGQ2Z0VSUk93R0xFbFY0UnlwczRLdUVVY2xTUERseC1vRjNqQm9ocy1JcFV0LXZYVXpsQXdWQUxZdS1ud0x3WHUzNHpOOFJCd3QybWoxdGt3bUF3WEh3RlBzLWZDQW5fREFKSzNxLTA3SjM4Z1c1T29hZw?oc=5",
+     "src": "HDFC Sky",
+     "time": "2026-12-17T04:36:22+00:00"
+    },
+    {
+     "label": "Defence orders / approvals",
+     "title": "Digilogic Systems Limited Wins ₹4.84 Crore Defence Order",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkdxWmJxWmthNHhhZEhSQTJFS0hKZG9sMjhKT2lIS3paNTFKak4tSFBMUHNWQ3NfcnlldFdyU3d3UngtaXpWUkUxcGgtSnZOMGtXejBKWl9sTV9GdUxySzlzejRhVkUzZWd4N3F2cGdzQXk5dzQ5Y29Ca1N4dTRCUkhsUms?oc=5",
+     "src": "Multibagg AI",
+     "time": "2026-12-18T09:03:09+00:00"
+    }
+   ],
+   "today_chg": 2.5,
+   "two_day_chg": 1.39,
+   "vol_ratio": 0.78,
+   "close": 5561.5,
+   "close_date": "2026-12-18",
+   "layers": {
+    "news": 1.2,
+    "sector": 1.6,
+    "technical": 1.08,
+    "relative": 0.36,
+    "flow": 0.0,
+    "market": -0.4
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)"
+   ],
+   "agree": 4,
+   "dir": "UP",
+   "confidence": "Medium"
+  },
+  {
+   "sym": "HINDALCO",
+   "sector": "METALS",
+   "net": 3.4,
+   "event_score": 0.94,
+   "sector_score": 0.51,
+   "sources": 0,
+   "reasons": [
+    {
+     "label": "Order / contract win",
+     "title": "HCC secures Rs 204 crore repeat order from Hindalco",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3RtTG1OZi03alZpUWlzclJnTzhUS2hlalpaV2xEU3VkQWswYUpUc3NtSXdkMFYwNTc1SzYxOFJJT2NZRndLaWhXc1hzY0c3S1ZCd1hmNkc2Sld2aUtONWJRQkZDSlp0VUZ2SVg3SWc0YUJIWFlqTXI4bHFOUUxrZXhSWlpwRk1iVXV2TS00Ym9BM2ZyWTd3cHdRcFR5U0E?oc=5",
+     "src": "Construction Week India",
+     "time": "2026-12-18T06:36:27+00:00"
+    },
+    {
+     "label": "Acquisition / partnership",
+     "title": "Hindalco stock: Rio Tinto explores Mahan smelter joint venture",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHN5b3lKYkY2cmM1Ti1pRnhyUXVHcHpxazJEdk9KcXlIT0E5Y1FVRjhmOWhuaEpkaVdMSkFhYWgzM0lBT3FpUE1QdlNTaHZIREt1THdSVVZacE5HMTJZZ25LR2hoRUN2ZXdiUHAzeTBEdDNrcWNSSXk1VTFkMFFMTjMzVWpKVjk5U0RheFI1dXgzd3JuZXMwX2JIYm8xQ1dJdUVldU9ncFZFbVNjcmtaWGdvXzgyajd1cFRMYQ?oc=5",
+     "src": "AD HOC NEWS",
+     "time": "2026-12-18T01:17:24+00:00"
+    }
+   ],
+   "sector_reasons": [
+    {
+     "label": "Steel import duties",
+     "title": "India Raises Anti-Dumping Duty on Chinese Insoluble Sulphur Imports",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWQ5OUxIVXNfa05YeG5jU2lHeDB1eGlUYU9kaVloLTlmRGJiTXVyZTNJRzV3SE5VeXhscHZRNUxIeU1IVS1vQk9wOWpiZjVRZDFBR1pHTTBYTzQwWFlzME1SOWtOV1JLZzI3bXVZcWEwdHdqejFNMXRvaE9JMjh3TDcxZHI2aWc3VWU3aGMtQ1JXM052V3ZfekpjenlBbmgydEE?oc=5",
+     "src": "TaxGuru",
+     "time": "2026-12-18T11:59:31+00:00"
+    }
+   ],
+   "today_chg": 1.25,
+   "two_day_chg": 0.06,
+   "vol_ratio": 1.61,
+   "close": 925.6,
+   "close_date": "2026-12-18",
+   "layers": {
+    "news": 0.94,
+    "sector": 0.51,
+    "technical": 1.25,
+    "relative": 0.5,
+    "flow": 0.6,
+    "market": -0.4
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)",
+    "volume 1.6x average on a +1.3% day"
+   ],
+   "agree": 5,
+   "dir": "UP",
+   "confidence": "Medium"
+  },
   {
    "sym": "LT",
    "sector": "INFRA",
-   "net": 3.72,
-   "event_score": 2.22,
+   "net": 3.12,
+   "event_score": 1.02,
    "sector_score": 0.0,
    "sources": 1,
    "reasons": [
@@ -25,302 +130,185 @@
      "time": "2026-12-16T21:19:15+00:00"
     },
     {
-     "label": "Merger / restructuring",
-     "title": "A biz Naik who shaped L&T and defended it against takeover bids",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZEV6bFNUczVnVnN4TzIyZGc2Zmk1YmE1cVBoSTd6NlZHU2xtQmNGVEZUVnFsZHJ1X1JYaHZXRXZ0VkFFVUtSNDBnMzRoODU4ak92OVhudXNoUTdfUjVRN2RocUlETXhuRW9VNlRNcHlsbGdLc01CVHpHTFIzWk52SEJWNjRUZ0I0VUhLWG1VcDlSOWpMN2M2SHhpS1RqbUVXRWJkeEstRnpCSlFkc2Jyd1F4U25iMjdJLWdNLWhpVDI2aDZoT1FURWM2eDBSdldGWURUOWVrNm1qUEl4dDJQbk5HUdIB4wFBVV95cUxNZEV6bFNUczVnVnN4TzIyZGc2Zmk1YmE1cVBoSTd6NlZHU2xtQmNGVEZUVnFsZHJ1X1JYaHZXRXZ0VkFFVUtSNDBnMzRoODU4ak92OVhudXNoUTdfUjVRN2RocUlETXhuRW9VNlRNcHlsbGdLc01CVHpHTFIzWk52SEJWNjRUZ0I0VUhLWG1VcDlSOWpMN2M2SHhpS1RqbUVXRWJkeEstRnpCSlFkc2Jyd1F4U25iMjdJLWdNLWhpVDI2aDZoT1FURWM2eDBSdldGWURUOWVrNm1qUEl4dDJQbk5HUQ?oc=5",
-     "src": "ET BrandEquity",
-     "time": "2026-12-17T04:31:25+00:00"
+     "label": "Supply / stake sale",
+     "title": "Larsen & Toubro stock exits Hyderabad Metro after stake sale",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTUIyUmlmS0Q4NzI4bDY0T1g3Ylc3SjhRbU5UdVpFcEo0VHNIdl8wNmN3RXZUdGZnUzItOEJfVjhkVlAzaUUwXzAxUXBQR3lOVEFRZHFRaVFReGpxYTN5eFZKREUtSVdaMzBDRG5Nel9lamFsT1hfQzczenpxVDd3YW1oZ1RuWG12M1JQakhTYzRyVXVtUUZKNEFLRXJXQ2owcDI4LU51SHRwbFZFMUlPeVRqVDRmeXpmMjQ0SEt3?oc=5",
+     "src": "AD HOC NEWS",
+     "time": "2026-12-18T00:24:12+00:00"
     }
    ],
    "sector_reasons": [],
-   "today_chg": 0.0,
-   "two_day_chg": 0.68,
-   "vol_ratio": 0.87,
-   "close": 4290.0,
-   "close_date": "2026-12-17",
+   "today_chg": 0.81,
+   "two_day_chg": 0.81,
+   "vol_ratio": 1.32,
+   "close": 4324.8,
+   "close_date": "2026-12-18",
    "layers": {
-    "news": 2.22,
+    "news": 1.02,
     "sector": 0.0,
-    "technical": 1.4,
+    "technical": 2,
     "relative": 0.5,
     "flow": 0.0,
     "market": -0.4
    },
    "tech_notes": [
-    "uptrend (above 20 and 50-day averages)"
+    "uptrend (above 20 and 50-day averages)",
+    "20-day breakout on volume"
    ],
    "agree": 3,
    "dir": "UP",
    "confidence": "Medium"
-  },
-  {
-   "sym": "HINDALCO",
-   "sector": "METALS",
-   "net": 2.53,
-   "event_score": 1.14,
-   "sector_score": 1.6,
-   "sources": 1,
-   "reasons": [
-    {
-     "label": "Order / contract win",
-     "title": "HCC secures ₹204 crore repeat order from Hindalco for Odisha aluminium smelter expansion",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ01QRjFWYmZTd25qV3JDWkVwQkVQR01MRDVOOFFwUFgycWNFZ1JVUm5CLUZWN0ZaQ3ZEZEFVOTU4VDE2VW1neVIxWV9pNXJfWjF3MW1Fa2NqbmR6WDh2bUt0SWZmQWZBOUxYZ3VmVmNJTWotU3ZmX0hTcmpPVElVZ2g2TnpZSUFkVDF0aFJpZWsyUkM4S2dvcDk0SVpoMWtyRElQMnYwRmhXLU9FMlJnRDFwdUpTRG41TDFKaGc4Ty1jZlpLcUg4dHcxTQ?oc=5",
-     "src": "https://smallcapspotlight.in/",
-     "time": "2026-12-17T08:57:07+00:00"
-    },
-    {
-     "label": "Acquisition / partnership",
-     "title": "Hindalco and miner Rio Tinto explore aluminium smelting joint venture",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVi1QX3dFQ0xyaTRFOFBPNlZNMDcyOUFjZjRfclNTSE5KTWhBaHdKVHk5WHdBM0xVRFRWWktJMmJOdW9DQS1YRzdrTXRhZzVBRjdIczQ0d0FwNmJ2b0o1aEhESWRpeklqX3lBZEVyQXRHTXdyVVQzUV9temQ4TjMzVmd5TnNIbXNHc005QjIzeFpPRjg2ZDUxV0FTZjY0eEhxNDNROEFkdHBxazVtM0JYZG5BRmRTNUtOS0p1dDk0eFdWcTlZRi1LRnpIVVRsam5JcVHSAdgBQVVfeXFMT0pIQmRhaEozQWJSQ2syQkpNUW9yWHpBcElna3VvREdNYjJkSDdhQUdRLVU2V2VGRi1lMHJVVEdjT0JUT1BVSkEyTFVFSzVjdzdJZ2J3cjZXY2p0cWZTYnFteWVSaXhCd2pIWWgwQkZUMDZjbWdEREF2clZxNUt4THhLVXluRzZRQkZnUloxVmtIb0dZTERiU2xVb2lwOWJMdEJCc2JqUVh2QUtoSDlLZXhndGFyamF5aEJHU2lSLTlkTXlIYlRaWklVbFMzUzB1WnNVc3FQUkFV?oc=5",
-     "src": "BusinessLine",
-     "time": "2026-12-16T11:14:16+00:00"
-    }
-   ],
-   "sector_reasons": [
-    {
-     "label": "Metals prices rising",
-     "title": "Copper price rises from one-year low as supply worries offset demand concerns",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTc4ZzZoM04yU2wzSEdhTUNaSXg5azNJX2FOMlJyc0dxWng0VzY0TWJEMVF5ZWlBdm45bXRQVzMyRmJweVR3VVVMQm11bzhFT2E2VFFsVHlWalNTMVR3aFc3N3pKaGFnSnFweUU3MWJpT2dFUXY0aDVOd01Kb0FZYVJoR0NyZHo0MjFKVHAzNXdDQnZlcVk2S0NsbC0yLV8wN3RIT0g5X0Y?oc=5",
-     "src": "Mining.com",
-     "time": "2026-12-16T16:39:32+00:00"
-    },
-    {
-     "label": "Steel import duties",
-     "title": "India imposes $86/km anti-dumping duty on Chinese copper data cables for five years",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdDBRWXhjaVVNc3ZNei0yc0k0UHM4aGI4Y3ZuclZ0aWFJdzgwUUluZXJCblk4NWk4QV9ZZUtSdE1Ydm1PSkh4dzdzWXpEUjlRcVotSlEtMWZpOUZuc3g2aTF0aVdOOXlydDlOb09FaE9BTzctT05wY2E1eDRhdUJUVENzdDN4SmdZZ0ZmcFFYM1VXcmN2Q1BTRi1LM2s0a3BzWkhkWnh3cE1NODlTSTcxWTFpaS1Qa0d1YWtEd1NCREtKTlpKclFCNVM0REFOUjdfUFNnRzgwcFNDVVhQb0FNVGtnTkU2QnVSY05VaFVsMktvN1hVVWfSAfsBQVVfeXFMTk1NMzhGY1MwNUVWVnoyV21pbWdrRV9wWXZsZlRGcEFrM1pWYVNCUjk5U1NROE9rWWxVNC1sMExIc2dBaWRUQ1VHMUJvTWt3ekIyc1gwdmdKM3RDX19Cclp2ZkxvZzBmbUVNOWxCNXBJWmV2WWJDWXNWQktmYW5pRVdCQVFpUUhxdUlwbS16R0JDeV92VlQwVXpOTEt6N1ZoVlg2VXFSdG1zRUJkTUNPT3dJeFkyQWNMa280NHl0RHQ0ck5yXzNtOS0yTWsySDlTRUhlQWtSNUZibTlheXoxQVNqRXVXLWE2eUtReElyeGRDTlZQdURoblpsVTg?oc=5",
-     "src": "The Economic Times",
-     "time": "2026-12-15T18:43:20+00:00"
-    }
-   ],
-   "today_chg": -1.17,
-   "two_day_chg": -1.06,
-   "vol_ratio": 0.89,
-   "close": 914.15,
-   "close_date": "2026-12-17",
-   "layers": {
-    "news": 1.14,
-    "sector": 1.6,
-    "technical": 0.08,
-    "relative": 0.11,
-    "flow": 0.0,
-    "market": -0.4
-   },
-   "tech_notes": [],
-   "agree": 2,
-   "dir": "UP",
-   "confidence": "Low"
-  },
-  {
-   "sym": "BEL",
-   "sector": "DEFENCE",
-   "net": 2.43,
-   "event_score": 0.64,
-   "sector_score": 1.02,
-   "sources": 0,
-   "reasons": [
-    {
-     "label": "Order / contract win",
-     "title": "BEL bags fresh defence orders worth ₹755 crore",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdF9hNC13SDZaZXBUS3lTWFptbHA5aGF4ZGdiRUdRaWdSZHFzUWtleGJhdk03NGhRNl94Qy1zMFV2UTN5VjVIb0U4ZmJxQ3Q2Z0hQWVpMR1hqMDcxSDRlQmFpeFJ2TERfbnRmc2xuU0hsLWJ4QW1zdFlhSllxOWRUZ2M5dUVxd1ZDaHliZg?oc=5",
-     "src": "Whispers in the Corridors",
-     "time": "2026-12-17T17:14:29+00:00"
-    }
-   ],
-   "sector_reasons": [
-    {
-     "label": "Geopolitical tension",
-     "title": "Crude Oil Prices Rise 1.7% as Middle East Tensions Escalate",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0VWa1F6SEQxblRkUzhSVWtSbVl2ejhKZHR4U2lWVHdzZ1p2Zy1HS0lBRk9paWlVUWNaWld0OXlVX1hzZ0JDN1oxRk1mTGQ2Z0VSUk93R0xFbFY0UnlwczRLdUVVY2xTUERseC1vRjNqQm9ocy1JcFV0LXZYVXpsQXdWQUxZdS1ud0x3WHUzNHpOOFJCd3QybWoxdGt3bUF3WEh3RlBzLWZDQW5fREFKSzNxLTA3SjM4Z1c1T29hZw?oc=5",
-     "src": "HDFC Sky",
-     "time": "2026-12-17T04:36:22+00:00"
-    }
-   ],
-   "today_chg": -0.05,
-   "two_day_chg": -0.91,
-   "vol_ratio": 0.65,
-   "close": 423.0,
-   "close_date": "2026-12-17",
-   "layers": {
-    "news": 0.64,
-    "sector": 1.02,
-    "technical": 0.98,
-    "relative": 0.19,
-    "flow": 0.0,
-    "market": -0.4
-   },
-   "tech_notes": [
-    "uptrend (above 20 and 50-day averages)"
-   ],
-   "agree": 4,
-   "dir": "UP",
-   "confidence": "Low"
   }
  ],
  "picks_down": [
   {
+   "sym": "BPCL",
+   "sector": "OMC",
+   "net": -3.93,
+   "event_score": -1.92,
+   "sector_score": 0.0,
+   "sources": 1,
+   "reasons": [
+    {
+     "label": "Tax / debt / penalty",
+     "title": "BPCL receives five Tamil Nadu tax notices proposing Rs 3,306 crore penalty over fuel sales",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcDRGTElHU09acS1Xd0IxYVR5LUJCTG1iMkxxRm54bEFfMTFTZ1NvN3pEZkQtNE5uSFV5UjAxVVh1c2pNTUdoaTg4LW5tbUk2bGRkY242bnA1TEpOVjJnZlhaNXkteUlTMS1EdGFiWnhaRFZZMDJBWkRCbTBOakVtT2Z4QUtRLTNhdERoWFUzRGQ0UUhrY0ZXY2FyWmRpZTRubk9OSW05dzYyMUFZWUF6TTZBSmphTWhlS2pvNzAxeC0zVmVGRnpPYm1mVHNnRmtya1pfNXNjSDJCbmNkMUxKNEQ4TUZCaEtwOTl1YUFKYWoxTllJRmY4Q0x0a9IBgAJBVV95cUxQSVNvdkFDUnB0YlpMR3dyT0pxZHNOUENSVXhUbGdJZEpmamdidW5MUVcwblpQTkd3eHhuSmFjUmIyZl9MSENvMXQtcmpJcGJqWXdJM0RSMnlSZngwQWZESXQxSjVFMGlsZTZZeXBuRXB6ZXNVRE9jQjd2V3NvcDR0T3VJLU1ZNC0tTXJIbi1UdHFJMGx5XzBMV3hTdi16MFVnQlItWUthLVQ3NHVzNGhaNDl2bVFyM1RfM282LWJyOUdiVUxJQ3NfSGlDNmpoS1Y2Q1YzS0xZWUE5azEwakRnbUx3aHNNMjM1dVRBZFBMcndONkhmTm9adTQybmdDZnds?oc=5",
+     "src": "The Economic Times",
+     "time": "2026-12-18T12:35:04+00:00"
+    },
+    {
+     "label": "Regulatory / legal action",
+     "title": "BPCL Gets 5 Show Cause Notices From Tax Dept, Expects Financial Implication Of 33.06 Bln Rupees",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQVJfdV9TWmVHOEg0NXFDQmRnMUtrek44VGZIZzViQXpZQmwzcExQY1FZM3RVOTRmRGtGWm1zZjVuY3g2WXFqNmtUZE0xWDFhQm5tRFJ5QTR2WV9jWmhTVnlDbTBtdGltR2ZwUnhRZXJrRWhFYVIyVlk1R1JKN0V5eWVXeU1CSDVXUmotU04zdTFQRGUtSGZPejdoTEFUSy0yUy1YZUZTTVlRbi1zV0JJdEtYTmduRlpSbG9QN3RnWGRSVmFUSEtoZE83VTJKMEd6MVZjdDZHYWJoT29qa09ibVUteTdJOFlmYjluRXV1R1ZmRThPb05N?oc=5",
+     "src": "TradingView",
+     "time": "2026-12-18T11:17:15+00:00"
+    },
+    {
+     "label": "Broker upgrade",
+     "title": "Key facts: BPCL outlines capex; sets project dates; Prabhudas Lilladher raises target",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb2pxX0RPU0pQZjhaWVE1aTRzSmxWU2NBNUt1MkN2b3VjOXBuUXoyUldDb01FN3JQamFoeE40cWZ5SXpjYzZYc0UwZmMxRzh6NS1HS1N6YVVVMVNrTnZXZnBvNFl0X0dFUTIzR2JsazBhZTYtWUtKb1pKSy10bmJ6YnlleDBucUZhQ1ZNaTRNSGt1c29IMHN2d1ZnNzhkTUFJSW1GbGN0SFpTbGNueWhMbHFYRFluTGM0OEQyOXYzZWlqRFJmQUd6XzJrYU8xbkoyUkVKM1I5UlVma3lZ?oc=5",
+     "src": "TradingView",
+     "time": "2026-12-18T02:00:00+00:00"
+    }
+   ],
+   "sector_reasons": [],
+   "today_chg": 0.64,
+   "two_day_chg": 0.05,
+   "vol_ratio": 2.91,
+   "close": 297.2,
+   "close_date": "2026-12-18",
+   "layers": {
+    "news": -1.92,
+    "sector": 0.0,
+    "technical": -1.31,
+    "relative": -0.3,
+    "flow": 0.0,
+    "market": -0.4
+   },
+   "tech_notes": [
+    "downtrend (below 20 and 50-day averages)"
+   ],
+   "agree": 4,
+   "dir": "DOWN",
+   "confidence": "Medium"
+  },
+  {
+   "sym": "INFY",
+   "sector": "IT",
+   "net": -3.13,
+   "event_score": 0.0,
+   "sector_score": -0.83,
+   "sources": 0,
+   "reasons": [],
+   "sector_reasons": [
+    {
+     "label": "Fed tightening / yields up",
+     "title": "Gold price today: Will precious metal prices fall further as US dollar strengthens and Fed rate hike fears",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeWMwMXFRWldWSWROc1N1WVY1a2lCQ1BNX0plVEtSMTd4TVpYSEJCSkdtaTNzR0hKdFBRN042WlVPcDhBMkFxalQ2ay1EUjNPZDd5MzROR2N1YjR4Y2gtNG04dXpVbmVvbXdMOFRCenhNc0ktWnVQT0tkWmNjb1BqelRQUVVPdlhwUFNOaFdEME9Ncm1tYU96YTVBcm9hb2xLRlFHMEhJNXpMWWRacllVWGR0OXIwV1lWWVR2WnVKbFZqOHFJYXhiZkZfamxPZU0yZ1phYjMtblZ0MlEwMmlRWl93ZktvX2dfeUp6UUkwZU1URHV2OWdRendnWXN4M2xHLXdyYy0zYjFPdUhK0gGSAkFVX3lxTE1Ud3Q1OTNIR3NtY0JRYnlBdldXLU9DOXpMc2k2SThiT0xxMGREeUlrLW54Y3E0Q0dwcWZrTm5ubm1kZ202UUFXeVc2OVBqNVNRejlnQzFOOGlVT2JhZHcyVzBlZFlDQUNNRF9oUkFNQkVzYno0RFFySmd1ZUFjU19SVDdzTEU2aDdBNGxoMkh6bTdpalIwTld5bC1RR01fcTVndGRFd0xDWlZONjJaaE1uTzNKNlphQTYxT210OGF4Y194NEhnN2RYaDBiZnJ6dG5tX28xUUo3NVo1NEY4ZF9kNnFqZndqMi1NYXl2c3RLdHFOT2ZrSmliTUd5Q2x3Z2QxSEZPck9xMXpZVXY3UHhpUVE?oc=5",
+     "src": "The Economic Times",
+     "time": "2026-12-18T14:52:12+00:00"
+    },
+    {
+     "label": "Rupee strengthening",
+     "title": "Rupee rises 12 paise to 92.15 against US dollar in early trade",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWljT3B6SHFUNjJhU2JjdUgxcGRDWGJBSE42SlhKcWhvZ2c4VFFDLVNrU1hfMzNwYjR0WnJVSFAwWUR2YlRHOTM0ZFpSdFlpdVBPaXVaZmZHYTlDT3JUTmtxOHgyM25TOVFEUElVQ0pLdVVDNVZfXzE1b0ZSWmFWMVJyZkJTNWVuNXI5VS02bEFJZXdvUS1RREJlTk1hWjA3UWZfVm81ZmhTYUFtM0p6OXBlNDJFcFQtb25YMGxPb2trcUF5OVNzRjd2QkzSAdMBQVVfeXFMT0VhNVpfVVJzZVo2ZUdyVHF3dnRHTm9HM2d3WHdodkFuSjBpQlY4b1V3aFdnaVhNdWl6OVJkMFF6QU02UkNmbm5aWmUzeTB0ZHNjZzZrei1tckhyejVlaE5jaWhpMWdBUi04Yno0S1JDMTJISU9ocWxLdmtNVTl1by02ZXhEOEwxaE5icEF0elFQLXJuT3NCaVFKSWJUU3M2c0Q4dkpRYjFDVVpYa0xFREpXbTJQWWF4RmQ0c0xCc1ZqTlMyM1Z5YUZUUzZBRjFjNk5xaw?oc=5",
+     "src": "BusinessLine",
+     "time": "2026-12-18T04:26:29+00:00"
+    }
+   ],
+   "today_chg": 0.34,
+   "two_day_chg": -2.56,
+   "vol_ratio": 0.99,
+   "close": 1098.9,
+   "close_date": "2026-12-18",
+   "layers": {
+    "news": 0.0,
+    "sector": -0.83,
+    "technical": -1.4,
+    "relative": -0.5,
+    "flow": 0.0,
+    "market": -0.4
+   },
+   "tech_notes": [
+    "downtrend (below 20 and 50-day averages)"
+   ],
+   "agree": 4,
+   "dir": "DOWN",
+   "confidence": "Medium"
+  },
+  {
    "sym": "HEROMOTOCO",
    "sector": "AUTO",
-   "net": -5.06,
-   "event_score": -2.28,
-   "sector_score": -0.56,
-   "sources": 2,
+   "net": -3.03,
+   "event_score": -1.48,
+   "sector_score": -0.18,
+   "sources": 1,
    "reasons": [
+    {
+     "label": "Regulatory / legal action",
+     "title": "Hero Motocorp Splendor Plus vs Tvs Raider 125 (2026) - Price, Mileage & Features",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR3N4c3QtLUhQNTE4X0ctdzMtUmN5b3g4SDJjMURWdEo3dzBHVEZjZVowaXRuNElOd1dKaGdtSXd1YTdZak1WdTdGNlZhMk5LME9qc2ZGMGNRMmZNZTVWNHdrTGtOWkJpWnJoR0hSVTgxdjktNnFBRzFtaG5BLW1uMlpHRG52TVVNUHRJYTU0VHdJQQ?oc=5",
+     "src": "Autocar India",
+     "time": "2026-12-18T11:03:44+00:00"
+    },
     {
      "label": "Broker downgrade",
      "title": "Kotak downgrades TVS Motor, retains 'Sell' on Hero MotoCorp, Bajaj Auto despite raising FY27...",
      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPekNubEw0QURuTHhjMEtDd3V1REN2bGVvRmo4MzRaQTVqSHlNdUEzaElfNG16Snc3b0J4bkw0RXBfaVMtNDVxcEFMRTUtOEpLVEV4bHI1X3dQQ0JjODZybTBuZXdETVVsOEptblBNTUxQZFlXbnFEMFFsRHRLeElTMHQtUGlycmJIRnR1TGN1X3FudUxReDdYMlQ4cnFzQkFRS3llZ1Jmbk1nS3NEOXlzQXlZSmxLRkl1TkxRY2hMMDE0OEl3Q2dPOE1KdTlFTWR2WDlFakVkTV95N21JRDNpLV9BbDFFc0s3czl2cllvanh2ZkllVkZHMlluY053T3JYZ0NJb0NXbzNNX1djVUtLbjcyd9IBmAJBVV95cUxNN0JtRzdkYjBlX2FPMjRsS0xtVEpDLXlHbFowemhEaGVhQmRncVc3bWNOYXI0eTdQS1JRWTAwRGhrQkxKdEVqbHVUZlNDZE93TTZRTUotX2xhZUY2dHNfWFJxQ1ExeEo2YlhCblFCX0pJZTNsM3BiQ1BtU3pLSm1iekNzVXA1c0Q3R1I2dGlKTkVURTlNaEg5Y3JmVG5EYlQ5cDBPY1h1RnNCWUJ3RkEyelRCanFUeDM5c0NuakdGdVpTOWtBc1NSQWxtakJiNFdoeXdpOW9qTkpvUHlmY0I2RzB3TVN1QkptbEFBeUJlY1c5TE5uS1ZleWJVYWlzQk00Y3V6dzdKREswbU0tazAydTZsODNrVjUw?oc=5",
      "src": "Moneycontrol.com",
      "time": "2026-12-17T05:57:06+00:00"
-    },
-    {
-     "label": "Weak demand",
-     "title": "Hero MotoCorp may lag peers amid demand slowdown, regulatory challenges",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNGVJWEhQS19rOHdwendGWmI1Qlc0dkVlSGlvVDhYbEtLZmFVazFVZ3AxeVdXRDBVZlFVZmtPbk9EYUpZem9FVkRFMmtPSGZjQUdtUVBQZnI0TEt0cWN1STJQNTlKTk4zNnpZbTlieVlVUS1DTHFydkFPVmY0cGs5eVpaZmgwemtCbXBCeXU4alBfdWRCZmVJclpaNkhWcGVid3Y0enJlaDBtNTFiTzVhY0dmUDVhOTBwUW40TDlnT1BfTGUyQ19oU3NKa00wMUdQTUZR0gHYAUFVX3lxTE1qYjNVamUyMV91MzJUVVRxRzlvVzY4OFZzeXB2ZmFNT09mY0h4Nl9XZmVNbXhiaTFlUzNnWmJJbUVjR1lNUDJmbGZOTkc5SzZ3ZW5GYi1aUFA2eFFkNDZ1U3hfdWhHeTRueGEyTmFWUnBtdWkwcHlMdmxVemhIU004eWd1WWluakFXZFR4a0dTbURfVm5iNDd0WTQxY1F0YWlIdWwzd2RMZ3h1dDhaTWQ4SERGcDRJdnQyUXpJMlVGMkZmdF80dV9WWnJHXzEwUW5mS1llLXprVw?oc=5",
-     "src": "Business Standard",
-     "time": "2026-12-16T12:55:18+00:00"
     }
    ],
    "sector_reasons": [
-    {
-     "label": "RBI rate hike",
-     "title": "FD rates rise after RBI repo rate hike: SBI, HDFC Bank, AU SFB, BoB revise rates; should you lock in?",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUmRrQlNMa3hJTHF5UUJFV2hFSWsyaVBCWGljTWM4WGtka01vdTJqM21kazNGTzh5TmkyYXRLM3I0WGdfRFk4eFc5TGRUQUdNRnpvM09hSnNJT005U055RTNKdUdpVnBXNzNjbEd4WnZNSVlIdWdKOFFYdUZ1NVNCczVZSl9kc0c2MXZYSVZVVDliN0hTMllkRnVNMFpId0JlTkFwYnU4SnZJVUxVNmFNREdCZDd4S25ORExnVTIwTzZmQTd5Q3ZJbWRpME5EQW9mUzZYSWQ5MjZySENkUFczcmNabi1ZQTNYZVdfRWdBWEV4aHhqWFZuYXQwVzdXcUc3NnFrUkdtd9IBjAJBVV95cUxPSTdMOXR5Z09wdXFjSThTQ2Z5d0NrNllVbkpQVTA2bng5SUp4NWpVMUJubWRlNEpFWDdTOGJJaFJoMGFpMHBlZnh1ZzVUTEZ2bEtFNkVVd0wwNk1rc29LbkNzVUc5ek1JcUFwTUp6bDY1LVd1YmFsa045eFAzblZncnd5U3dwXzVHUDN1aXkwTFJIcXFFZnZOOG5CdGhKNnRDOHdpZGRGNERtaTZUOUx5dzBLbjVjVHk2eTczNGtMck5Wb05wQU1vTFpPWlI5QXpvNW95bmhiOU02NmRIWW9XNk1jV2tfSW9Qcmlkd3dNd0Z5SEdQdk1FVjBHRGdmVTl3NEhmeHRNalFmMVg1?oc=5",
-     "src": "Business Today",
-     "time": "2026-12-16T09:34:15+00:00"
-    },
     {
      "label": "Weak monsoon",
-     "title": "RBI Rate Hikes Widen Bank Margins as Drought Risk Grows",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXcwajd1QnlUdWxSd0tCaE1zRTlGaHBpeE5vckF0eEF6X0hoTW1COWxUcmJYd2RKT2hUQURLOWkzR0hvbUZIZHN1U3ZSN0gzSHhtNVFfTnl3YW90R1UwcmluRmh3WGVYWU4xNm1fc21iX2xlcnZ1WFExYmVNc2NxMHJDYjdUM3haNGhWeA?oc=5",
-     "src": "JournalArta",
-     "time": "2026-12-15T17:38:25+00:00"
-    }
-   ],
-   "today_chg": -0.39,
-   "two_day_chg": -1.85,
-   "vol_ratio": 0.31,
-   "close": 5253.0,
-   "close_date": "2026-12-17",
-   "layers": {
-    "news": -2.28,
-    "sector": -0.56,
-    "technical": -1.38,
-    "relative": -0.44,
-    "flow": 0.0,
-    "market": -0.4
-   },
-   "tech_notes": [
-    "downtrend (below 20 and 50-day averages)"
-   ],
-   "agree": 5,
-   "dir": "DOWN",
-   "confidence": "High"
-  },
-  {
-   "sym": "SBIN",
-   "sector": "BANK",
-   "net": -2.84,
-   "event_score": -2.06,
-   "sector_score": 0.72,
-   "sources": 1,
-   "reasons": [
-    {
-     "label": "Broker downgrade",
-     "title": "UBS downgrades SBI to 'sell' ahead of earnings",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV1NIa25aMWM2Mlk3ZmJVeUd6YmZHRDJOM2QtWWRCVFAyTmdMVGo5YXNwN0ZyLVNTN2dPWWl0bXVxUjdkRm5Rbnh2dGpXSHZ6bDRVM0diQ20yVnlwdzFiMktVOXAtdmZycWtUR3lsSDBBejZMXzdpY1BGTWNCbm9RMVNvei1objBvUzJiZjlhMDdTMnNQWmpkOFlzT1BLZmIzN25BVXZKT1M1ek1yeEd2N240b2RhbkJX?oc=5",
-     "src": "NDTV Profit",
-     "time": "2026-12-16T19:18:51+00:00"
+     "title": "FMD, drought risks cloud 2027 growth prospects",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54R21OWmt6eFJROHAzVlVpTHhFQnVKbFQzMjBhZUtpa3h6WmhvRnA5SWNadXMwWmphY3NBZVREZW9fSUM2bV9vWnlmbWtXVVM0MTUxczlrSDFKdncyVGJVVUhKcS1NamV2MW43QTRVY2FqVFNIM1p1UDFUeWw?oc=5",
+     "src": "Windhoek Observer",
+     "time": "2026-12-18T03:52:27+00:00"
     },
     {
-     "label": "Regulatory / legal action",
-     "title": "Ex-SBI Bhanga Bazar Branch Manager Arrested in Assam's Sribhumi Loan Fraud Case",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qblZmMXJMQWxYX2YwZWswY242NFQ0UnN4b0dXaE0wWkZMNThRdVpNcEdyM1ZHd0tUdFNJ?oc=5",
-     "src": "Howl.Link",
-     "time": "2026-12-17T06:16:16+00:00"
-    },
-    {
-     "label": "Tax / debt / penalty",
-     "title": "Supreme Court Dismisses Revenue's SLPs in State Bank of India Penalty Case, Question of Law Left Open",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRU1VRVFPZGdvbXFxdGktM1d4cW9sSDlPbmgtX3NBUzR5alRTc3dxQjI0UFoxcWtObVZ5amFOOU5CVVFsZ0FzQnpNaUx1N0JiNTRuX1JXel82d2RXR1FJVkh1SUZfbUJIQ1FKNV9QTkp5bTBuSW9FUjY5ZnJnUWRUU2NoWjBfaUE4LW9WOFdrbDZXNGhqUVlSVXRjaTVVOXFPckdNeG93?oc=5",
-     "src": "TaxCorp AI",
-     "time": "2026-12-16T14:52:07+00:00"
+     "label": "RBI rate hike",
+     "title": "RBI minutes show 50 bps repo rate hike amid inflation",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkNDa2lQY05JQUxIY1psSmVRSWdLT1dDbEtrd1Q3NHdnNkplc212OEF5SmFraGU5X29TcjVTc3BjVl9ZQ010SkdnaEdIbmVRcVJ4U2RhTFRDVWFiX3p4YUVYTmJWR0d3WGVhVlIyUGVJYUMycW5rM29wQ2NzZ2xCY0lzbm0wRGpDSVZfRHJuLUZkcGlRZndXVHRtVUQ2bjA1ZTBr?oc=5",
+     "src": "NewsBytes",
+     "time": "2026-12-18T16:19:27+00:00"
     }
    ],
-   "sector_reasons": [
-    {
-     "label": "RBI rate cut",
-     "title": "SBI trims FD rates by 10bps after RBI cut",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFhaRDBaazF1dDhKNzk0YW9NakZRaGotdlFNZHhVSDZoT05OLTAxQVB1aXlFcnM4dVdKckJyeUtxRjdHcUxtTGw1aVFHMHNWQ0g3M09ST0ljUW54dmJaSU14RFp2SFZVUmFleklka19Wemt3dUc4ZVZzMlBCWkU1TFpzWjdnWDNhWFlqT3FZQUxhYk9ZQmx0d1dHY3gyY03SAaQBQVVfeXFMTlBlN1hzSVpiWHpDNE1YYXRPSm9KVUhObmxiQWJRdWtxU2JNZm94dklXX01Ed0NnSjRQNkZudUJJcWZNZ2lMc2JXOE1DOEJpQWJLZjVObnZqcmVFOTh6eGZDYVlZLWFjeXE4TDl6OVo4YUh5R25EXzlGRjVwSnVMSGp4Nno5V05IS19GTkFfYVFRTzVWLWZnVTVFbW43ZWd5Y2VPb0c?oc=5",
-     "src": "bfsi.economictimes.indiatimes.com",
-     "time": "2026-12-17T02:34:27+00:00"
-    }
-   ],
-   "today_chg": 0.82,
-   "two_day_chg": -3.27,
-   "vol_ratio": 0.6,
-   "close": 1082.8,
-   "close_date": "2026-12-17",
+   "today_chg": 1.62,
+   "two_day_chg": 1.22,
+   "vol_ratio": 0.66,
+   "close": 5338.0,
+   "close_date": "2026-12-18",
    "layers": {
-    "news": -2.06,
-    "sector": 0.72,
+    "news": -1.48,
+    "sector": -0.18,
     "technical": -0.6,
-    "relative": -0.5,
+    "relative": -0.37,
     "flow": 0.0,
     "market": -0.4
    },
    "tech_notes": [],
-   "agree": 4,
-   "dir": "DOWN",
-   "confidence": "Medium"
-  },
-  {
-   "sym": "MPHASIS",
-   "sector": "IT",
-   "net": -2.66,
-   "event_score": -0.5,
-   "sector_score": -0.34,
-   "sources": 1,
-   "reasons": [
-    {
-     "label": "Supply / stake sale",
-     "title": "Blackstone’s Mphasis stake sale comes amid a period of slower growth",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWUNGLUxqdXdXWHQ5NGZzaGhGWmVIR1dnZkhyX01yc1c5ODVDb0prUmZPcm53MXdLaFNoR294MmVfNGJ4R09ybWlqNTlyaGI5TDlvT1lVM3JScjlJbzR2RnJPVXYybWdvOUdFV1pVbW54OVlqbGR1QklKVzZVRVNSeHdfaE9KSG50cDZRMDl6OU92elp6Z0FUVWpMXy1teEVGYVhjTnlJcDJROUx0Yk9jWVhHVEQ5Tm9KVmlOTXNudDgwSjI2dlF3VENkcFMwQzFUOG1N0gHYAUFVX3lxTFBSMF8xX0RIZXFkdURxdlFraElsMS1BUXJsZ0VMbUNfUWdISGxnQmlKUXRfLVo2VFNXVTBUM0ViMllaMTh5M2l5M1oxQzF3UUdoeFk2NTBVWmJxdThRVVc4b2c4dGs1SnItaDR2NVRDV29xNzBXel90QVM2dEgtbjUzUklsV1JmTTlER1lqSFlpelM1ZjdNZmhIczZtRjdhOXBpT1hrVmR2QVEtRGt6Tl9QVHY3V2d1U3VDcGExcFpPdHRrTjZPRkVXYkNiOHhxZEYyWHJHTGEtbw?oc=5",
-     "src": "Livemint",
-     "time": "2026-12-16T00:30:20+00:00"
-    }
-   ],
-   "sector_reasons": [
-    {
-     "label": "Fed tightening / yields up",
-     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
-     "src": "CNBC",
-     "time": "2026-12-17T12:02:31+00:00"
-    },
-    {
-     "label": "Rupee strengthening",
-     "title": "Rupee INR Dollar USD Rate Today Rupee Strengthens Against US Dollar In Opening Trade Check Rates Here",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMGJ3aTJlS3hXUGwyVDM5c1h0NXQyMXBvbFJMM1doellJQ0lmYnBwOTdMRVJwMW90a0ZhWjdnVzFtX19tX0VJaUxRT1Z3bVE3M1M0Y1JITnRVeDk0NU0wSHl0VFRPU1dRZk9sV0tTQkdtSXpXdUdUMDBXekF3OEtGS1N4SkxDUXh2bG9ReWRSRkMtYlk3TmlfMEJBQ3ZQTGE3WHRwMzlONHNwcDNLNS1uc05QS2tJT0FvSWJkMUFETXBKb0lUSENkR3JOT3ZiV2hxYzA4akJnZmVMMTRhWGduRWsyR1daYU1pWHplZHJub1FEcTRtaUVKVEI5UldqRGJ6UmFjbg?oc=5",
-     "src": "NDTV Profit",
-     "time": "2026-12-16T22:43:44+00:00"
-    }
-   ],
-   "today_chg": -1.91,
-   "two_day_chg": -4.35,
-   "vol_ratio": 0.85,
-   "close": 2415.0,
-   "close_date": "2026-12-17",
-   "layers": {
-    "news": -0.5,
-    "sector": -0.34,
-    "technical": -1.16,
-    "relative": -0.26,
-    "flow": 0.0,
-    "market": -0.4
-   },
-   "tech_notes": [
-    "downtrend (below 20 and 50-day averages)"
-   ],
    "agree": 5,
    "dir": "DOWN",
    "confidence": "Medium"
@@ -328,29 +316,29 @@
  ],
  "stats": {
   "all": {
-   "total": 170,
-   "hits": 89
+   "total": 176,
+   "hits": 92
   },
   "up": {
-   "total": 87,
-   "hits": 48
+   "total": 90,
+   "hits": 50
   },
   "down": {
-   "total": 83,
-   "hits": 41
+   "total": 86,
+   "hits": 42
   },
   "tiers": {
    "High": {
-    "total": 9,
+    "total": 10,
     "hits": 8
    },
    "Medium": {
-    "total": 99,
-    "hits": 49
+    "total": 102,
+    "hits": 51
    },
    "Low": {
-    "total": 52,
-    "hits": 29
+    "total": 54,
+    "hits": 30
    },
    "Weak signal": {
     "total": 10,
@@ -360,46 +348,118 @@
  },
  "recent": [
   {
+   "date": "2026-12-18",
+   "sym": "HEROMOTOCO",
+   "dir": "DOWN",
+   "net": -3.03,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "INFY",
+   "dir": "DOWN",
+   "net": -3.13,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "BPCL",
+   "dir": "DOWN",
+   "net": -3.93,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "LT",
+   "dir": "UP",
+   "net": 3.12,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "HINDALCO",
+   "dir": "UP",
+   "net": 3.4,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-18",
+   "sym": "HAL",
+   "dir": "UP",
+   "net": 3.84,
+   "confidence": "Medium"
+  },
+  {
    "date": "2026-12-17",
    "sym": "MPHASIS",
    "dir": "DOWN",
    "net": -2.66,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-18",
+    "chg": -0.84,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-17",
    "sym": "SBIN",
    "dir": "DOWN",
    "net": -2.84,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-18",
+    "chg": 2.7,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-17",
    "sym": "HEROMOTOCO",
    "dir": "DOWN",
    "net": -5.06,
-   "confidence": "High"
+   "confidence": "High",
+   "result": {
+    "next_date": "2026-12-18",
+    "chg": 1.62,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-17",
    "sym": "BEL",
    "dir": "UP",
    "net": 2.43,
-   "confidence": "Low"
+   "confidence": "Low",
+   "result": {
+    "next_date": "2026-12-18",
+    "chg": -0.9,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-17",
    "sym": "HINDALCO",
    "dir": "UP",
    "net": 2.53,
-   "confidence": "Low"
+   "confidence": "Low",
+   "result": {
+    "next_date": "2026-12-18",
+    "chg": 1.25,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-17",
    "sym": "LT",
    "dir": "UP",
    "net": 3.72,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-18",
+    "chg": 0.81,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-16",
@@ -496,87 +556,15 @@
     "chg": -2.03,
     "hit": true
    }
-  },
-  {
-   "date": "2026-12-15",
-   "sym": "HEROMOTOCO",
-   "dir": "DOWN",
-   "net": -2.3,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-12-16",
-    "chg": -1.18,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "sym": "AXISBANK",
-   "dir": "UP",
-   "net": 3.19,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-16",
-    "chg": -0.78,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "sym": "BEL",
-   "dir": "UP",
-   "net": 3.9,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-16",
-    "chg": -0.2,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "sym": "LT",
-   "dir": "UP",
-   "net": 5.0,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-16",
-    "chg": 2.04,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "sym": "LODHA",
-   "dir": "DOWN",
-   "net": -2.25,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-12-14",
-    "chg": 4.44,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "sym": "SAIL",
-   "dir": "DOWN",
-   "net": -2.34,
-   "confidence": "Low",
-   "result": {
-    "next_date": "2026-12-14",
-    "chg": -0.61,
-    "hit": true
-   }
   }
  ],
  "scanned": 111,
  "market_regime": -1,
  "sector_effects": {
-  "DEFENCE": 1.28,
-  "METALS": 2.0,
-  "REALTY": -0.54,
-  "AUTO": -0.7,
-  "BANK": 0.9
+  "DEFENCE": 2.0,
+  "IT": -1.04,
+  "NEWAGE": -1.12,
+  "METALS": 0.64,
+  "BANK": 1.17
  }
 }

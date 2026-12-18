@@ -2345,41 +2345,113 @@
   "sym": "LT",
   "dir": "UP",
   "net": 3.72,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-18",
+   "chg": 0.81,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-17",
   "sym": "HINDALCO",
   "dir": "UP",
   "net": 2.53,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-12-18",
+   "chg": 1.25,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-17",
   "sym": "BEL",
   "dir": "UP",
   "net": 2.43,
-  "confidence": "Low"
+  "confidence": "Low",
+  "result": {
+   "next_date": "2026-12-18",
+   "chg": -0.9,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-17",
   "sym": "HEROMOTOCO",
   "dir": "DOWN",
   "net": -5.06,
-  "confidence": "High"
+  "confidence": "High",
+  "result": {
+   "next_date": "2026-12-18",
+   "chg": 1.62,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-17",
   "sym": "SBIN",
   "dir": "DOWN",
   "net": -2.84,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-18",
+   "chg": 2.7,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-17",
   "sym": "MPHASIS",
   "dir": "DOWN",
   "net": -2.66,
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-18",
+   "chg": -0.84,
+   "hit": true
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 3.84,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-18",
+  "sym": "HINDALCO",
+  "dir": "UP",
+  "net": 3.4,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-18",
+  "sym": "LT",
+  "dir": "UP",
+  "net": 3.12,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-18",
+  "sym": "BPCL",
+  "dir": "DOWN",
+  "net": -3.93,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-18",
+  "sym": "INFY",
+  "dir": "DOWN",
+  "net": -3.13,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-18",
+  "sym": "HEROMOTOCO",
+  "dir": "DOWN",
+  "net": -3.03,
   "confidence": "Medium"
  }
 ]
