@@ -1,75 +1,22 @@
 {
- "generated": "2026-12-19T22:55:24.805589+00:00",
+ "generated": "2026-12-20T01:47:13.605847+00:00",
  "bias": {
-  "score": -6.12,
+  "score": -4.53,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "NEWAGE",
-    "score": -3.52,
+    "score": -2.96,
     "stocks": "Zomato, Paytm, Nykaa"
    },
    {
     "sector": "DEFENCE",
-    "score": 2.52,
+    "score": 1.12,
     "stocks": "HAL, BEL"
-   },
-   {
-    "sector": "OMC",
-    "score": -1.76,
-    "stocks": "BPCL, IOC, HPCL"
-   },
-   {
-    "sector": "AVIATION",
-    "score": -1.76,
-    "stocks": "IndiGo"
-   },
-   {
-    "sector": "UPSTREAM",
-    "score": 1.26,
-    "stocks": "ONGC, Oil India"
    }
   ]
  },
  "news": [
-  {
-   "region": "Russia",
-   "flag": "🇷🇺",
-   "title": "Iran fuel crisis deepens amid war and sanctions",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5",
-   "src": "DW.com",
-   "time": "2026-12-19T11:05:48+00:00",
-   "level": "Medium",
-   "score": 1.4,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "DW.com"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
   {
    "region": "US",
    "flag": "🇺🇸",
@@ -99,35 +46,12 @@
    ]
   },
   {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-   "src": "Bloomberg.com",
-   "time": "2026-12-19T10:00:00+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Yen carry-trade risk",
-   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
-   "confirmed_by": 1,
-   "sources": [
-    "Bloomberg.com"
-   ],
-   "sectors": [
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXZnU2FxV0dBQUR6MDZiZmxqQ2owZEpWMDNoWWR2S1VkNm1WOEtaVFVZUWdTWFJwRU9aY1BMOXpEbmRGckd5c1ozZWJ6N0sycmI1RFozQzJ1UWwwMmthRzhPS0VzY29vMndMaVVLRW5iZ3YtZWh5dGxKaURDendaVTd4SE9majhIWEhtb1NNOHIzZzDSAZMBQVVfeXFMTmdIRnFaYUdZdUNyVmp3VXhGcmlRYjhUWW1Vc3ZXMDk1V3IwWnpRVVpIVVloNEtWWi1zOXlLUGZVWFI2U1N0YW1hRnJDY0dMZDRnV3ZrbDJGOHMzVzZmUkVxSDVoZ1E1b2RuLWljb0lLRHREblRSeXBnYVcwUjVLN3FBLTc2MFF3clNCMzVKVGxLT2xV?oc=5",
+   "region": "Russia",
+   "flag": "🇷🇺",
+   "title": "Iran fuel crisis deepens amid war and sanctions",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5",
    "src": "DW.com",
-   "time": "2026-12-19T09:47:32+00:00",
+   "time": "2026-12-19T11:05:48+00:00",
    "level": "Medium",
    "score": 1.12,
    "label": "Middle East conflict",
@@ -156,6 +80,29 @@
      "sector": "UPSTREAM",
      "dir": 1,
      "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
+   "src": "Bloomberg",
+   "time": "2026-12-19T10:00:00+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Yen carry-trade risk",
+   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
+   "confirmed_by": 1,
+   "sources": [
+    "Bloomberg"
+   ],
+   "sectors": [
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
   },
@@ -204,32 +151,18 @@
      "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
-  },
-  {
-   "region": "Japan",
-   "flag": "🇯🇵",
-   "title": "Bank of Japan raises rates to 31yrhigh to counter inflation",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZHk1ZGJmWFEtZk5XOS1qNkVmdjN3RU81NktqYk1ReXNqeUNDV0pobFRfTTFrZVI2SHlpNjF4V2sxTE1DT2pmaGNUVEJqMnpRbHlRSFhBS1VWcm5xS0xvVm11NG5Xa0ozeG5mOXV6N1cybm5yZ2V6S3RXUFdsSVNlTmlsOHVlUG82NkJ4V3BRZUZmQmxHZmVCV2ozbDlSSnVVVTl5TWZKUDZRYnpXdFRuSmlLMjliUzdSWHlnMUs4VklBdWpD0gHQAUFVX3lxTE5IeGgxR24yamMydzF3UHdfR1h6eGI4dmp0N19mdXpsbXE4UFM0YU5JMXdzcm9INUs3eTZEaS02cmJIdXhJNDZLclFUSUdYX1c1TDMyX0RjMkFCV2tBX01mdGo3aGdCa3ltdjVvVVFzd1k1X1lyNjJJMGFYaWt1TUtoNDVTY0FOLWFJUl82VllneTNmVnZRcTI1cXNMR2ZISVdGbDlSYVV0SFUzUFp3WXQ5Ni10cXN5cXJIZnh2VUdiRzZhQnZXLUNHcEVJZzluQkI?oc=5",
-   "src": "The Financial Express",
-   "time": "2026-12-19T00:33:43+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Yen carry-trade risk",
-   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Financial Express"
-   ],
-   "sectors": [
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
   }
  ],
  "videos": [
+  {
+   "id": "-Ak-LOP7Wps",
+   "title": "Tel Aviv protests as Israeli operations continue in Gaza and the occupied West Bank",
+   "channel": "Al Jazeera English",
+   "published": "2026-12-20T00:42:59+00:00",
+   "thumb": "https://i.ytimg.com/vi/-Ak-LOP7Wps/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=-Ak-LOP7Wps",
+   "business": false
+  },
   {
    "id": "jgAp1SI8SFE",
    "title": "Soon After Xi's Meet With Trump, House And Senate Gives THIS BIG SHOCK To CHina | N18G",
