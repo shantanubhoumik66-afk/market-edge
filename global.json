@@ -1,37 +1,88 @@
 {
- "generated": "2026-12-20T14:19:07.331856+00:00",
+ "generated": "2026-12-20T18:44:59.567814+00:00",
  "bias": {
-  "score": 0.0,
+  "score": -0.9,
   "label": "Mixed / neutral",
   "sectors": []
  },
- "news": [],
+ "news": [
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Charting the global economy: ECB, BOJ raise interest rate",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTkJMTHI0dF96R1VWRm9ETVJnOGNtODdUQmpnUDVfeVBJUVdmR3BpYjhIQlhmUTFrZHVTd0ZTR010bi1sbXJCSzhRbmtMczVtc3ZuMzluU3d3a1A4akl0Z3FhWWp4N3dSak84VlRzUmE4MDBNUzM5LVlmSVZyMk1ZM3dMQ2JmQjJsWGU4WHpGUi1KZ1ROVmdZSzV3d0xmS2hEaXZYUzltc3pLVWdXZERQV2tENmxxV1VXT3U0Q2R6YXdMQzF4RHE3UzU2RkUzTjdBY3ZjMDFyOXVaUdIB3wFBVV95cUxNQ0IzMFh6SjQwX3RGYllhLXpjYVJHcEFyZl9IZTJ1TUdaOWxmS0ozVWIzSE02ZkI3YTNQby0wMGNuWS1NYmV1UEFWVW5FN2ZUc3daWWd3czJnYWVmaUdDTmVMelVlbmlIMDk4aU43blZSSUx1eDJCelBwQ0k0WlhXcENodnAtcGh0MkdNUU91eWJpTTFSaWt5RktpbTJSdTRwZWkwaDVVel9xNFJJY1FfNlJ3dThBNjB3MGhrWS0xUXNiOEtPVHRyTU1Ha3BKRUYtYlo5X2RIdE90emlnLV9r?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-20T04:25:55+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Yen carry-trade risk",
+   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  }
+ ],
  "videos": [
   {
-   "id": "sgqC148h3sA",
-   "title": "Can India Attract $100 Billion In Foreign Equity Flows In 2027? J.P. Morgan Explains | CNBC-TV18",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-20T13:30:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/sgqC148h3sA/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=sgqC148h3sA",
+   "id": "VQCkMKFAzdk",
+   "title": "Mine executives in custody over deadly India blast",
+   "channel": "Reuters",
+   "published": "2026-12-20T17:54:28+00:00",
+   "thumb": "https://i.ytimg.com/vi/VQCkMKFAzdk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=VQCkMKFAzdk",
+   "business": false
+  },
+  {
+   "id": "sqQoFK5CSEQ",
+   "title": "Beirut shooting kills one during Hezbollah supporters' rally",
+   "channel": "Al Jazeera English",
+   "published": "2026-12-20T17:21:58+00:00",
+   "thumb": "https://i.ytimg.com/vi/sqQoFK5CSEQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=sqQoFK5CSEQ",
+   "business": false
+  },
+  {
+   "id": "FaUnR3r_WG8",
+   "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-20T17:02:25+00:00",
+   "thumb": "https://i.ytimg.com/vi/FaUnR3r_WG8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=FaUnR3r_WG8",
    "business": true
   },
   {
    "id": "sKtas8XS3Ew",
    "title": "Market Snaps 2-week Gaining Streak Amid Thin Volumes | Nifty | Stock Market Updates",
    "channel": "CNBC-TV18",
-   "published": "2026-12-20T13:27:52+00:00",
+   "published": "2026-12-20T17:00:07+00:00",
    "thumb": "https://i.ytimg.com/vi/sKtas8XS3Ew/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=sKtas8XS3Ew",
    "business": true
   },
   {
-   "id": "0zN--jnTqN8",
-   "title": "How China’s Milk Tea Wars Sparked an Export Boom",
+   "id": "ErZy8hL5QQI",
+   "title": "BCCI Recovers Entire ₹3.92 Crore After Bank Of Maharashtra  Cyber-Attack",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-20T16:28:03+00:00",
+   "thumb": "https://i.ytimg.com/vi/ErZy8hL5QQI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ErZy8hL5QQI",
+   "business": true
+  },
+  {
+   "id": "yPU2XfiIhio",
+   "title": "What It Takes to Rebuild Black Wall Street",
    "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-20T13:00:17+00:00",
-   "thumb": "https://i.ytimg.com/vi/0zN--jnTqN8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=0zN--jnTqN8",
+   "published": "2026-12-20T16:00:37+00:00",
+   "thumb": "https://i.ytimg.com/vi/yPU2XfiIhio/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=yPU2XfiIhio",
    "business": true
   },
   {
@@ -53,30 +104,12 @@
    "business": true
   },
   {
-   "id": "Xv8VDAa7Zac",
-   "title": "AI Investment Cycle Faces Financing and Returns Concerns",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-19T18:22:48+00:00",
-   "thumb": "https://i.ytimg.com/vi/Xv8VDAa7Zac/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Xv8VDAa7Zac",
-   "business": true
-  },
-  {
    "id": "DwsKuZsFT-w",
    "title": "How Houston's surveillance network was uncovered | Behind The Investigation",
    "channel": "BBC News",
    "published": "2026-12-19T16:00:31+00:00",
    "thumb": "https://i.ytimg.com/vi/DwsKuZsFT-w/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
-   "business": false
-  },
-  {
-   "id": "WvadpUcZYWg",
-   "title": "State-funded blockbuster praised by Putin glorifies tsar's conquests",
-   "channel": "Reuters",
-   "published": "2026-12-19T14:23:24+00:00",
-   "thumb": "https://i.ytimg.com/vi/WvadpUcZYWg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=WvadpUcZYWg",
    "business": false
   },
   {
