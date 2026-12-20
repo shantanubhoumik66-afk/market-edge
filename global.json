@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:44:59.567814+00:00",
+ "generated": "2026-12-20T22:13:57.790117+00:00",
  "bias": {
   "score": -0.9,
   "label": "Mixed / neutral",
@@ -31,6 +31,15 @@
   }
  ],
  "videos": [
+  {
+   "id": "d-j7eIh9gSg",
+   "title": "Israel Protest LIVE: Netanyahu Supporters Rally Against PM Gadi Eisenkot's Government | N18G",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-20T20:41:10+00:00",
+   "thumb": "https://i.ytimg.com/vi/d-j7eIh9gSg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=d-j7eIh9gSg",
+   "business": true
+  },
   {
    "id": "VQCkMKFAzdk",
    "title": "Mine executives in custody over deadly India blast",
@@ -65,15 +74,6 @@
    "published": "2026-12-20T17:00:07+00:00",
    "thumb": "https://i.ytimg.com/vi/sKtas8XS3Ew/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=sKtas8XS3Ew",
-   "business": true
-  },
-  {
-   "id": "ErZy8hL5QQI",
-   "title": "BCCI Recovers Entire ₹3.92 Crore After Bank Of Maharashtra  Cyber-Attack",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-20T16:28:03+00:00",
-   "thumb": "https://i.ytimg.com/vi/ErZy8hL5QQI/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=ErZy8hL5QQI",
    "business": true
   },
   {
@@ -136,7 +136,6 @@
   "Bloomberg Markets and Finance",
   "Reuters",
   "Financial Times",
-  "Wall Street Journal",
   "Al Jazeera English",
   "BBC News",
   "DW News",
@@ -144,7 +143,15 @@
   "CNBC-TV18",
   "Moneycontrol"
  ],
- "live": [],
+ "live": [
+  {
+   "name": "Benzinga",
+   "id": "UCqQs28K2zj2dOsc5NfXUKEg",
+   "video_id": "6YYeOlmEQMw",
+   "embeddable": true,
+   "verified": true
+  }
+ ],
  "live_debug": [
   {
    "name": "Bloomberg TV",
@@ -192,7 +199,7 @@
   },
   {
    "name": "Benzinga",
-   "status": "not live right now"
+   "status": "live, plays in the app"
   },
   {
    "name": "Bloomberg Markets and Finance",
