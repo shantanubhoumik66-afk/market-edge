@@ -1,103 +1,75 @@
 {
- "generated": "2026-12-20T07:53:06.162614+00:00",
+ "generated": "2026-12-20T14:19:07.331856+00:00",
  "bias": {
-  "score": -1.76,
-  "label": "Risk-off for India",
-  "sectors": [
-   {
-    "sector": "DEFENCE",
-    "score": 1.82,
-    "stocks": "HAL, BEL"
-   }
-  ]
+  "score": 0.0,
+  "label": "Mixed / neutral",
+  "sectors": []
  },
- "news": [
-  {
-   "region": "Russia",
-   "flag": "🇷🇺",
-   "title": "Iran fuel crisis deepens amid war and sanctions",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5",
-   "src": "DW.com",
-   "time": "2026-12-19T11:05:48+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "DW.com"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-   "src": "Bloomberg.com",
-   "time": "2026-12-19T10:00:00+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Yen carry-trade risk",
-   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
-   "confirmed_by": 1,
-   "sources": [
-    "Bloomberg.com"
-   ],
-   "sectors": [
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "Russia",
-   "flag": "🇷🇺",
-   "title": "How Nato states on Black Sea are being drawn into Ukraine war escalation",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTHBUSGhBeldkajJUdlY5OG5vcmtPdU1aLWh4X3pSR0I0YTN4a1UtbWVrclRCLWNIOFZEWkU2RlpkR3hTc3RTUnVnSDdka2ZJUHVNdjZNQVdmbWRXOXJDZjFhYkhvWDV5aTROUWgycHhFVDJjMzVDMmxOZWJ4dTVLa2Z0eFRWODBJOC00SGV0LW9WTHY1RFNhY0tGNlpiWDR2SkRiYlN4YmJCREJMRGFRb0xYMGdNRkFTR1dLa3BFNlhfWlphN3RlZThwYW0wMXIteXhn0gHYAUFVX3lxTE9ZVXZ0cUtKV3FtdHlLdFV0eG9vdXo2SWZZMUdNYnJhQ2V2V2RlVmFhZXM5b2U0aFhWUWNxQUNHaDdQRkEwUUlVb0EzVVB2c1lodzJaNGYyeU5OVFprcHU0U1pQNC1udHJzM0ljWkVBYVFoaVNIczRhb3QwYnhVTUFRTXM2NFFTWURXdVZXSEQzWHpnSXNsREtqSVlDRURYekROWEFFUUVKZ1FQNnZKNFcxdnhnaGQyQnRVOTJLZy1FdmxwT0kzMWFBMDI1VGhwUHZJTTdVT3RuaA?oc=5",
-   "src": "Business Standard",
-   "time": "2026-12-20T05:26:38+00:00",
-   "level": "Medium",
-   "score": 1.0,
-   "label": "Russia-Ukraine developments",
-   "why": "Can move crude, fertiliser and metal prices and India's oil import costs.",
-   "confirmed_by": 1,
-   "sources": [
-    "Business Standard"
-   ],
-   "sectors": [
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    }
-   ]
-  }
- ],
+ "news": [],
  "videos": [
+  {
+   "id": "sgqC148h3sA",
+   "title": "Can India Attract $100 Billion In Foreign Equity Flows In 2027? J.P. Morgan Explains | CNBC-TV18",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-20T13:30:07+00:00",
+   "thumb": "https://i.ytimg.com/vi/sgqC148h3sA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=sgqC148h3sA",
+   "business": true
+  },
+  {
+   "id": "sKtas8XS3Ew",
+   "title": "Market Snaps 2-week Gaining Streak Amid Thin Volumes | Nifty | Stock Market Updates",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-20T13:27:52+00:00",
+   "thumb": "https://i.ytimg.com/vi/sKtas8XS3Ew/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=sKtas8XS3Ew",
+   "business": true
+  },
+  {
+   "id": "0zN--jnTqN8",
+   "title": "How China’s Milk Tea Wars Sparked an Export Boom",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-20T13:00:17+00:00",
+   "thumb": "https://i.ytimg.com/vi/0zN--jnTqN8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=0zN--jnTqN8",
+   "business": true
+  },
+  {
+   "id": "XKrvm0rycJ8",
+   "title": "PM MODI LIVE: VIDEO Address at Mathru Shakthige Abhivandhane Rally in Bengaluru, Karnataka | N18G",
+   "channel": "Moneycontrol",
+   "published": "2026-12-20T12:55:33+00:00",
+   "thumb": "https://i.ytimg.com/vi/XKrvm0rycJ8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=XKrvm0rycJ8",
+   "business": true
+  },
+  {
+   "id": "ry0a-rgz0Z8",
+   "title": "US Senate Clash: Clash Over WNBA Champions Golden State Valkyries Resolution",
+   "channel": "Moneycontrol",
+   "published": "2026-12-20T12:30:16+00:00",
+   "thumb": "https://i.ytimg.com/vi/ry0a-rgz0Z8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ry0a-rgz0Z8",
+   "business": true
+  },
+  {
+   "id": "Xv8VDAa7Zac",
+   "title": "AI Investment Cycle Faces Financing and Returns Concerns",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-19T18:22:48+00:00",
+   "thumb": "https://i.ytimg.com/vi/Xv8VDAa7Zac/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Xv8VDAa7Zac",
+   "business": true
+  },
+  {
+   "id": "DwsKuZsFT-w",
+   "title": "How Houston's surveillance network was uncovered | Behind The Investigation",
+   "channel": "BBC News",
+   "published": "2026-12-19T16:00:31+00:00",
+   "thumb": "https://i.ytimg.com/vi/DwsKuZsFT-w/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
+   "business": false
+  },
   {
    "id": "WvadpUcZYWg",
    "title": "State-funded blockbuster praised by Putin glorifies tsar's conquests",
@@ -108,74 +80,46 @@
    "business": false
   },
   {
-   "id": "CTLEbb85Ing",
-   "title": "$100 Billion Micron Fabs Transforming New York Into Next U.S. Chip Hub",
-   "channel": "CNBC",
-   "published": "2026-12-18T15:00:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/CTLEbb85Ing/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=CTLEbb85Ing",
+   "id": "RfkMwXTVQAY",
+   "title": "Stocks Rally for a Third Day as Micron and Nike Slide",
+   "channel": "Yahoo Finance",
+   "published": "2026-12-18T21:34:16+00:00",
+   "thumb": "https://i.ytimg.com/vi/RfkMwXTVQAY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=RfkMwXTVQAY",
    "business": true
   },
   {
-   "id": "uz6G6hncV0I",
-   "title": "Why Amazon Is Threatening NYC Residents It Will Increase Delivery Costs",
-   "channel": "CNBC",
-   "published": "2026-12-17T12:00:18+00:00",
-   "thumb": "https://i.ytimg.com/vi/uz6G6hncV0I/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=uz6G6hncV0I",
+   "id": "zBSRH-h4AQ8",
+   "title": "What Wall Street Is Watching Before the Holidays | Market Hang",
+   "channel": "Yahoo Finance",
+   "published": "2026-12-18T20:12:57+00:00",
+   "thumb": "https://i.ytimg.com/vi/zBSRH-h4AQ8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zBSRH-h4AQ8",
    "business": true
   }
  ],
  "channels_ok": [
   "CNBC",
+  "Bloomberg Markets and Finance",
   "Reuters",
-  "Financial Times"
+  "Financial Times",
+  "Wall Street Journal",
+  "Al Jazeera English",
+  "BBC News",
+  "DW News",
+  "Yahoo Finance",
+  "CNBC-TV18",
+  "Moneycontrol"
  ],
- "live": [
-  {
-   "name": "Bloomberg TV",
-   "id": "UCdK2BueKxC9VxXh7e1Ne4oQ",
-   "verified": false
-  },
-  {
-   "name": "CNBC TV (US)",
-   "id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "verified": false
-  },
-  {
-   "name": "CNBC Awaaz",
-   "id": "UCQIycDaLsBpMKjOCeaKUYVg",
-   "verified": false
-  },
-  {
-   "name": "ET Now",
-   "id": "UCWmUOYVa7ETRkJ63YaZRhhA",
-   "verified": false
-  },
-  {
-   "name": "Zee Business",
-   "id": "UCkXopQ3ubd-rnXnStZqCl2w",
-   "verified": false
-  },
-  {
-   "name": "Moneycontrol",
-   "id": "UChftTVI0QJmyXkajQYt2tiQ",
-   "verified": false
-  },
-  {
-   "name": "Benzinga",
-   "id": "UCqQs28K2zj2dOsc5NfXUKEg",
-   "verified": false
-  }
- ],
+ "live": [],
  "live_debug": [
   {
    "name": "Bloomberg TV",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "name mismatch, skipped (미소 다이어리 : 미소맘 계정)"
   },
   {
    "name": "CNBC TV (US)",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "CNBC-TV18",
@@ -183,7 +127,7 @@
   },
   {
    "name": "CNBC Awaaz",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "Yahoo Finance",
@@ -191,11 +135,11 @@
   },
   {
    "name": "ET Now",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "name mismatch, skipped (etnowlive)"
   },
   {
    "name": "Zee Business",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "CNBC International",
@@ -203,7 +147,7 @@
   },
   {
    "name": "Moneycontrol",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "NDTV Profit",
@@ -215,7 +159,7 @@
   },
   {
    "name": "Benzinga",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "Bloomberg Markets and Finance",
