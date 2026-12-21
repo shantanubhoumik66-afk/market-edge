@@ -2453,5 +2453,47 @@
   "dir": "DOWN",
   "net": -3.03,
   "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-22",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 4.6,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-22",
+  "sym": "LT",
+  "dir": "UP",
+  "net": 2.54,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-22",
+  "sym": "BOSCHLTD",
+  "dir": "UP",
+  "net": 2.5,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-22",
+  "sym": "ASHOKLEY",
+  "dir": "DOWN",
+  "net": -3.26,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-22",
+  "sym": "HEROMOTOCO",
+  "dir": "DOWN",
+  "net": -2.97,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-22",
+  "sym": "TVSMOTOR",
+  "dir": "DOWN",
+  "net": -2.94,
+  "confidence": "Medium"
  }
 ]
