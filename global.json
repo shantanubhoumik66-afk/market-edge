@@ -1,47 +1,118 @@
 {
- "generated": "2026-12-21T01:30:33.727534+00:00",
+ "generated": "2026-12-21T08:43:28.437183+00:00",
  "bias": {
-  "score": -4.0,
+  "score": -3.9,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "OMC",
-    "score": -2.58,
+    "score": -5.78,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -2.58,
+    "score": -5.78,
     "stocks": "IndiGo"
    },
    {
     "sector": "UPSTREAM",
-    "score": 2.3,
+    "score": 5.5,
     "stocks": "ONGC, Oil India"
    },
    {
-    "sector": "NEWAGE",
-    "score": -2.16,
-    "stocks": "Zomato, Paytm, Nykaa"
+    "sector": "PAINT",
+    "score": -4.8,
+    "stocks": "Asian Paints"
    },
    {
-    "sector": "PAINT",
-    "score": -1.6,
-    "stocks": "Asian Paints"
+    "sector": "NEWAGE",
+    "score": -2.3,
+    "stocks": "Zomato, Paytm, Nykaa"
    },
    {
     "sector": "DEFENCE",
     "score": 1.4,
     "stocks": "HAL, BEL"
-   },
-   {
-    "sector": "IT",
-    "score": -0.8,
-    "stocks": "TCS, Infosys, Wipro"
    }
   ]
  },
  "news": [
+  {
+   "region": "Global",
+   "flag": "🌐",
+   "title": "Oil Price Today (December 21): Brent crude rises to $91 as fresh strikes raises supply worries again. Wher",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNM2NTZXNpdHdVMmVWdDJSS3E0SzJ4MU5wbDJFWUJsTGl6TFZ3cGl6M0NtWFlxdS16R3Q0N0hnYWtwN1NXXy11N1g3TmExQnZrUUx1QlQxZDhDVWMwZFZCVmo3TDhvVWl1ZEo4M2dWTGgtYjFBQXFOMXdKdUJUcUYwaDQyUkFhekJIUkhMeE8yby1VMzFFLUd1Unh2RkNpN1Buc21jbV80UlJvd01NRmNCY1ZIWFUwb0czbEVUeTRQWU1kS0tueGw1NEJmdU03SGY3MzA2R1hnSWx4c0dpRkE5RFpGR0pfOEd3UmZWNlhoLWZmS0lpd1FjWFFKTHhoUXhXcURrQ0hGeGNIYXo1SjYzdm44WHFOSkpDeXNBTUY2Z2lScG1hZ3fSAasCQVVfeXFMTU9JVEtOUHlzVzJTbFBMUExEV2tFNDd3ZmhJbXVMcFdyQkRDRzhKMTdYNWFRTEZVd29Zb2haaWtYLVJzdUpHR29JYm5VdmNac3QwSklHak5TMkp1UVhzMmdxbmkydlhJWWVFamtnYWVBeDJVUlZVd3ljX3Vvb0x5MVNwMWNfM3l1a29uT0FIMUpZSTdVaW5fTVg0X3BvdFFiZjBtdEZET29BSzVrSWQtWlE5VEhFZnNUVTU1dmR5OFBFT3JBYUE1MHQ4MTAwNTg4Yi00OXhpSkpLYlVsOWhSSmNsVUFfRjNCTXBLQ1NMYWVoYzd4RWJERDYzX2VKbnIyS1lkZWd4XzYzMkhiUGRXb2xXZkFtVEd5T0taMzlHeFE3Rkk0TGN1NHBzSlk?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-21T02:33:21+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "Crude oil rising",
+   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "PAINT",
+     "dir": -1,
+     "stocks": "Asian Paints"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "Global",
+   "flag": "🌐",
+   "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGw0RkNJOEFpOVhXQmtVN09XNTJFYklyNWlKcTg2RFhqYUF0Y3dPcUkxZHNwVkZXeUtLaWRKaTNZbGRMUENic2M3NDFGN2dxZjgwTnpna1pOdDQxdjU5T0JBc0xwVGFTeUJqZmZqQ0FDZEZGakdVdFA0UllkZGFLT1MwV2VrX2xtQzRfLUphcEwxRjlQVVdfclZoQ1RBODR4UXhYNjlFb2laTExCdW9JVlU3cEFBSC1ZMFNBeU5LZkp0eTlMdTNWQ244REJDem5uQ3dqNDZuVjVhZ9IB3wFBVV95cUxOVGxObTZaNE94TkxsZHRyYjFlQUlBeHZldU9xU1RlNGY1ajlZQTZiazg0QmF2OUw4NzA3aWx5bkhETkFLX3JKdDljTDJLcEpXSEtBUWM0Y29OcllSZkhkM3R1VE5OMDAxajFCcUMxWFZNa0dDaWJpQXdCbHdNby0yMGE0Y0YzUnZpdm5vcW1NdUxzb05PVE41X1hSQWVJSFg0UUNhMk5hNmVoTlpkbnRvek9teFF4VXRwYm9mTXRFXzUyODJPRmxEekZ2YmRaeDdpV0k4WlBzTjc1bjVtdERj?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-21T02:05:39+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "Crude oil rising",
+   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "PAINT",
+     "dir": -1,
+     "stocks": "Asian Paints"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
   {
    "region": "US",
    "flag": "🇺🇸",
@@ -109,6 +180,29 @@
    ]
   },
   {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Japanese government bond yields steady after BOJ rate hike; investors await inflation data",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdm1wdnBkdERIMXlWcFhYcEdXVTRTV291dGhFZlRKRC1MWFpMVzJTOTJacWdzYmJGTDlwc0w3WWtaSDNfTEMxVWhmN0ZLTW1Ca2JlbDktRlVYY3ZNc1JQa01veWdKY3BMVE9hRnJVSEhUOGtPNTgyZ0MzamNYMGRBcFlIMnBGRXVfQjRyeEtkWWlwM0I0bzNZSXVWejNiajA3Y3lzcDhQUkpRcjMwcEUxQ3VBblBrbDRZWlAxSVdrTDBRaEltTDNDZEs0NkVmdzAwSzlQa1A4QmFWVlo4UEZBbEFyeTNpVUhqNzMxZk1GMEVIUjJJOVVIbkVn0gH_AUFVX3lxTE1jRTBvdFVUUFRPcTBseWJXWTcySHpMZnltN0kySU1nOUE2OG9YMFV1N0NXdmRBOUFZV1BYWDFXeERNaks3blFXd1hGeXR0azJVVVk1b0h1WXRzQzQ2LUQ1VzdteG9XNGRxQjZtclo5X1FXclNfUkg5dzUzN053d1J2RksyUnpHeVlDMHZkczFGYzE5WGdNZC14ZGxtenhwRW5zby1PUFVqbjBNbjNSLUxUYTRsTVEwZlgzdU55YnNTNzNrR1dHVE42d0I4dlRjM2w2d0s0aU9oY2dWMzdRa29iRzR2WnRpWmJtUTlKN01pLXE1bDZJTXlRWnFwVW0tZw?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-21T04:40:33+00:00",
+   "level": "Medium",
+   "score": 1.4,
+   "label": "Yen carry-trade risk",
+   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
    "region": "Global",
    "flag": "🌐",
    "title": "Oil Prices Today: Brent Hovers Near $90 As Iranian Tanker Attacks Keep Supply Fears Alive",
@@ -149,36 +243,113 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "Charting the global economy: ECB, BOJ raise interest rate",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTkJMTHI0dF96R1VWRm9ETVJnOGNtODdUQmpnUDVfeVBJUVdmR3BpYjhIQlhmUTFrZHVTd0ZTR010bi1sbXJCSzhRbmtMczVtc3ZuMzluU3d3a1A4akl0Z3FhWWp4N3dSak84VlRzUmE4MDBNUzM5LVlmSVZyMk1ZM3dMQ2JmQjJsWGU4WHpGUi1KZ1ROVmdZSzV3d0xmS2hEaXZYUzltc3pLVWdXZERQV2tENmxxV1VXT3U0Q2R6YXdMQzF4RHE3UzU2RkUzTjdBY3ZjMDFyOXVaUdIB3wFBVV95cUxNQ0IzMFh6SjQwX3RGYllhLXpjYVJHcEFyZl9IZTJ1TUdaOWxmS0ozVWIzSE02ZkI3YTNQby0wMGNuWS1NYmV1UEFWVW5FN2ZUc3daWWd3czJnYWVmaUdDTmVMelVlbmlIMDk4aU43blZSSUx1eDJCelBwQ0k0WlhXcENodnAtcGh0MkdNUU91eWJpTTFSaWt5RktpbTJSdTRwZWkwaDVVel9xNFJJY1FfNlJ3dThBNjB3MGhrWS0xUXNiOEtPVHRyTU1Ha3BKRUYtYlo5X2RIdE90emlnLV9r?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-12-20T04:25:55+00:00",
+   "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+   "src": "Bloomberg.com",
+   "time": "2026-12-21T07:15:00+00:00",
    "level": "Medium",
-   "score": 1.12,
-   "label": "Yen carry-trade risk",
-   "why": "Sudden yen strength has caused global selloffs before, hitting emerging markets like India.",
+   "score": 1.2,
+   "label": "Global equity rally",
+   "why": "Global risk-on tends to lift Indian shares, led by IT and large caps.",
    "confirmed_by": 1,
    "sources": [
-    "The Economic Times"
+    "Bloomberg.com"
    ],
    "sectors": [
     {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
+     "sector": "IT",
+     "dir": 1,
+     "stocks": "TCS, Infosys, Wipro"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Asian Markets Today: Nikkei, Kospi Rise Over 1% Following AI-Led Wall Street Rally",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0g4QWwxUmZ5ckNiQjB4ZTZyZDM4V0szMnZXREZvZXhCOE53cjVZdk5DOWZGaXNxaW5qSUJfbHNlN1JWRlBRTlB5dzVRRmpIN2FXNFFDandVWld4OEIwUld0cW5MUTVQM3pCRk5HMTNaOTlrOFh0Wk94T010MnJwWGt1YlQ0cXF4V2F4eGIwcTU4Vk9CMklBejhCOWZLdURheV9GYVpCaGdRaEt1RGZPS0FSV015ZFljZ1dfYXNXVVloNUwwc01nU2V30gHSAUFVX3lxTE1qb1pYVjhLeVE4RWdMZzk4ZXR5aGJFbkRRWEFFbFhOT255dU43MTNNLVhoTk4tYW1jYzlfQ2xtbGY0TjBUVVFSbHZ2Vk85Vkd1eUI0MGN5MFlGUkQtYjdlb1FIeUp6VjdiWnc5cWlXWnh2MkJyLU1nMWdHWmdkU0hneDM4QmYzcVVpS085b0lyQnZrSGxyNXlHRWF2bWlaOWFvckFaNWFVSHdPRjVieUNncVBfVXlXUXRkeFJUWnZrM25USnl5M3dZczNwbk9GcFdqdw?oc=5",
+   "src": "NDTV Profit",
+   "time": "2026-12-21T01:23:03+00:00",
+   "level": "Medium",
+   "score": 1.2,
+   "label": "Global equity rally",
+   "why": "Global risk-on tends to lift Indian shares, led by IT and large caps.",
+   "confirmed_by": 1,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": 1,
+     "stocks": "TCS, Infosys, Wipro"
     }
    ]
   }
  ],
  "videos": [
   {
-   "id": "xmI1riignb4",
-   "title": "Share Market Live | Sensex & Nifty LIVE | Stock Market Updates | Donald Trump | Dec 21, 2026",
+   "id": "gNf0Bx67AB0",
+   "title": "Balaji Amines Focuses On New Licence Opportunity In Pharma & Allied Industries; Stock Up 54% In 2026",
    "channel": "CNBC-TV18",
-   "published": "2026-12-21T01:27:03+00:00",
-   "thumb": "https://i.ytimg.com/vi/xmI1riignb4/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=xmI1riignb4",
+   "published": "2026-12-21T08:00:38+00:00",
+   "thumb": "https://i.ytimg.com/vi/gNf0Bx67AB0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=gNf0Bx67AB0",
    "business": true
+  },
+  {
+   "id": "7AZ3ZCUH1YU",
+   "title": "Nifty Below 25,600, Sensex Slips 470 Points; PSU Banks, Cement, Realty Drags",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-21T07:59:39+00:00",
+   "thumb": "https://i.ytimg.com/vi/7AZ3ZCUH1YU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=7AZ3ZCUH1YU",
+   "business": true
+  },
+  {
+   "id": "E2xrzrEI1z8",
+   "title": "Will 2027 Be a Year of Recovery for Markets? Sushant Bhansali on Sectors, Risks & El Nino",
+   "channel": "Moneycontrol",
+   "published": "2026-12-21T07:07:38+00:00",
+   "thumb": "https://i.ytimg.com/vi/E2xrzrEI1z8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=E2xrzrEI1z8",
+   "business": true
+  },
+  {
+   "id": "01TP4akSZ7Q",
+   "title": "PM Modi Urges MPs to Make Winter Session a Celebration of India’s Progress",
+   "channel": "Moneycontrol",
+   "published": "2026-12-21T07:00:29+00:00",
+   "thumb": "https://i.ytimg.com/vi/01TP4akSZ7Q/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=01TP4akSZ7Q",
+   "business": true
+  },
+  {
+   "id": "zYKXHUodv3I",
+   "title": "US Senate Passes AI Chip Controls Aimed at China",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-21T06:31:59+00:00",
+   "thumb": "https://i.ytimg.com/vi/zYKXHUodv3I/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
+   "business": true
+  },
+  {
+   "id": "S94vBUj9zBY",
+   "title": "Drones carrying drugs leave India’s Punjab in grip of fear and addiction | BBC News",
+   "channel": "BBC News",
+   "published": "2026-12-21T06:00:19+00:00",
+   "thumb": "https://i.ytimg.com/vi/S94vBUj9zBY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=S94vBUj9zBY",
+   "business": false
+  },
+  {
+   "id": "Uqo6CnSGLxI",
+   "title": "At least one killed as tens of thousands of Hezbollah supporters rally in Beirut | BBC News",
+   "channel": "BBC News",
+   "published": "2026-12-21T01:45:18+00:00",
+   "thumb": "https://i.ytimg.com/vi/Uqo6CnSGLxI/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Uqo6CnSGLxI",
+   "business": false
   },
   {
    "id": "d7pnGV-_RdU",
@@ -190,30 +361,12 @@
    "business": false
   },
   {
-   "id": "d-j7eIh9gSg",
-   "title": "Israel Protest LIVE: Netanyahu Supporters Rally Against PM Gadi Eisenkot's Government | N18G",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-20T20:41:10+00:00",
-   "thumb": "https://i.ytimg.com/vi/d-j7eIh9gSg/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=d-j7eIh9gSg",
-   "business": true
-  },
-  {
    "id": "VQCkMKFAzdk",
    "title": "Mine executives in custody over deadly India blast",
    "channel": "Reuters",
    "published": "2026-12-20T17:54:28+00:00",
    "thumb": "https://i.ytimg.com/vi/VQCkMKFAzdk/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=VQCkMKFAzdk",
-   "business": false
-  },
-  {
-   "id": "sqQoFK5CSEQ",
-   "title": "Beirut shooting kills one during Hezbollah supporters' rally",
-   "channel": "Al Jazeera English",
-   "published": "2026-12-20T17:21:58+00:00",
-   "thumb": "https://i.ytimg.com/vi/sqQoFK5CSEQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=sqQoFK5CSEQ",
    "business": false
   },
   {
@@ -224,42 +377,6 @@
    "thumb": "https://i.ytimg.com/vi/FaUnR3r_WG8/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=FaUnR3r_WG8",
    "business": true
-  },
-  {
-   "id": "yPU2XfiIhio",
-   "title": "What It Takes to Rebuild Black Wall Street",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-20T16:00:37+00:00",
-   "thumb": "https://i.ytimg.com/vi/yPU2XfiIhio/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=yPU2XfiIhio",
-   "business": true
-  },
-  {
-   "id": "XKrvm0rycJ8",
-   "title": "PM MODI LIVE: VIDEO Address at Mathru Shakthige Abhivandhane Rally in Bengaluru, Karnataka | N18G",
-   "channel": "Moneycontrol",
-   "published": "2026-12-20T12:55:33+00:00",
-   "thumb": "https://i.ytimg.com/vi/XKrvm0rycJ8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=XKrvm0rycJ8",
-   "business": true
-  },
-  {
-   "id": "ry0a-rgz0Z8",
-   "title": "US Senate Clash: Clash Over WNBA Champions Golden State Valkyries Resolution",
-   "channel": "Moneycontrol",
-   "published": "2026-12-20T12:30:16+00:00",
-   "thumb": "https://i.ytimg.com/vi/ry0a-rgz0Z8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=ry0a-rgz0Z8",
-   "business": true
-  },
-  {
-   "id": "DwsKuZsFT-w",
-   "title": "How Houston's surveillance network was uncovered | Behind The Investigation",
-   "channel": "BBC News",
-   "published": "2026-12-19T16:00:31+00:00",
-   "thumb": "https://i.ytimg.com/vi/DwsKuZsFT-w/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=DwsKuZsFT-w",
-   "business": false
   },
   {
    "id": "RfkMwXTVQAY",
