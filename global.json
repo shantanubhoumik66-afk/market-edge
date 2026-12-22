@@ -1,42 +1,227 @@
 {
- "generated": "2026-12-22T07:53:49.338517+00:00",
+ "generated": "2026-12-22T15:44:32.708426+00:00",
  "bias": {
-  "score": -0.43,
-  "label": "Mixed / neutral",
+  "score": -6.59,
+  "label": "Risk-off for India",
   "sectors": [
    {
-    "sector": "DEFENCE",
-    "score": 5.32,
-    "stocks": "HAL, BEL"
-   },
-   {
     "sector": "OMC",
-    "score": -2.22,
+    "score": -7.45,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -2.22,
+    "score": -7.45,
     "stocks": "IndiGo"
    },
    {
-    "sector": "NEWAGE",
-    "score": -2.2,
-    "stocks": "Zomato, Paytm, Nykaa"
+    "sector": "UPSTREAM",
+    "score": 6.72,
+    "stocks": "ONGC, Oil India"
    },
    {
     "sector": "PAINT",
-    "score": 1.5,
+    "score": -4.9,
     "stocks": "Asian Paints"
    },
    {
-    "sector": "UPSTREAM",
-    "score": 1.16,
-    "stocks": "ONGC, Oil India"
+    "sector": "NEWAGE",
+    "score": -3.8,
+    "stocks": "Zomato, Paytm, Nykaa"
+   },
+   {
+    "sector": "DEFENCE",
+    "score": 3.64,
+    "stocks": "HAL, BEL"
+   },
+   {
+    "sector": "IT",
+    "score": -1.6,
+    "stocks": "TCS, Infosys, Wipro"
    }
   ]
  },
  "news": [
+  {
+   "region": "Global",
+   "flag": "🌐",
+   "title": "Oil prices jump 3% on escalating Middle East attacks",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "src": "Reuters",
+   "time": "2026-12-22T14:43:54+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "Crude oil rising",
+   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "confirmed_by": 1,
+   "sources": [
+    "Reuters"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "PAINT",
+     "dir": -1,
+     "stocks": "Asian Paints"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "Oil prices surge 3% amid fresh escalation in West Asia, attacks on vessels",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTcybVFOUzBYSlVsTG01M2Q5VTNDdjJEaGJXZ3pyUWtNcFJiVklGbTg4UlpPR212X3A3UlhQU05qZzA3YzVVVnJDbUhkRGNNVkoyLW9yZFNJRFEzc2lNbXBNblhEMnUxQ1RGeTluRnl4QlUtX2dCMnVBLXZmWVpXdlB2UVFXWlUyQ3hUTWhwT2MwbGduZS0yTjRkN091TUwwTU1LUjJpVDFGcEJzR2tuTWFMeFQ2Ym5oLUVkUmFaZ9IBxAFBVV95cUxOb0cwUHhQel9RTHBKNlBadXZyeTJnc3JBVjNBeVhZRWdXaHFlY0Q3LW81d1VaWm5TT2tvdlRkX1dpaGw0eDI1TG9ycTFIbEE0UzN3M2N1bTFieDNjYVRGREtpdlFCMGtERHA3WjN3d0xYQVR2aEVHUEZIX0xEWWVFQTVRV1QyUV95R0ZKeXRoNHE2OWFDSVRYaWlBaVNqTUIwaml4WTAwNHZ2MUFuZWdyMmNBR0xEWU1PTnNYbE5nT2dDdEFr?oc=5",
+   "src": "Livemint",
+   "time": "2026-12-22T14:15:46+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "Crude oil rising",
+   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "confirmed_by": 1,
+   "sources": [
+    "Livemint"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "PAINT",
+     "dir": -1,
+     "stocks": "Asian Paints"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdDdrVmhfRkNYT0hoRHFGUmxPUWwwVkhoSXRuamFTMjlsdXRhQTBZM2JaSFQ2c0FsNTZ4R3hRcmprc1BuamxuRGhCOUgybldQQm5JZXVnZ2c5NmRaalZxY0VYczY5eXNSRmpXUzU4b1dhVjcxU2RxNVM3dVEzcDlBUGxReDN5UmJVSW5KR3BmdHZNTzBjVnVqcHNxVXJWYVBRSE1ZUm1zR2NOSUwtb3RzTllIWmRwVUk1b2xEZTltd2ZCRm8zMnk0SVlDZ2YwdTBmRFNEa3pYZGlFeUFwOHZjTV9UcUh4VVJSUkRKNHZGVDZNNUFZVDBNYW5WcnB6TWlYMzNRNjRNdW3SAY4CQVVfeXFMTjR4enlpMV9STTlYQzBkN3hyak83Y0hRMjhVYmV4T0Rrb1BhWnB2QWtYbWlpWlMzRlJYZXNod0FENUN1OXlfWGRkbGVzT3lpWnE0cWNaVkJDM0JGaGxvZkFCMzZzNXdlR1FoNTBTb0hzVHBTVDRWbXFjR1RlOHVpUk1UdEhQZ25BT2p1UXNRSWlJV1RHY2lSSnZ4TFlhcWs3OVI4VzlzRmpVaFE0R3A5Q2swWlh2OWh3UmZUdVc5M3J6REhJR1c0X2xXNThobDkwNHJrM0J5am9TTWhhNXJyYUNsdGxvTEh6S2RfRzQ2eXg5YkM5ZTQxcFB3V0p2YmlxdGpXaS1MUUZyWE91RVlB?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-22T10:52:05+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "Crude oil rising",
+   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "PAINT",
+     "dir": -1,
+     "stocks": "Asian Paints"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "Europe",
+   "flag": "🇪🇺",
+   "title": "Eurozone bond yields rise as markets assess ECB rate outlook",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcGJjVmFnTzhjaGw5RDRLX3BiZEpmZkZYcmN5d0xQOVpwc01rV29UaTRVbllaSG54QmI3NXlaTmI5TUJDZzAzMV8tcl9pWFM4dnBqVG5XYjdVTUJQYllpQ3F6ckNKc3hDOVRZbW0yZ1hpOTBmbWVEV1l6MUgyWGN4OEl1QmFZaTNtZVI2dnVyVlB3NHd5WVF5WnkwbDh0V3BpYmt5aE5LZDJmekpQbEljTzRDb2tpT2hqaHRTb3QwYlZzd0JWNFhISmNfZkdSS0VnLU5n0gHYAUFVX3lxTFA5b2s0cFJxZTB0U1ZoaVA3bnEtT0lEbnMwQ2dpMVNocEowbUxfZWoxY3Y1T0huWVJBOEdKRE9DQlJEcUFaWnpHVWtjOXVQbEN6ZklGdnZjRF9QaTl6UVRGQnhRTDdfWnF4Vm1UOFZ0cVpnaE5oRllLS1J2OHVjQUIzMTFDMnc2WHNleTVPQmIzUUdCNDhvc29SR0ZYeFVoRGY1cFdIS3ZsNVpWSzI0R1V2Y2drRnJEYmRUYkF4ZzEtTmRWejQxc0pySmRCaGYwSzJFWU13X0IybQ?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-22T10:33:41+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "US rates / yields rising",
+   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
+   "confirmed_by": 1,
+   "sources": [
+    "The Economic Times"
+   ],
+   "sectors": [
+    {
+     "sector": "IT",
+     "dir": -1,
+     "stocks": "TCS, Infosys, Wipro"
+    },
+    {
+     "sector": "NEWAGE",
+     "dir": -1,
+     "stocks": "Zomato, Paytm, Nykaa"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
+   "src": "WSJ",
+   "time": "2026-12-22T10:13:00+00:00",
+   "level": "High",
+   "score": 1.6,
+   "label": "Crude oil rising",
+   "why": "India imports most of its oil: higher crude hurts OMCs, paints and airlines, and helps upstream producers.",
+   "confirmed_by": 1,
+   "sources": [
+    "WSJ"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "PAINT",
+     "dir": -1,
+     "stocks": "Asian Paints"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
   {
    "region": "US",
    "flag": "🇺🇸",
@@ -104,118 +289,19 @@
    ]
   },
   {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0t4S3BnRGRnbUdLVTVQY0otb3VWVUtialFqaGlONzQ1cTllLVB5LW1PYWdlSDgzanpDQ2dyNDA0QWpXY2k2eUZPdHJpZzUtVXZ1SWlKZm5GcHdfV3BGU3FGS19NVF9OZUt3cFlvLVdrMGNfUlNOYTBWMzFkRXZFWFJIQ1ZJcURXYlZqN2FBVzhzLWtqV1hFbUIwZUgwNDVqbTlLeVFJal8xMXBuVldxZmdULWR6TmlIejJzZVVCNUhtMjN1Q3Rzdk9wNllqWTRGV0hmalpKZU1YZDExV29R0gHkAUFVX3lxTE5scEpROHBmQTg4SGNzZllVZDBGR1M4ZlljRGpnV0h3WVRfRF9JMlNYNXZDWU5KV1NscnBYaTgxNENNUVNmbkFsVXBCb21lczRGSG1WbkNvYnhMSkFzQ2V4ZXFxZ3BKWGZYUllMREltRXZERUVOcXdfYmNLVHRjd282YzZWMDU0YnF3Sng4c2FCQmFUaHRySHZjQzNiQnBVclhCTDVPOWhmQm1FUnJuWkpqcWZJMmxmbUpsS21abk1jcElqQjZ5QU1tdGZiMUEwT1V4bDlBSGt5MF9yTGU3MmJxWmFXdw?oc=5",
-   "src": "Business Standard",
-   "time": "2026-12-22T02:08:03+00:00",
+   "region": "US",
+   "flag": "🇺🇸",
+   "title": "Five challenges facing global central banks in 2027: Iran war inflation, AI risks and political pressure",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVC1SN3FYeDdZa2tVeVBJQm1RNmFranJZTFY2dHE2VVc1dk44Ukd5cWhpbnFGempJcE9NdTBGNmVRRW1POHUtMEhGQ0U0RkdzNk1iY2IxcFNYT20tU0RRLXVxdHF1Z05MUV9fdUNNbXgycjNXSVdVeUNBVjNYVHR0R0lsSkNyUUlqcFp6a1BiNzVBbzZVekdrRmtmaWc5V1FHUHJ0dWF0OXJXN3VmRWRqdTJUeF9rdDVHRHpaZkVaVm43aWtVX2E1N3Y5S0stb0Y3U21HbVc5MHlUYmY1WDI0Z0JPVXFRdEU0UVdTNlVEbTFZS2w1RWtmMnVoLWdkTzRLQ1RMZXpEQ0tGYVXSAZACQVVfeXFMTVM0NFdzVEVEeDZLaHJGajBXV1lHSU5KM0dtanNNb0lud1l0eENiQnV1XzMzY3VtR2tobnR1NzZJVzMyWFZEdnk1aUlxcmowMnp4YmFQblkzemh5QW9nal95M0FRTWd3MmhqLUF4STJQdHllR1BmeEU0dzdBWVRTTWtTVnNfUkpTTkRfOVBDRXFTUlJTNnU0OFRJdGlOUkFFeEV3OXhteXNYRXN6OW9yeVY0MWtCV0dyMjlRUGNqMTlKWHl1SmdZSjRfQkdDVnI0OE9qNEI2aW9taWZFRmlhRlFhd1ZEeVpOdXFrUlk3bV82Y3dQbzhOQ1luXy03ZVZ0Q2RkWnRMTmxISjFQbEFRWDk?oc=5",
+   "src": "The Economic Times",
+   "time": "2026-12-22T10:49:37+00:00",
    "level": "Medium",
    "score": 1.4,
    "label": "Middle East conflict",
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
    "sources": [
-    "Business Standard"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 22",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLUdfNG05VFdBUXl0UWd1RE05RVg5aG05LTBTMkh5NTd4VkNLSnlOMEtyNV9SVnZObkw0dDc0Y0syX0d3cmpQNl91MnZyd09yOTQ4ZTNFWE1keUhDRlJUdFBDUkdwUDZ6SGpPdjhmYkMza0c5anVGMmotSjNhc3MtM2dPbUxvMHNnLUsyRXh0QVRiZHBXUk1IRnVEUDlBTWRYaFlhSzNjNG8wd2drdV85dURrYjNRN0c3eDU0VzRYUUhINEg2UGVQeE9fQ0k5Tm1DakFHZDdwSEI5Tl9mMmZwYXFPZkRyQzF1QUN3V3p30gH2AUFVX3lxTE1xcXhXNDBxQUdZc0g1NWtoTzB6anRpbjhzSzFQU003ZEpBWFU0cl92aGZrQ3pwZGIwaDhwRGx3T0JSNWZ5WGdwNVpHTGozM2lkckhzc2xmWENaTE1EcmR2d2EzcTN5M0tkWnJNanlERkpHLV9qY1ZZN3htVkU0N3o2Y2p6RS1VZ0p0OURvNmFjaGZJd0JQQV9LdU1aUS1SX2t2c0x3QXoxNHNoTV9mVG9nVzI5RFptbVJtVTRZUXgwcHpiLVNqWVBWVV82UldMVHlzSHdWQklMY0FjVzBfUU1JZUNiN0FpbVA3MExITE8zV2plZUJvdw?oc=5",
-   "src": "NDTV Profit",
-   "time": "2026-12-22T01:38:19+00:00",
-   "level": "Medium",
-   "score": 1.4,
-   "label": "Foreign buying in India",
-   "why": "Foreign inflows support the Nifty, banks and large caps.",
-   "confirmed_by": 1,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "sectors": [
-    {
-     "sector": "BANK",
-     "dir": 1,
-     "stocks": "HDFC Bank, ICICI Bank"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Brent crude remains above $90 a barrel amidst persistent Hormuz attacks, Eisenkot-Trump meet",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOX2d4Wno2VEdtMTZETmU2SVNqSEEwbzdfanJhWUFlZ0ZKeTJqUXpJVE9Jd1dzeWdQWFg4QlJDaHQ0UzJfY3RMY0oxUTRDTW9UX3RlSHJ5TGNJS3AxQUNtVVA0NXdYaGwwOVF1RjhqVGx4NDFScXBfLWpJR2YwZ0FJdU50Smo5MWxjcGNyRHVwVFNOT1JTcXBESnliMnRBVU9IZDJtbUlCNWhTUGpieTlLRXY4T2s2MXptV2FNeEE1R200VG91MndPUGlCWkFhVVVfVmpyRzZFVllramF1eGxtVFdJMFd0OHEzLWxnUW5qUnBSaEJjZFHSAfsBQVVfeXFMTjhlZC02a0FOcmhYeUlRU0FkZUxwOFpIc0ZsMkNDdDdCRDhsUm4yWWVXSk1manFRczhHd0VvYm5YaFZPWmpuUjBZbm4tOVc2LWh6MmJYWlphQ1IwMXkzSlBqSktDbjg3Umhtc1p5anJ0NHZoNUdTTTRrRENueWFuSG9TT09OVFNxekRlRkp2WktSUFlwOU1xNDJORURIM3pKSUFhaVVGVGszRmhBczVaU3U2azc5VEpaT01JemVQV0hmUmduYzJBY3ZpZVBYWlNTMlZwdVNpOWdITVdVVkRoMWYtYjlicjJUY3ZEQmtKTlJaMHptcnNBb2lQWkk?oc=5",
-   "src": "CNBC TV18",
-   "time": "2026-12-22T00:49:59+00:00",
-   "level": "Medium",
-   "score": 1.4,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": -1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": -1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "DEFENCE",
-     "dir": 1,
-     "stocks": "HAL, BEL"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": 1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "Iran hits at least 8 oil tankers in 24 hours across Gulf, highest daily toll of war",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0tvSjVmbVJvRUJYX1Q1NXZiZWtOQ2xVQmZmcjlMWndiT3NOVDB1Z1ZvX3pzakpVQ1o2dWxoZU1mZUttTDFpNlRLY1BBUDV3LXlNczRMNXJBMWVodW1QVmEtbmVISXB2dk16QmJVcGItTEs3NzJxU0xNSDA5RWdvZ2laUXRhaElBeDhaZ0t6Tlc4VUhqbk52emtUY0hzSkY3OVZpaDloRGltdWxGWVBPVQ?oc=5",
-   "src": "The Business Standard",
-   "time": "2026-12-22T00:34:16+00:00",
-   "level": "Medium",
-   "score": 1.4,
-   "label": "Middle East conflict",
-   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Business Standard"
+    "The Economic Times"
    ],
    "sectors": [
     {
@@ -266,52 +352,6 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "Asian Markets Today: Nikkei, Kospi Fall Following Monday's Wall Street Rally, S&P 500 Futures Edge Higher",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTmNSZmZGWEs3VzBrZzlSY3F2Wjc0bTBXR3VvcTZLQzl3TXc2UlV3bXFiN2lhV3NOQXlUa2Z1TXRRdFNQV0w3eGhRdE4wVTFVMnNKSVN5M3NqZ2hLaXNnS0pwRUtmZ05zRFcxM1AwcjFRREtqMUV2VGJlaWZuRWRnbi16VVY1V0FSZUtjWjROQlg1OVhnb25sRkwyYS1yQjFsa2NoWHZ4YkZxSVV1dnRFMUxjNWRPT0xsRnFuNkotSVh0OVE3Nmx4dTVRbXRSa2lIaFdvaXlWNk04VkpERFpaT2NsUF82TUHSAe8BQVVfeXFMTy0waVhQU0w1cG9MeVFuakQyaUNKM2pvUXdmRF95QmpXYmpEY2NRaXN2M1VUMGFFQ3Eyck5rdkVoUm9Hc0xVQjUtYzVVRGV3Tl9USXgzVVFoOC1QRXJmVldOd1pzYnlkaFhpU2wtVXdjS1cyMEYwbElTNERtV1NnOTRPenVOaVV4aGdOOW16UkF3QWxlRFJ2OXN4RjlBa05jSEZSeGRyWFdMR2hQODYyZnRMM0RtTjVHRFZWMUJjYnFFSHNTTWxfWkxETTEtbnJYNE1MYVdjWE1GUTkxOG1zU2ROY2w0bEJXemFpcklrM0k?oc=5",
-   "src": "NDTV Profit",
-   "time": "2026-12-22T01:17:45+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Global equity rally",
-   "why": "Global risk-on tends to lift Indian shares, led by IT and large caps.",
-   "confirmed_by": 1,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": 1,
-     "stocks": "TCS, Infosys, Wipro"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Wall Street Highlights: S&P 500 Notches Best Four-Day Rally Since 2025 On Tech Gains, Nasdaq Ends Higher",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQm1hYUtDb2ZSeUNsUW81S21PR3FwV0M2dkFKNzZlLVI0UGdBeEloNkkzMUhSTHV1MWhxSkM0azNDN3BFTG03NFJrVHUtaElyeC02V2FFWkgtSEVleGkweWp6RE1IZExvZExXbkg3WWNlQXBCQXhrNngtMWU3TVlCWHVVUnJZTllnejh1bEhsdGdKeFkwRmpiUXEyaTJGYzBFQkNkZGxWR2F6aHc0aG91a0VGenVoZnE5alI1ZmJ4R2dMQzNtQnhMRWx0LUE0elhjSHZRY1lMYUtPaXNWVEF3WUx30gHqAUFVX3lxTFBvR1hxRzh4SWM0RGE1RmhUQ05iazZYMTdzcXFsQ3pOMHZJeXJGVVVnZGlEWmJva0ZRVm1QaW96Z085YjFQV0lwNmtWNHlsbktQUVdZbnZHRGRtRFlVZW1COTdnZGxPdmZsWTZzYzBzSnQ1ZmcydHcyRkRYTGNWRm5XS3p0TnpaMzg2bHJiZGVuSG1oUTBpSGJXb3ViMy1NVHlDYVR4aFVoaG1pSkd6ZFFaVS1HU2ZvQWZkeV9YX0UxWjlFT0pVOE9ZSHdNa2l1NG1pSDhKci1NVENBR3lDbkUzd25KWGt6U1o4QQ?oc=5",
-   "src": "NDTV Profit",
-   "time": "2026-12-22T01:04:37+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Global equity rally",
-   "why": "Global risk-on tends to lift Indian shares, led by IT and large caps.",
-   "confirmed_by": 1,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": 1,
-     "stocks": "TCS, Infosys, Wipro"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
    "title": "Wall Street’s AI darling stumbles: Anthropic stock sinks 10%",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQXzNLRDZGRGhLQl9QMXFoY3F1aWFxSkFsb2VzdDltYXBJeEdRRlBzdDRLeTRMb2dkVnJ4TnRtYTJrSjFoRDBpZEU0MFhLLV9xT1djU3F1WDVnb1VyM20xTDFtd3dVNU5NV0xuM1JlYTJQVHRsNmI4c1RyYmtmMERoLUtZSkNIQ2xuNW9ZWVlGb0dMOWl6ZGZPM1pxUmpzQU4yYW82VE9EZFZIOUNMdnZ3djd4RklqaU1sNm1FT3d30gHEAUFVX3lxTE1FdzVZMjVsZ0EzYnhCR0pwWlJfcE1QYlY5ckxnQ3RrSzVDQUNJanQxU0RUdTJOdlMxRDZWRnVYMGtTUVJqUEdGdXFGLWtwUGlSMkdmV2xHOTNFZlhKZVNnZE9sWnhPLVpoeURIUWZodXNKdFlMNnctUFFKRnJqUjhLWHQyY3lSdjVJNmpxSUdLMjlHY3JFR0oxRV81NUV4emVEZE02RmNXNHNzY1Q1d3pGUmN6dWU0VVdlMmdPUG92Z3JvaHo?oc=5",
    "src": "The Financial Express",
@@ -338,19 +378,80 @@
    ]
   },
   {
-   "region": "Middle East",
-   "flag": "🌍",
-   "title": "Strait of Hormuz ship attacks reach new weekly record",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
-   "src": "BBC",
-   "time": "2026-12-21T14:02:10+00:00",
+   "region": "Global",
+   "flag": "🌐",
+   "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 22",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLUdfNG05VFdBUXl0UWd1RE05RVg5aG05LTBTMkh5NTd4VkNLSnlOMEtyNV9SVnZObkw0dDc0Y0syX0d3cmpQNl91MnZyd09yOTQ4ZTNFWE1keUhDRlJUdFBDUkdwUDZ6SGpPdjhmYkMza0c5anVGMmotSjNhc3MtM2dPbUxvMHNnLUsyRXh0QVRiZHBXUk1IRnVEUDlBTWRYaFlhSzNjNG8wd2drdV85dURrYjNRN0c3eDU0VzRYUUhINEg2UGVQeE9fQ0k5Tm1DakFHZDdwSEI5Tl9mMmZwYXFPZkRyQzF1QUN3V3p30gH2AUFVX3lxTE1xcXhXNDBxQUdZc0g1NWtoTzB6anRpbjhzSzFQU003ZEpBWFU0cl92aGZrQ3pwZGIwaDhwRGx3T0JSNWZ5WGdwNVpHTGozM2lkckhzc2xmWENaTE1EcmR2d2EzcTN5M0tkWnJNanlERkpHLV9qY1ZZN3htVkU0N3o2Y2p6RS1VZ0p0OURvNmFjaGZJd0JQQV9LdU1aUS1SX2t2c0x3QXoxNHNoTV9mVG9nVzI5RFptbVJtVTRZUXgwcHpiLVNqWVBWVV82UldMVHlzSHdWQklMY0FjVzBfUU1JZUNiN0FpbVA3MExITE8zV2plZUJvdw?oc=5",
+   "src": "NDTV Profit",
+   "time": "2026-12-22T01:38:19+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Foreign buying in India",
+   "why": "Foreign inflows support the Nifty, banks and large caps.",
+   "confirmed_by": 1,
+   "sources": [
+    "NDTV Profit"
+   ],
+   "sectors": [
+    {
+     "sector": "BANK",
+     "dir": 1,
+     "stocks": "HDFC Bank, ICICI Bank"
+    }
+   ]
+  },
+  {
+   "region": "Global",
+   "flag": "🌐",
+   "title": "Brent crude remains above $90 a barrel amidst persistent Hormuz attacks, Eisenkot-Trump meet",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOX2d4Wno2VEdtMTZETmU2SVNqSEEwbzdfanJhWUFlZ0ZKeTJqUXpJVE9Jd1dzeWdQWFg4QlJDaHQ0UzJfY3RMY0oxUTRDTW9UX3RlSHJ5TGNJS3AxQUNtVVA0NXdYaGwwOVF1RjhqVGx4NDFScXBfLWpJR2YwZ0FJdU50Smo5MWxjcGNyRHVwVFNOT1JTcXBESnliMnRBVU9IZDJtbUlCNWhTUGpieTlLRXY4T2s2MXptV2FNeEE1R200VG91MndPUGlCWkFhVVVfVmpyRzZFVllramF1eGxtVFdJMFd0OHEzLWxnUW5qUnBSaEJjZFHSAfsBQVVfeXFMTjhlZC02a0FOcmhYeUlRU0FkZUxwOFpIc0ZsMkNDdDdCRDhsUm4yWWVXSk1manFRczhHd0VvYm5YaFZPWmpuUjBZbm4tOVc2LWh6MmJYWlphQ1IwMXkzSlBqSktDbjg3Umhtc1p5anJ0NHZoNUdTTTRrRENueWFuSG9TT09OVFNxekRlRkp2WktSUFlwOU1xNDJORURIM3pKSUFhaVVGVGszRmhBczVaU3U2azc5VEpaT01JemVQV0hmUmduYzJBY3ZpZVBYWlNTMlZwdVNpOWdITVdVVkRoMWYtYjlicjJUY3ZEQmtKTlJaMHptcnNBb2lQWkk?oc=5",
+   "src": "CNBC TV18",
+   "time": "2026-12-22T00:49:59+00:00",
    "level": "Medium",
    "score": 1.12,
    "label": "Middle East conflict",
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
    "sources": [
-    "BBC"
+    "CNBC TV18"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
+   "title": "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5",
+   "src": "Bloomberg.com",
+   "time": "2026-12-21T19:56:05+00:00",
+   "level": "Medium",
+   "score": 1.12,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "Bloomberg.com"
    ],
    "sectors": [
     {
@@ -378,21 +479,111 @@
  ],
  "videos": [
   {
-   "id": "6dTisEsoquc",
-   "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
-   "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-22T07:33:19+00:00",
-   "thumb": "https://i.ytimg.com/vi/6dTisEsoquc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=6dTisEsoquc",
+   "id": "J_13oOkbkPs",
+   "title": "Share Market Live | Sensex & Nifty LIVE | Stock Market Updates | Donald Trump | Dec 22, 2026",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-22T15:23:40+00:00",
+   "thumb": "https://i.ytimg.com/vi/J_13oOkbkPs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=J_13oOkbkPs",
    "business": true
   },
   {
-   "id": "cf1rjVw8dsU",
-   "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+   "id": "lw71QAMfC7Q",
+   "title": "Temple Funds For Govt Salaries? Madras HC Raps Tamil Nadu Over HR&CE Staff Pay",
+   "channel": "Moneycontrol",
+   "published": "2026-12-22T15:15:28+00:00",
+   "thumb": "https://i.ytimg.com/vi/lw71QAMfC7Q/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=lw71QAMfC7Q",
+   "business": true
+  },
+  {
+   "id": "s46VkCFS36I",
+   "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
    "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-22T07:17:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/cf1rjVw8dsU/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=cf1rjVw8dsU",
+   "published": "2026-12-22T15:05:48+00:00",
+   "thumb": "https://i.ytimg.com/vi/s46VkCFS36I/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=s46VkCFS36I",
+   "business": true
+  },
+  {
+   "id": "N8TuiXtvoZk",
+   "title": "China Says US Chip Controls Act Violates Trade Agreement",
+   "channel": "Bloomberg Markets and Finance",
+   "published": "2026-12-22T15:05:22+00:00",
+   "thumb": "https://i.ytimg.com/vi/N8TuiXtvoZk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=N8TuiXtvoZk",
+   "business": true
+  },
+  {
+   "id": "8x6brD5a-Y0",
+   "title": "Rural India's Credit Boom: What's Driving The Growth?",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-22T15:02:51+00:00",
+   "thumb": "https://i.ytimg.com/vi/8x6brD5a-Y0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=8x6brD5a-Y0",
+   "business": true
+  },
+  {
+   "id": "qUw2aQ1WhK4",
+   "title": "INDIA IS WATCHING! MEA Calls for Peace, Stability and Democratic Order Amid Bangladesh Violence",
+   "channel": "Moneycontrol",
+   "published": "2026-12-22T15:00:22+00:00",
+   "thumb": "https://i.ytimg.com/vi/qUw2aQ1WhK4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=qUw2aQ1WhK4",
+   "business": true
+  },
+  {
+   "id": "5TY-eOqiHoE",
+   "title": "European markets: Buckle up for 2027",
+   "channel": "Reuters",
+   "published": "2026-12-22T14:28:45+00:00",
+   "thumb": "https://i.ytimg.com/vi/5TY-eOqiHoE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=5TY-eOqiHoE",
+   "business": false
+  },
+  {
+   "id": "1nW8-T-6HfQ",
+   "title": "Intel wins China AI chip commitments as Nvidia struggles | Reuters World News",
+   "channel": "Reuters",
+   "published": "2026-12-22T11:29:53+00:00",
+   "thumb": "https://i.ytimg.com/vi/1nW8-T-6HfQ/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=1nW8-T-6HfQ",
+   "business": false
+  },
+  {
+   "id": "Kjlggezo-94",
+   "title": "Germany in 2026: The far-right AfD, China and Europe's security shift | Berlin Briefing Podcast",
+   "channel": "DW News",
+   "published": "2026-12-22T11:00:26+00:00",
+   "thumb": "https://i.ytimg.com/vi/Kjlggezo-94/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Kjlggezo-94",
+   "business": false
+  },
+  {
+   "id": "-n7em6oyf10",
+   "title": "Israeli forces arrest at least 50 Palestinians in occupied West Bank raids",
+   "channel": "Al Jazeera English",
+   "published": "2026-12-22T10:05:14+00:00",
+   "thumb": "https://i.ytimg.com/vi/-n7em6oyf10/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=-n7em6oyf10",
+   "business": false
+  },
+  {
+   "id": "brc97HFmSw8",
+   "title": "Market Hang (12:30–1:30 p.m. ET)",
+   "channel": "Yahoo Finance",
+   "published": "2026-12-22T01:41:17+00:00",
+   "thumb": "https://i.ytimg.com/vi/brc97HFmSw8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=brc97HFmSw8",
+   "business": true
+  },
+  {
+   "id": "7_o75_XbWGc",
+   "title": "Stocks Climb to Start the Holiday Week as Starship Lifts Off | Yahoo Finance at the Close",
+   "channel": "Yahoo Finance",
+   "published": "2026-12-21T21:42:20+00:00",
+   "thumb": "https://i.ytimg.com/vi/7_o75_XbWGc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=7_o75_XbWGc",
    "business": true
   },
   {
@@ -408,74 +599,39 @@
  "channels_ok": [
   "CNBC",
   "Bloomberg Markets and Finance",
-  "BBC News"
+  "Reuters",
+  "Al Jazeera English",
+  "BBC News",
+  "DW News",
+  "Yahoo Finance",
+  "CNBC-TV18",
+  "Moneycontrol"
  ],
- "live": [
-  {
-   "name": "Bloomberg TV",
-   "id": "UCdK2BueKxC9VxXh7e1Ne4oQ",
-   "verified": false
-  },
-  {
-   "name": "CNBC TV (US)",
-   "id": "UCrp_UI8XtuYfpiqluWLD7Lw",
-   "verified": false
-  },
-  {
-   "name": "CNBC-TV18",
-   "id": "UCmRbHAgG2k2vDUvb3xsEunQ",
-   "verified": false
-  },
-  {
-   "name": "CNBC Awaaz",
-   "id": "UCQIycDaLsBpMKjOCeaKUYVg",
-   "verified": false
-  },
-  {
-   "name": "Yahoo Finance",
-   "id": "UCEAZeUIeJs0IjQiqTCdVSIg",
-   "verified": false
-  },
-  {
-   "name": "ET Now",
-   "id": "UCWmUOYVa7ETRkJ63YaZRhhA",
-   "verified": false
-  },
-  {
-   "name": "Moneycontrol",
-   "id": "UChftTVI0QJmyXkajQYt2tiQ",
-   "verified": false
-  },
-  {
-   "name": "Benzinga",
-   "id": "UCqQs28K2zj2dOsc5NfXUKEg",
-   "verified": false
-  }
- ],
+ "live": [],
  "live_debug": [
   {
    "name": "Bloomberg TV",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "name mismatch, skipped (미소 다이어리 : 미소맘 계정)"
   },
   {
    "name": "CNBC TV (US)",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "CNBC-TV18",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "CNBC Awaaz",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "Yahoo Finance",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "ET Now",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "name mismatch, skipped (etnowlive)"
   },
   {
    "name": "Zee Business",
@@ -487,7 +643,7 @@
   },
   {
    "name": "Moneycontrol",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "NDTV Profit",
@@ -499,7 +655,7 @@
   },
   {
    "name": "Benzinga",
-   "status": "feed check blocked, using channel-page id (HTTP Error 503: Service Unavailable)"
+   "status": "not live right now"
   },
   {
    "name": "Bloomberg Markets and Finance",
