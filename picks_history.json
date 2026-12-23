@@ -2489,83 +2489,113 @@
   "sym": "HAL",
   "dir": "UP",
   "net": 4.6,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-23",
+   "chg": -0.4,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-22",
   "sym": "LT",
   "dir": "UP",
   "net": 2.54,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-23",
+   "chg": 0.62,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-22",
   "sym": "BOSCHLTD",
   "dir": "UP",
   "net": 2.5,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-23",
+   "chg": 19.48,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-22",
   "sym": "ASHOKLEY",
   "dir": "DOWN",
   "net": -3.26,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-23",
+   "chg": 0.0,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-22",
   "sym": "HEROMOTOCO",
   "dir": "DOWN",
   "net": -2.97,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-23",
+   "chg": -0.5,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-22",
   "sym": "TVSMOTOR",
   "dir": "DOWN",
   "net": -2.94,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-23",
+   "chg": 0.65,
+   "hit": false
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 5.86,
+  "confidence": "High"
  },
  {
   "date": "2026-12-23",
   "sym": "BEL",
   "dir": "UP",
-  "net": 3.99,
+  "net": 3.91,
   "confidence": "Medium"
  },
  {
   "date": "2026-12-23",
-  "sym": "MAZDOCK",
+  "sym": "AUROPHARMA",
   "dir": "UP",
-  "net": 2.87,
+  "net": 2.71,
   "confidence": "Medium"
  },
  {
   "date": "2026-12-23",
-  "sym": "ZYDUSLIFE",
-  "dir": "UP",
-  "net": 2.34,
-  "confidence": "Low"
+  "sym": "BRITANNIA",
+  "dir": "DOWN",
+  "net": -3.74,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-23",
+  "sym": "GODREJCP",
+  "dir": "DOWN",
+  "net": -3.49,
+  "confidence": "Medium"
  },
  {
   "date": "2026-12-23",
   "sym": "TVSMOTOR",
   "dir": "DOWN",
-  "net": -3.28,
-  "confidence": "Medium"
- },
- {
-  "date": "2026-12-23",
-  "sym": "BPCL",
-  "dir": "DOWN",
-  "net": -2.92,
-  "confidence": "Medium"
- },
- {
-  "date": "2026-12-23",
-  "sym": "CANBK",
-  "dir": "DOWN",
-  "net": -2.83,
+  "net": -3.48,
   "confidence": "Medium"
  }
 ]
