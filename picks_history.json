@@ -2561,41 +2561,113 @@
   "sym": "HAL",
   "dir": "UP",
   "net": 5.86,
-  "confidence": "High"
+  "confidence": "High",
+  "result": {
+   "next_date": "2026-12-24",
+   "chg": -0.86,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-23",
   "sym": "BEL",
   "dir": "UP",
   "net": 3.91,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-24",
+   "chg": -2.72,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-23",
   "sym": "AUROPHARMA",
   "dir": "UP",
   "net": 2.71,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-24",
+   "chg": -0.49,
+   "hit": false
+  }
  },
  {
   "date": "2026-12-23",
   "sym": "BRITANNIA",
   "dir": "DOWN",
   "net": -3.74,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-24",
+   "chg": -1.13,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-23",
   "sym": "GODREJCP",
   "dir": "DOWN",
   "net": -3.49,
-  "confidence": "Medium"
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-24",
+   "chg": -2.64,
+   "hit": true
+  }
  },
  {
   "date": "2026-12-23",
   "sym": "TVSMOTOR",
   "dir": "DOWN",
   "net": -3.48,
+  "confidence": "Medium",
+  "result": {
+   "next_date": "2026-12-24",
+   "chg": -0.99,
+   "hit": true
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 3.9,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "HINDALCO",
+  "dir": "UP",
+  "net": 2.02,
+  "confidence": "Low"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "VEDL",
+  "dir": "UP",
+  "net": 1.99,
+  "confidence": "Low"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "BRITANNIA",
+  "dir": "DOWN",
+  "net": -3.18,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "ULTRACEMCO",
+  "dir": "DOWN",
+  "net": -3.12,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-24",
+  "sym": "SBILIFE",
+  "dir": "DOWN",
+  "net": -3.1,
   "confidence": "Medium"
  }
 ]

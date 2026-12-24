@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-23T18:26:03.570061+00:00",
- "date": "2026-12-23",
+ "generated": "2026-12-24T18:04:52.929812+00:00",
+ "date": "2026-12-24",
  "picks_up": [
   {
    "sym": "HAL",
    "sector": "DEFENCE",
-   "net": 5.86,
-   "event_score": 2.76,
+   "net": 3.9,
+   "event_score": 0.8,
    "sector_score": 1.6,
-   "sources": 2,
+   "sources": 1,
    "reasons": [
     {
      "label": "Order / contract win",
@@ -16,197 +16,175 @@
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNay1kQXBQaEZnSTZ2UDMyTUxfeFBJQkxLc2hXTlFXRk9uQ2lxMVNic1ZfRlJSOUpMSmJJN0h3SWR2dmFQY3NlZUw1Z3FsTTRDU08wTy1qTjFEX2pCakJrYzVIMmtBZEtvajg5WnBsbDZxNnZmVWtpWEFZektvS2wwSndyMWRfb0xMN1MxM1pBY0g5dmhOeVBpRUxrS3JTeHBFenpuQzNoVkYwMUk3TVBaWEtaV1RtWk5tNVFiY2g0NXF2Y3lRSm9ReXV0RXrSAdIBQVVfeXFMTURTSGNSMGNvREhoRGZqZWJ0WlJ0WEJ0TVBiRkowRE13TzN2d0ZmdDFvNWxYOGFYeGJXZVo0ZWhhVHNoWG9yeWNqYjVKZDRDRmUxYlJNaHlfcnZ4Z1dya1Fkb1lvMjZvWHJRc0N2VzhramlZZzYyRWRQZGRncWdWVUtDN05fbEpSMVpTZnpHTUsxcF9OdlV4WXFhSDNFSmNvNnc0ckRsQ0RHMy16Y3RHejliMXhOMlpKcE56cTVWQlRERzBEWm9yS2JkZ1hCSEhRM01R?oc=5",
      "src": "CNBC TV18",
      "time": "2026-12-23T06:51:52+00:00"
+    }
+   ],
+   "sector_reasons": [
+    {
+     "label": "Geopolitical tension",
+     "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
+     "src": "NDTV Profit",
+     "time": "2026-12-24T00:39:38+00:00"
+    },
+    {
+     "label": "Defence orders / approvals",
+     "title": "Garuda Aerospace Secures Ministry of Defence Contract for Drone Training Operations",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDJKU0JRT2lyNlBMNFMxUUhaempGYk9wT3dfOHRsbWZtTkpXS29oXzdQOGZwWmFGa2YtalozS1BwWmRhUmtYNm5MUzRZYUpSLWh4SUplaXNmdDI1eDB3TEFVcm5VUEhDVTRUZUFmajJUR09PUFVpU0dQa243ZThFXzVsUkxDUUV3VXd0b0EyeDkzWHlCTmFZUWoxaS1VdUpJcmZJSVJCbzlzNDhNaWNPWDVR?oc=5",
+     "src": "Bisinfotech",
+     "time": "2026-12-24T06:44:06+00:00"
+    }
+   ],
+   "today_chg": -0.86,
+   "two_day_chg": -1.25,
+   "vol_ratio": 0.54,
+   "close": 5678.0,
+   "close_date": "2026-12-24",
+   "layers": {
+    "news": 0.8,
+    "sector": 1.6,
+    "technical": 1.4,
+    "relative": 0.5,
+    "flow": 0.0,
+    "market": -0.4
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)"
+   ],
+   "agree": 4,
+   "dir": "UP",
+   "confidence": "Medium"
+  },
+  {
+   "sym": "HINDALCO",
+   "sector": "METALS",
+   "net": 2.02,
+   "event_score": 0.0,
+   "sector_score": 1.15,
+   "sources": 0,
+   "reasons": [],
+   "sector_reasons": [
+    {
+     "label": "Steel import duties",
+     "title": "Centre imposes anti-dumping duty on Chinese mobile covers",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmJyZTlaX1lDWTBRVGFQd1d0X3BXNXh2bDhoeVFnVGNXSUFia0pNeUpvSVptcnBqWUtIVTNuZEhaU0hMaDBVQkNUU1RwdUtxM280Tm9yTFdxU3IwMmp4dnJhWDl6Q05NSUZVSGdIcGYtRC1nQ3pqaU9sTnhuMmktZnc5TURNUWdtZ1dfRXFrbEVvNVNKZ19lSkJCcllxQnMyT2htVHpIaXI0azJTeTFNdXN6UXZqdzhpN2NqTm5OODVYQnpqbVBWOWhTWdIB0AFBVV95cUxNRWRIMG52N1VURTF1VWFXMnRCdHNEYnI0X2hGQVRaWUxlcWZOTHNFRUFKNzJ0c2l1MFk2THBpUk9hTXIxeHdWT1hZTnNzWTdtT2QzZF9LOUV4cVRvY0hMUlNuQTlxUjdTc0sxamw1Y25rOVdpTW91M1VnclpVNTFoaUh3M1NXX0xwLUFyUmlrWXVhTno2SFd5bFBHZE5kSUUzR3JrTU9CQkl6OUl4V1Jib3FsRmV0RkVuZHd2UExuVDdMbEZyQTB1YnEtVktoWFI3?oc=5",
+     "src": "ET Manufacturing",
+     "time": "2026-12-24T15:50:36+00:00"
+    }
+   ],
+   "today_chg": 0.2,
+   "two_day_chg": -0.21,
+   "vol_ratio": 0.54,
+   "close": 919.55,
+   "close_date": "2026-12-24",
+   "layers": {
+    "news": 0.0,
+    "sector": 1.15,
+    "technical": 0.92,
+    "relative": 0.35,
+    "flow": 0.0,
+    "market": -0.4
+   },
+   "tech_notes": [
+    "uptrend (above 20 and 50-day averages)"
+   ],
+   "agree": 3,
+   "dir": "UP",
+   "confidence": "Low"
+  },
+  {
+   "sym": "VEDL",
+   "sector": "METALS",
+   "net": 1.99,
+   "event_score": 2.5,
+   "sector_score": 1.15,
+   "sources": 2,
+   "reasons": [
+    {
+     "label": "Capital return",
+     "title": "Vedanta’s ₹3,400 Cr Buyback: The Catch Shareholders Need to Know",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd0s0d0JJYVRGWDYxLXJZb0ZDa3RWWTQyV051Ylljbzl2NWpReEJJU29EMUNmSFhLdlpzS3FrX0owaGZ5Vzg1ZXZ5eTV4bjNsVFNEUDRXcDAtakJoNUxrak80NGxIQlJyU2piMXV0OE5KR2R3QWVpXzMxdnVsa282OVU5TTVJMUllOTMtZ1hfdmtYMmJ1VE02Zm9JOERubkdqVWwwcXZyNmpSeWpKS2lQaDUzb0YzQzEyNEwyOHktYkdiQQ?oc=5",
+     "src": "The Economic Times",
+     "time": "2026-12-24T08:46:20+00:00"
+    },
+    {
+     "label": "Merger / restructuring",
+     "title": "Top M&A Deals, Demergers of 2026: Sun Pharma-Organon, Vedanta, NSE & Jio",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTJfeEE4dExsU3ByejdFYXQwVGxmYXhrQXhtQ0xhTGk3QkZ6LTMtTGVBSmJ5SjNGYkt6bF8wcHN2TmJzcXFOWlZYc09wdWxPMlNjNWxBbE80TFNKdXFpeTBnQWdMYm16UzMyS3ZROVNSRGJqWE4tMEdRdHVRRUE5LXpabDk2cHRhNUNrRVl0Vmk3cWJYR0phemM0Q1pzTUpPZVRkWkVvdGw5emZGeHB5eWJMT3dRejdEXzAyNnB3OXfSAccBQVVfeXFMTlFrZ1BEcVJuUmNzaWs2TF9VU1hsbTFMMXN1V1NZV0NROHhZUm9OTlZIYVRFeUg3SElPQ2ZzSWJ1YlpiVmw4OWw1OTJyTXpJdzdJVThZLW5LVGxGQ3Jwc0ZscGJCTU9qc3EyaWF5YWxjaGRiM0hTbXEwOURBeVgweVE2Y2szWXZvdUFjV2hFUnMwanZMdklZRlVwZ2xaT0ltel9KcTV5bG5SRHNuM1o5VGpCSzRaUHhpSFFYR1RBOXhKMnZjZnBwWQ?oc=5",
+     "src": "BusinessLine",
+     "time": "2026-12-24T04:02:26+00:00"
     },
     {
      "label": "Regulatory approval",
-     "title": "Tejas induction clearance lifts HAL; sustained deliveries are key",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeml5emgzdWZCZTZBbnh4ZGwzVU5FZXV4UWJOLTBuWmcwTHRYOWlUWXdfXzI5MkNlNDgzdlZyYklHcUpkWEFTWlBqb2I2OE16blE4cUtDOEY3RmotbEtjRExxRENtNE9tYUdySGlCclhIUmZHOFc5N1ZEZlV1R3lKQ2VSQmwtcnFyYzhUcDRMa1R3MTlTcnNWLWNac2tUQ3daWk5qbE1FdG9haERYUHY0SzZaT0NXMlpQV3fSAb8BQVVfeXFMTkp0dXNQM1VTTlBGdmVqOURyMUdCNmxqbmYzbzFFRWxBZXp3cFBpU25hTkcwcWxQM1VHQmx4eW93NFNCVkZIbWg1WlR0Z0Mzb21WYXJFNFRYWS1CSWYtcFlmMnhqUUNMQzMtR1ZQVlRWLWVDejF6SjJWYXhIT0p4TXZGVnNXTlV3djRGQ3B2VndsZmJFUjFybnJQaGg3OVgtRUprUUFFZ2JBY29JRkJYcEFaeGRqQ00ybDFjRjF0OVk?oc=5",
-     "src": "Livemint",
-     "time": "2026-12-22T07:04:14+00:00"
+     "title": "Odisha clears investment proposals worth Rs 84,614cr; Vedanta's Jharsuguda expansion gets nod",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDZlU0ZBRERHWG1xSk03eUduLWFrTFFhNVlXM051dXdEVzdxMjdVVG9hMWdYR0pUZ2RrTG1PQnFPMzVQVTNTTUVOSUdvanI0ZXVFNHFhVl9pVUdFYWFTNWVHUnJKUDRyX1U0Y3ZhNWJNNUdkR0R4bGRVN2Z6ZTRZSkg0UnhFMThqY0c0NnRQMVlROXhGSjV3ZFhXOUd1NDFWRmNSVmFKd213bjlyNHlKMEJsdHhIMVBDTzUzOXdkenVQQ0J2NkRkd0t1TTB2aUlIa25IZ1pUMA?oc=5",
+     "src": "Deccan Herald",
+     "time": "2026-12-23T00:20:42+00:00"
     }
    ],
    "sector_reasons": [
     {
-     "label": "Geopolitical tension",
-     "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-     "src": "Reuters",
-     "time": "2026-12-23T17:28:21+00:00"
-    },
-    {
-     "label": "Defence orders / approvals",
-     "title": "Bharat Electronics Secures ₹440 Crore Defence Contract to Supply Two Shakti Electronic Warfare Systems to Indian Navy",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOVJDbnZjU2V4N2F3Umh5a2NDUUtYRUdWWFBPQ1QzbThuazU5X0U2bWJsMHk2cGhFV25iN3pNVjJhQk9hRF93S0pOYjZhazUxaVQ3QTBocExzZ1l1VDBnMGtDLThWNXRpZUJwYUxub1daVjZCTWFNQ3NKa0lnZVVQa0tSRU4zeHppQmZUMXR1dV9OSVk0WVFFdFVwaHh1d0lOaVZLNm5PcTdhc2hDWExGTWhvY2o4dXBiLVlUZHExd2puTXU0UU1MYTV2WnA2TjRuczNMS2V1ZmtHenNyYU1GQ25hdnJYZnBhb1E?oc=5",
-     "src": "Kotak Neo",
-     "time": "2026-12-23T05:23:13+00:00"
+     "label": "Steel import duties",
+     "title": "Centre imposes anti-dumping duty on Chinese mobile covers",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmJyZTlaX1lDWTBRVGFQd1d0X3BXNXh2bDhoeVFnVGNXSUFia0pNeUpvSVptcnBqWUtIVTNuZEhaU0hMaDBVQkNUU1RwdUtxM280Tm9yTFdxU3IwMmp4dnJhWDl6Q05NSUZVSGdIcGYtRC1nQ3pqaU9sTnhuMmktZnc5TURNUWdtZ1dfRXFrbEVvNVNKZ19lSkJCcllxQnMyT2htVHpIaXI0azJTeTFNdXN6UXZqdzhpN2NqTm5OODVYQnpqbVBWOWhTWdIB0AFBVV95cUxNRWRIMG52N1VURTF1VWFXMnRCdHNEYnI0X2hGQVRaWUxlcWZOTHNFRUFKNzJ0c2l1MFk2THBpUk9hTXIxeHdWT1hZTnNzWTdtT2QzZF9LOUV4cVRvY0hMUlNuQTlxUjdTc0sxamw1Y25rOVdpTW91M1VnclpVNTFoaUh3M1NXX0xwLUFyUmlrWXVhTno2SFd5bFBHZE5kSUUzR3JrTU9CQkl6OUl4V1Jib3FsRmV0RkVuZHd2UExuVDdMbEZyQTB1YnEtVktoWFI3?oc=5",
+     "src": "ET Manufacturing",
+     "time": "2026-12-24T15:50:36+00:00"
     }
    ],
-   "today_chg": -0.4,
-   "two_day_chg": -0.62,
-   "vol_ratio": 0.39,
-   "close": 5727.0,
-   "close_date": "2026-12-23",
+   "today_chg": -0.36,
+   "two_day_chg": -0.51,
+   "vol_ratio": 0.46,
+   "close": 222.0,
+   "close_date": "2026-12-24",
    "layers": {
-    "news": 2.76,
-    "sector": 1.6,
-    "technical": 1.4,
-    "relative": 0.5,
+    "news": 2.5,
+    "sector": 1.15,
+    "technical": -1.19,
+    "relative": -0.07,
     "flow": 0.0,
     "market": -0.4
    },
    "tech_notes": [
-    "uptrend (above 20 and 50-day averages)"
+    "downtrend (below 20 and 50-day averages)"
    ],
-   "agree": 4,
+   "agree": 2,
    "dir": "UP",
-   "confidence": "High"
-  },
-  {
-   "sym": "BEL",
-   "sector": "DEFENCE",
-   "net": 3.91,
-   "event_score": 1.6,
-   "sector_score": 1.6,
-   "sources": 1,
-   "reasons": [
-    {
-     "label": "Order / contract win",
-     "title": "BEL bags fresh Rs 1,035 cr defence orders; FY27 order book crosses Rs 74,000 cr",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUDl5di0tVHZ2eFlUbDFxcDA2MW1QVC15MWIwVTBkenJSRGRNR3A2M3ZKWDZXZ1dWZ25WSWJSWmhsVWd6VzlUTGhjMHVyWjNMZlppeHgyMjRyT1MwejFBcEl4bURZXzk4WXhjN1I4SXhHQlYtSzFrbFlHRHc0blYyQnh0LTBpWUtPU18tOUlVby1JR2RnYURqMXhiS0Jhdm9ZRjV1UHhMckdsZjAzNHFEWmp4SGJNOUJWWFhQcFNyUUZubTdTVjhaR3B2WGlGVzJqWDBuYmFHczlhUdIB4AFBVV95cUxPR25KN256UVB6aDF0TFJJMngybGpXNWhaNFl0dkE4N3RuLUFBbGh3dXVfaVBwVHJrWTYyUXpGZ3JlRGlDZzJ0YmFOOWVFandETnJ0blZlVC1pZVdpS0RDRnRrTEFIbzhZNVFTTVpYc1YydFJZTVFqeEZhaGFoZEhHeXcxNG9zSnFYZ1dvWEw5ZkZ5MjFLc2l5V2tRM19OeWFQM2prOUp5dUtTSXZyMzlFMVNxVEl1VWR0anc2VXM3UzN6U1pPem8zeFNMRWcyLU1zUWdYMjlzV0k5dFRXTTFHbw?oc=5",
-     "src": "The Financial Express",
-     "time": "2026-12-23T12:30:48+00:00"
-    }
-   ],
-   "sector_reasons": [
-    {
-     "label": "Geopolitical tension",
-     "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-     "src": "Reuters",
-     "time": "2026-12-23T17:28:21+00:00"
-    },
-    {
-     "label": "Defence orders / approvals",
-     "title": "Bharat Electronics Secures ₹440 Crore Defence Contract to Supply Two Shakti Electronic Warfare Systems to Indian Navy",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOVJDbnZjU2V4N2F3Umh5a2NDUUtYRUdWWFBPQ1QzbThuazU5X0U2bWJsMHk2cGhFV25iN3pNVjJhQk9hRF93S0pOYjZhazUxaVQ3QTBocExzZ1l1VDBnMGtDLThWNXRpZUJwYUxub1daVjZCTWFNQ3NKa0lnZVVQa0tSRU4zeHppQmZUMXR1dV9OSVk0WVFFdFVwaHh1d0lOaVZLNm5PcTdhc2hDWExGTWhvY2o4dXBiLVlUZHExd2puTXU0UU1MYTV2WnA2TjRuczNMS2V1ZmtHenNyYU1GQ25hdnJYZnBhb1E?oc=5",
-     "src": "Kotak Neo",
-     "time": "2026-12-23T05:23:13+00:00"
-    }
-   ],
-   "today_chg": -0.48,
-   "two_day_chg": -0.52,
-   "vol_ratio": 0.74,
-   "close": 423.95,
-   "close_date": "2026-12-23",
-   "layers": {
-    "news": 1.6,
-    "sector": 1.6,
-    "technical": 0.84,
-    "relative": 0.27,
-    "flow": 0.0,
-    "market": -0.4
-   },
-   "tech_notes": [
-    "uptrend (above 20 and 50-day averages)"
-   ],
-   "agree": 4,
-   "dir": "UP",
-   "confidence": "Medium"
-  },
-  {
-   "sym": "AUROPHARMA",
-   "sector": "PHARMA",
-   "net": 2.71,
-   "event_score": 0.44,
-   "sector_score": 0.77,
-   "sources": 0,
-   "reasons": [
-    {
-     "label": "Broker upgrade",
-     "title": "Aurobindo Pharma upgrades Kodangal kitchen",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVDNXM3B4aTdkVDI2Y2FGVzd0ak11VGh2TXU4T21pYnY2QzBvYS02M3FUTVMyYkdOT2d1YzdaWGRoeDNaUWFqUnpmdnZ3WFFxaDRlM3czUEdMNVJwT0gtWTBCYVNZR3dCM2g4U3JySUd4eEFiV1FWc2o4cG85ZU5KTy1CWlZlVzBJX3M2bDFuRy1lRWhDSFJN?oc=5",
-     "src": "www.metroindia.net",
-     "time": "2026-12-22T17:15:20+00:00"
-    },
-    {
-     "label": "Acquisition / partnership",
-     "title": "Aurobindo Pharma Acquires 70% Stake in US Supplements Firm for $115.5 Mn",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjRGZDNTLWtjS092RFRjQXlhQzdFU3hTVXZYdWpacHVqT0lLSVR1V2lkUXdFOVlpTmRyUWpPN2JhVEhGWkpRaUtZR3lQTWtvaGtXUDByM01vQnNhUUxKRWVJNDBEN1lwbGhsWUNXUjRiaS0yWGFMNU9QTHlwTVpMWnhUYjhES1RkUVhVc2hHamFudERRRXF0YUM4NEo2Uk1lQm5HbGwtdw?oc=5",
-     "src": "Digital Health News",
-     "time": "2026-12-22T08:14:00+00:00"
-    }
-   ],
-   "sector_reasons": [
-    {
-     "label": "Rupee weakening",
-     "title": "Rupee Falls 39 Paise to 92.79 Amid Strong Dollar, Brent Spike",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWphRGRQVE42WlF5cWVvUXVMTlRyZUlHN25xWDJrOTNYRE1CUnNYUWZvRjVZcHFMNHhhZDJPLThIbkthbG9qYXhTQVdELTRhVlNiWTJmY0JwSnNqdUNobk5HQi1zRE4wUXZuSm12cU1VcUJBd0xIeG1MdE4ySVo0MS1TZnAxeFQ0UklRQUU5bXNKU1d5TUVZdUw0OFNpQ1R1UkE4ZGRsRWtlMW9HaTRxX2Nn0gG3AUFVX3lxTE8wSXV2UkR4SHlWZGVGOE1FRW9Lbm1IVGlzSUUtNVBaOHpMcFdMNFRhUGxKd2dVck43NEx6Zms3RjZWWXFtU2ZCZmpuZEtfQS1maUkyWHEwV2NISlVfWjBJNDk1dWg5allqZzN1dmtQZXlObnBLNXlHTWE4VW16RmpRWThEZk5EWXJuSTRTWW5SRHhyMzA5aWxrNU9TeFZtMHJ1Y2VhWHBNbXZORnFGREtyV1UyV2ZFYw?oc=5",
-     "src": "Rediff Money",
-     "time": "2026-12-22T10:32:12+00:00"
-    }
-   ],
-   "today_chg": -1.23,
-   "two_day_chg": -0.06,
-   "vol_ratio": 1.1,
-   "close": 1938.0,
-   "close_date": "2026-12-23",
-   "layers": {
-    "news": 0.44,
-    "sector": 0.77,
-    "technical": 1.4,
-    "relative": 0.5,
-    "flow": 0.0,
-    "market": -0.4
-   },
-   "tech_notes": [
-    "uptrend (above 20 and 50-day averages)"
-   ],
-   "agree": 4,
-   "dir": "UP",
-   "confidence": "Medium"
+   "confidence": "Low"
   }
  ],
  "picks_down": [
   {
    "sym": "BRITANNIA",
    "sector": "FMCG",
-   "net": -3.74,
-   "event_score": -0.64,
-   "sector_score": -0.9,
+   "net": -3.18,
+   "event_score": -0.56,
+   "sector_score": -0.42,
    "sources": 0,
    "reasons": [
     {
-     "label": "Management exit",
-     "title": "Varun Berry assumes the temporary CEO role at Britannia Industries after Rajneet Kohli’s resignation, with a permanent CEO expected in 3-4 months.",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczdjdFNDTWE4Yk1RTm5RSW5zaklUQWMxd2wwdWpoVEpvcTlNaE5fSUt0azBCNzY1Y0txWjNPOW1MbTd0dDFxeFZVOUwtSkxfOFVTTk8tckxGTklyNzdKdVN0Q3ZHQThMN0MxQ2V5OGhaQXFoU2x2WTd2Y043UHZSUDZfd3ZsZGlYc0JXd0hIM0FMOVZfcDM3cWp5bWFTeU9iM0tpOUdUSGdfWDA?oc=5",
-     "src": "APAC Media",
-     "time": "2026-12-22T10:48:41+00:00"
-    },
-    {
      "label": "Tax / debt / penalty",
-     "title": "NCDRC Stays ₹1 Lakh CCPA Penalty On Britannia Over Alleged Misleading Bread Advertisements",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTHNJd3F1WVhNejJTOHpHb0dSZ3RPOEZqa1RBdE5KV2lrMzk1MEpoTUJaelNLelRPN0xXUG5LQ0NhcUFoOEU4OU9oWUZod1NHamNSVm1tanpsdUktVDlzcFJmNWVyMDd6RDhwdklSSUtzWW02MlRFVEpuaFlWSGRjRTlnamdaTHl6bmxtTms4OTNxQ0k0WWdtT09SSmFLRl85SURtVUJReHdRNUJxVFBRYm1TemtxbXl4NmFFbzh3dHgxcmxoZmpLeGlGMGVUcG_SAdQBQVVfeXFMT0xjb1dUUm5GTHNhejlIYWJSc1pfVWNfczhBSW8yQmUzVVRXdlpuTnZ0WTNYSm80UlVtb29sRTdLMk5mUGRKcExqa1lCenNWWmh2LU85TUEzMnM2aERZd1REdjBCQ1hTUXB0U204TGdkOVZ3Y24wci1haGtYOHBUVlJnZjkzRE02ZG5RZi1zaXowR0lQVGlUSFZkXzVsb2FtcW5yNXBvU0VNZGVpZC1QQVhIcUh5S1pwbUhIcnNSblZDbUl0THRBMjdIYmZMcnZpT0ozVUU?oc=5",
-     "src": "Live Law",
-     "time": "2026-12-22T05:30:36+00:00"
+     "title": "Britannia Industries receives ₹2.93 crore tax penalty for capital gains",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVgwY3B6bXBmNUVPTUdXNG5FaTdPcDkwUjhjTW9JMWlqNnFZMms4WkZ1RGpCdnVuVTh0cE5ZakZNVkxEX1B2bUhJaV9zNFpURlAxRjdWTmFmRVphZVhaa1B3ejIxYnVzTWJMYVBJeVdGakNYUl9BWlJmZHRPRXJVNFFtYXpfT29TNm9UVDJZZy1PMW16UUs0MXhScjl3a1VWd0dpdU5jQzRmT1VGeTdPcmNFRGZ2Q0xTOHZ5V3UxN28?oc=5",
+     "src": "scanx.trade",
+     "time": "2026-12-24T13:12:22+00:00"
     }
    ],
    "sector_reasons": [
     {
      "label": "Weak monsoon",
-     "title": "India records 13% monsoon rainfall deficit; farm regions show signs of drought",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTBHa1pvX29PWjRaLUFjbzZUdGlBeGx5UWdPZVFfR0RJSEJyS0VuaDBsb3NLMzNmWG9IOHYyXzllbUg2WmtNSFhCUVdjSmREcFhNMUdYdFRhQTQ4NzIyS1FCSTVLX212NXdpZ1A3VklrcGk1SzA4NDNrLUJ0OGh5ak9HcGVlbVdTMTE5d2lzZmZlcmVfVDFRaEZjMURjRGJPTXBJeXNYd0ZSc2ZtaW40eWZvb3IwOHViVC1wYTN1SjFhdFhDZEdPM3c2QVJqY0dsLTZBR2xSQWREZUln0gHiAUFVX3lxTE01eTNRdFFhWXI1ZGNNaUxCc1BKS1B0eG9UQVVhVnNucTFyVFEzTTdOZmxucEVwaW1aRFJLUU1QS2JTa0NUU20xN254RjQwbDJiSERyVGZiQkowc1h6NGYtVmlYR1VyUS1uVGVVUW1YcTgwdmpfYkd2dExzNXhMRndybUFENHZOa0FVTEtvVjNfZFViR19oaXlkc0VvNUhkNzYwdnRHcXNsS19tdUQwX2lHQ09qVTE3QXVfdFY2b0NNcExjZVZ6T20wR3JfWWdhWUt1UW5nSkRUWUxZR05iUDhjZGc?oc=5",
-     "src": "Business Today",
-     "time": "2026-12-22T08:55:48+00:00"
+     "title": "Maharashtra Cabinet Approves ₹5,000 Advance Aid for 1.5 Crore Drought-Hit Farmers",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTc4eWFIdkttWVRvQ3RFdHVHWE1sQU1KVkY0d3hvQ204N2Y1VW5qbEdpOTlBR3QtMlhrSFBMZEJEZDhSYUhYRU9hcDVFX29wVXp1aGllbEZQRTd2QlBsTFgzTTNFRXJSNWhzQTJvVnJJTVFxQnNydmhkSk1DMUZTX0JEbmUxTF8zSndtZ1FCTEd3Tlk2bmNmeHUySnRUck5xTy03NEc2Vm1OREF5TWpreTl2ZlQ?oc=5",
+     "src": "DD News",
+     "time": "2026-12-23T19:46:30+00:00"
     }
    ],
-   "today_chg": -0.42,
-   "two_day_chg": -1.9,
-   "vol_ratio": 0.27,
-   "close": 4745.0,
-   "close_date": "2026-12-23",
+   "today_chg": -1.13,
+   "two_day_chg": -1.54,
+   "vol_ratio": 0.33,
+   "close": 4691.6,
+   "close_date": "2026-12-24",
    "layers": {
-    "news": -0.64,
-    "sector": -0.9,
+    "news": -0.56,
+    "sector": -0.42,
     "technical": -1.4,
     "relative": -0.4,
     "flow": 0.0,
@@ -220,92 +198,69 @@
    "confidence": "Medium"
   },
   {
-   "sym": "GODREJCP",
-   "sector": "FMCG",
-   "net": -3.49,
-   "event_score": -0.36,
-   "sector_score": -0.9,
-   "sources": 0,
+   "sym": "ULTRACEMCO",
+   "sector": "INFRA",
+   "net": -3.12,
+   "event_score": -1.4,
+   "sector_score": 0.0,
+   "sources": 1,
    "reasons": [
     {
-     "label": "Broker downgrade",
-     "title": "Godrej Consumer stock downgraded by JPMorgan to Neutral",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1F0WVBMWkQzTkFGSUpfVl9EWEdkWERteTJPT2pjZzVlWUxqeE9QV0tuS1VLSmNFYXVFSzNoR3pjaVdWWmVuYWROVVVROUZfa0x5Z0RGdDlhLW1LLU5zaXc1elFFcWNoTDhLVGtsOHRfQkpzLXJwdGtCb3VxUlM1RUtRRGRpalp1RG9GOTN2VGVqUlZocXBGdUhjMEhSd1k3Q2dKd2dQcmRnX1djWV9vY0lyM2Q?oc=5",
-     "src": "AD HOC NEWS",
-     "time": "2026-12-22T23:18:23+00:00"
+     "label": "Tax / debt / penalty",
+     "title": "UltraTech Cement gets relief in Rs 42.12-cr GST demand, faces Rs 1.92 cr interest and Rs 1.41 cr penalty",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMmtLcl94NDBEejlqTWk2TkFybW96SHFoUEFVSDVBc05TbGtsMW9vUC1SMUVLVGh5Y1RlSUlzM2Q3RE5YU08yZF9GTFBxaG9LcHV3bEFXajlGVkZOTWNHeFJaYmF4dVBqbVlmZUNPNnhZNmNRX0FtQ3pFUF9Sc1ZWS0Z3TnR6RlZhT2Z1cmJVa1Ruci1JSTQwWnJ0YVBnbk5TZ3ZYYWx6LWdGVElvOFVPYnFHUzJFZk45c1NaWWhqXzNnT3RvYzJ3RUlZVGxqOWd0enBGRnNISzk5YmE3dkw5ZWdrRzlVOXVIb2RFS3Z5c0xwQdIB9wFBVV95cUxNRWw3bE4zSDN5QXFuS1NNdl9GMFlpc1dzTzJLb1Zpc3U0NHpNVE9kMWs5b0JiM1FFSWRJZFM1OXlRcWtKekRPMWtYcl9KUlhGQWY1UEJvOHo1Q1ljeUxfUXpsWk1SSUxFTEdVOXctUE40UVdTMVp0QnNMM2RSNjFNaDVKa2xabFZGZkJrWG5VRkN3VzF0NG0zd0RNSFN3V0psVzBJYWRxODl5cTlpdUJHRGU4Ni1lYVdvNFFvMzJEX1NTSzYzVFNzY0s1bG5qZ0RFZWNLeS0xMmdZaGZDQVJoRjBzVElhTEo0SFZXaExMeHhBbklNUm53?oc=5",
+     "src": "Moneycontrol.com",
+     "time": "2026-12-24T16:48:15+00:00"
     }
    ],
-   "sector_reasons": [
-    {
-     "label": "Weak monsoon",
-     "title": "India records 13% monsoon rainfall deficit; farm regions show signs of drought",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTBHa1pvX29PWjRaLUFjbzZUdGlBeGx5UWdPZVFfR0RJSEJyS0VuaDBsb3NLMzNmWG9IOHYyXzllbUg2WmtNSFhCUVdjSmREcFhNMUdYdFRhQTQ4NzIyS1FCSTVLX212NXdpZ1A3VklrcGk1SzA4NDNrLUJ0OGh5ak9HcGVlbVdTMTE5d2lzZmZlcmVfVDFRaEZjMURjRGJPTXBJeXNYd0ZSc2ZtaW40eWZvb3IwOHViVC1wYTN1SjFhdFhDZEdPM3c2QVJqY0dsLTZBR2xSQWREZUln0gHiAUFVX3lxTE01eTNRdFFhWXI1ZGNNaUxCc1BKS1B0eG9UQVVhVnNucTFyVFEzTTdOZmxucEVwaW1aRFJLUU1QS2JTa0NUU20xN254RjQwbDJiSERyVGZiQkowc1h6NGYtVmlYR1VyUS1uVGVVUW1YcTgwdmpfYkd2dExzNXhMRndybUFENHZOa0FVTEtvVjNfZFViR19oaXlkc0VvNUhkNzYwdnRHcXNsS19tdUQwX2lHQ09qVTE3QXVfdFY2b0NNcExjZVZ6T20wR3JfWWdhWUt1UW5nSkRUWUxZR05iUDhjZGc?oc=5",
-     "src": "Business Today",
-     "time": "2026-12-22T08:55:48+00:00"
-    }
-   ],
-   "today_chg": -0.39,
-   "two_day_chg": -0.68,
-   "vol_ratio": 0.61,
-   "close": 870.0,
-   "close_date": "2026-12-23",
+   "sector_reasons": [],
+   "today_chg": -1.11,
+   "two_day_chg": -0.4,
+   "vol_ratio": 0.69,
+   "close": 11797.0,
+   "close_date": "2026-12-24",
    "layers": {
-    "news": -0.36,
-    "sector": -0.9,
-    "technical": -1.4,
-    "relative": -0.43,
+    "news": -1.4,
+    "sector": 0.0,
+    "technical": -1.22,
+    "relative": -0.1,
     "flow": 0.0,
     "market": -0.4
    },
    "tech_notes": [
     "downtrend (below 20 and 50-day averages)"
    ],
-   "agree": 5,
+   "agree": 3,
    "dir": "DOWN",
    "confidence": "Medium"
   },
   {
-   "sym": "TVSMOTOR",
-   "sector": "AUTO",
-   "net": -3.48,
-   "event_score": -0.44,
-   "sector_score": -1.6,
+   "sym": "SBILIFE",
+   "sector": null,
+   "net": -3.1,
+   "event_score": -0.88,
+   "sector_score": 0,
    "sources": 0,
    "reasons": [
     {
      "label": "Regulatory / legal action",
-     "title": "TVS Motor launches Doctor Doom TVS Raider variant at ₹95,320",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMk1MeWx3WUZwXzhpWmtGanV3NTlCdjNJUXh4Nk8tTkFCNkpKa1FkcDJNczJETDV5RFY3RWNjcE9NRTBsYkFKRDd5OUZtYjVBYWxIUWlSaWxkNHF5SUVWbXM3QllsaW5DNENHRlR4dUZ1VFlXTG54ZzlpUExfcFlpdUllMkNORmU0MGQ0TEN5dE01TmVveUtqZU1PT1JCQ1VnX3lrd0FZX1dUS1FnQ1lBVjVYMA?oc=5",
-     "src": "scanx.trade",
-     "time": "2026-12-22T02:39:18+00:00"
+     "title": "SBI Life hit by cyber incident | SBI Life is continuing its probe into incident | Inshorts",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTzF4SGtFZGw4ZU9ka1RqR3RvbHZpMFVyVmViSmZIRjkxR1JyUzZxQ0thN3JvcjVYejBXYTZjNHA5aHN2UHh0UDZ1R1k1VXhGamlMY1NJQ0tHTFpnNXprWWJFZVlYbGR6T01wOTJkRk0yVm9kRWYzd1FvNjdvQmhjbjhpdTE5Z9IBhgFBVV95cUxPTzF4SGtFZGw4ZU9ka1RqR3RvbHZpMFVyVmViSmZIRjkxR1JyUzZxQ0thN3JvcjVYejBXYTZjNHA5aHN2UHh0UDZ1R1k1VXhGamlMY1NJQ0tHTFpnNXprWWJFZVlYbGR6T01wOTJkRk0yVm9kRWYzd1FvNjdvQmhjbjhpdTE5Zw?oc=5",
+     "src": "Inshorts",
+     "time": "2026-12-24T16:38:06+00:00"
     }
    ],
-   "sector_reasons": [
-    {
-     "label": "RBI rate hike",
-     "title": "FD Interest Rates After RBI Hike: Banks That Raised Rates",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX2hBMjA1MG1OZUl0dTMzVnB6clB6R2lQeHk1NExPZHFzOWsxU2lMaWtza2t0TlVOY045RDlDV0ZoTVZfNmdYakxfd3EyVVFiVHhKVUFXTlhrMEg0RFVIMHE1enZ5VE9icGZXQktnRjRfZnQ5X3lHZHFIM29LY1J1aU4tNDBWb3pkRG9TclRGWUEtUlRtemYwMlczbVRBQm4xRGVodVN2UWRyTFlOWkxLTThHR1pqVEd0N1lRcHZB?oc=5",
-     "src": "Univest",
-     "time": "2026-12-22T06:39:00+00:00"
-    },
-    {
-     "label": "Weak monsoon",
-     "title": "India records 13% monsoon rainfall deficit; farm regions show signs of drought",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTBHa1pvX29PWjRaLUFjbzZUdGlBeGx5UWdPZVFfR0RJSEJyS0VuaDBsb3NLMzNmWG9IOHYyXzllbUg2WmtNSFhCUVdjSmREcFhNMUdYdFRhQTQ4NzIyS1FCSTVLX212NXdpZ1A3VklrcGk1SzA4NDNrLUJ0OGh5ak9HcGVlbVdTMTE5d2lzZmZlcmVfVDFRaEZjMURjRGJPTXBJeXNYd0ZSc2ZtaW40eWZvb3IwOHViVC1wYTN1SjFhdFhDZEdPM3c2QVJqY0dsLTZBR2xSQWREZUln0gHiAUFVX3lxTE01eTNRdFFhWXI1ZGNNaUxCc1BKS1B0eG9UQVVhVnNucTFyVFEzTTdOZmxucEVwaW1aRFJLUU1QS2JTa0NUU20xN254RjQwbDJiSERyVGZiQkowc1h6NGYtVmlYR1VyUS1uVGVVUW1YcTgwdmpfYkd2dExzNXhMRndybUFENHZOa0FVTEtvVjNfZFViR19oaXlkc0VvNUhkNzYwdnRHcXNsS19tdUQwX2lHQ09qVTE3QXVfdFY2b0NNcExjZVZ6T20wR3JfWWdhWUt1UW5nSkRUWUxZR05iUDhjZGc?oc=5",
-     "src": "Business Today",
-     "time": "2026-12-22T08:55:48+00:00"
-    }
-   ],
-   "today_chg": 0.65,
-   "two_day_chg": 0.58,
-   "vol_ratio": 0.48,
-   "close": 4282.5,
-   "close_date": "2026-12-23",
+   "sector_reasons": [],
+   "today_chg": -0.25,
+   "two_day_chg": -0.48,
+   "vol_ratio": 0.51,
+   "close": 1739.5,
+   "close_date": "2026-12-24",
    "layers": {
-    "news": -0.44,
-    "sector": -1.6,
-    "technical": -1.06,
-    "relative": 0.02,
+    "news": -0.88,
+    "sector": 0,
+    "technical": -1.4,
+    "relative": -0.42,
     "flow": 0.0,
     "market": -0.4
    },
@@ -319,25 +274,25 @@
  ],
  "stats": {
   "all": {
-   "total": 188,
-   "hits": 99
+   "total": 194,
+   "hits": 102
   },
   "up": {
-   "total": 96,
+   "total": 99,
    "hits": 53
   },
   "down": {
-   "total": 92,
-   "hits": 46
+   "total": 95,
+   "hits": 49
   },
   "tiers": {
    "High": {
-    "total": 10,
+    "total": 11,
     "hits": 8
    },
    "Medium": {
-    "total": 114,
-    "hits": 58
+    "total": 119,
+    "hits": 61
    },
    "Low": {
     "total": 54,
@@ -351,46 +306,118 @@
  },
  "recent": [
   {
+   "date": "2026-12-24",
+   "sym": "SBILIFE",
+   "dir": "DOWN",
+   "net": -3.1,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "ULTRACEMCO",
+   "dir": "DOWN",
+   "net": -3.12,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "BRITANNIA",
+   "dir": "DOWN",
+   "net": -3.18,
+   "confidence": "Medium"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "VEDL",
+   "dir": "UP",
+   "net": 1.99,
+   "confidence": "Low"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "HINDALCO",
+   "dir": "UP",
+   "net": 2.02,
+   "confidence": "Low"
+  },
+  {
+   "date": "2026-12-24",
+   "sym": "HAL",
+   "dir": "UP",
+   "net": 3.9,
+   "confidence": "Medium"
+  },
+  {
    "date": "2026-12-23",
    "sym": "TVSMOTOR",
    "dir": "DOWN",
    "net": -3.48,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-24",
+    "chg": -0.99,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-23",
    "sym": "GODREJCP",
    "dir": "DOWN",
    "net": -3.49,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-24",
+    "chg": -2.64,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-23",
    "sym": "BRITANNIA",
    "dir": "DOWN",
    "net": -3.74,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-24",
+    "chg": -1.13,
+    "hit": true
+   }
   },
   {
    "date": "2026-12-23",
    "sym": "AUROPHARMA",
    "dir": "UP",
    "net": 2.71,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-24",
+    "chg": -0.49,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-23",
    "sym": "BEL",
    "dir": "UP",
    "net": 3.91,
-   "confidence": "Medium"
+   "confidence": "Medium",
+   "result": {
+    "next_date": "2026-12-24",
+    "chg": -2.72,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-23",
    "sym": "HAL",
    "dir": "UP",
    "net": 5.86,
-   "confidence": "High"
+   "confidence": "High",
+   "result": {
+    "next_date": "2026-12-24",
+    "chg": -0.86,
+    "hit": false
+   }
   },
   {
    "date": "2026-12-22",
@@ -487,89 +514,15 @@
     "chg": 1.47,
     "hit": false
    }
-  },
-  {
-   "date": "2026-12-18",
-   "sym": "BPCL",
-   "dir": "DOWN",
-   "net": -3.93,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-21",
-    "chg": -0.07,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "sym": "LT",
-   "dir": "UP",
-   "net": 3.12,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-21",
-    "chg": -0.8,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "sym": "HINDALCO",
-   "dir": "UP",
-   "net": 3.4,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-21",
-    "chg": -0.61,
-    "hit": false
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "sym": "HAL",
-   "dir": "UP",
-   "net": 3.84,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-21",
-    "chg": 3.61,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "sym": "MPHASIS",
-   "dir": "DOWN",
-   "net": -2.66,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-18",
-    "chg": -0.84,
-    "hit": true
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "sym": "SBIN",
-   "dir": "DOWN",
-   "net": -2.84,
-   "confidence": "Medium",
-   "result": {
-    "next_date": "2026-12-18",
-    "chg": 2.7,
-    "hit": false
-   }
   }
  ],
  "scanned": 111,
  "market_regime": -1,
  "sector_effects": {
   "DEFENCE": 2.0,
-  "PHARMA": 0.96,
-  "NEWAGE": -1.12,
+  "FMCG": -0.52,
+  "AUTO": -1.4,
   "METALS": 1.44,
-  "REALTY": -1.44,
-  "AUTO": -2.0,
-  "FMCG": -1.12
+  "REALTY": -1.17
  }
 }
