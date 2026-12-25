@@ -2669,5 +2669,47 @@
   "dir": "DOWN",
   "net": -3.1,
   "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-25",
+  "sym": "HAL",
+  "dir": "UP",
+  "net": 3.34,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-25",
+  "sym": "IOC",
+  "dir": "UP",
+  "net": 3.02,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-25",
+  "sym": "HINDALCO",
+  "dir": "UP",
+  "net": 2.5,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-25",
+  "sym": "ASHOKLEY",
+  "dir": "DOWN",
+  "net": -3.42,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-25",
+  "sym": "ASIANPAINT",
+  "dir": "DOWN",
+  "net": -3.06,
+  "confidence": "Medium"
+ },
+ {
+  "date": "2026-12-25",
+  "sym": "BRITANNIA",
+  "dir": "DOWN",
+  "net": -2.9,
+  "confidence": "Medium"
  }
 ]
