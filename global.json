@@ -1,18 +1,13 @@
 {
- "generated": "2026-12-25T16:26:12.978071+00:00",
+ "generated": "2026-12-25T21:30:22.529624+00:00",
  "bias": {
-  "score": -1.6,
-  "label": "Risk-off for India",
+  "score": -1.28,
+  "label": "Mixed / neutral",
   "sectors": [
    {
     "sector": "NEWAGE",
-    "score": -1.6,
+    "score": -1.28,
     "stocks": "Zomato, Paytm, Nykaa"
-   },
-   {
-    "sector": "IT",
-    "score": -0.8,
-    "stocks": "TCS, Infosys, Wipro"
    }
   ]
  },
@@ -24,8 +19,8 @@
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5",
    "src": "The Financial Express",
    "time": "2026-12-25T07:54:33+00:00",
-   "level": "High",
-   "score": 1.6,
+   "level": "Medium",
+   "score": 1.28,
    "label": "US rates / yields rising",
    "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
@@ -66,30 +61,12 @@
    "business": true
   },
   {
-   "id": "PP9ROph5ZHc",
-   "title": "'HINDUISM IS NOT MY FAITH SYSTEM...', Ajit Doval's BIG Message on Sanatan Dharma & India | N18G",
-   "channel": "Moneycontrol",
-   "published": "2026-12-25T11:30:08+00:00",
-   "thumb": "https://i.ytimg.com/vi/PP9ROph5ZHc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=PP9ROph5ZHc",
-   "business": true
-  },
-  {
    "id": "ssTJi7aSZL0",
    "title": "Christmas on Bondi Beach canceled as wild weather hits Australia",
    "channel": "Reuters",
    "published": "2026-12-25T11:06:15+00:00",
    "thumb": "https://i.ytimg.com/vi/ssTJi7aSZL0/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=ssTJi7aSZL0",
-   "business": false
-  },
-  {
-   "id": "7ETNTaxfc0M",
-   "title": "China chips bill, LeBron's Nike deal, GLP-1 Christmas | Reuters World News",
-   "channel": "Reuters",
-   "published": "2026-12-25T08:59:37+00:00",
-   "thumb": "https://i.ytimg.com/vi/7ETNTaxfc0M/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=7ETNTaxfc0M",
    "business": false
   },
   {
@@ -151,7 +128,50 @@
   "CNBC-TV18",
   "Moneycontrol"
  ],
- "live": [],
+ "live": [
+  {
+   "name": "CNBC-TV18",
+   "id": "UCmRbHAgG2k2vDUvb3xsEunQ",
+   "video_id": "rAx0X0BuiTE",
+   "embeddable": true,
+   "verified": true
+  },
+  {
+   "name": "CNBC Awaaz",
+   "id": "UCQIycDaLsBpMKjOCeaKUYVg",
+   "video_id": "eDpXG5q2ics",
+   "embeddable": true,
+   "verified": true
+  },
+  {
+   "name": "Yahoo Finance",
+   "id": "UCEAZeUIeJs0IjQiqTCdVSIg",
+   "video_id": "KQp-e_XQnDE",
+   "embeddable": true,
+   "verified": true
+  },
+  {
+   "name": "Zee Business",
+   "id": "UCkXopQ3ubd-rnXnStZqCl2w",
+   "video_id": "Ri2fzeG7K3o",
+   "embeddable": true,
+   "verified": true
+  },
+  {
+   "name": "Moneycontrol",
+   "id": "UChftTVI0QJmyXkajQYt2tiQ",
+   "video_id": "ekyL8F13KlY",
+   "embeddable": true,
+   "verified": true
+  },
+  {
+   "name": "Bloomberg Markets and Finance",
+   "id": "UCIALMKvObZNtJ6AmdCLP7Lg",
+   "video_id": "QB5BNdBFujE",
+   "embeddable": true,
+   "verified": true
+  }
+ ],
  "live_debug": [
   {
    "name": "Bloomberg TV",
@@ -163,15 +183,15 @@
   },
   {
    "name": "CNBC-TV18",
-   "status": "not live right now"
+   "status": "live, plays in the app"
   },
   {
    "name": "CNBC Awaaz",
-   "status": "not live right now"
+   "status": "live, plays in the app"
   },
   {
    "name": "Yahoo Finance",
-   "status": "not live right now"
+   "status": "live, plays in the app"
   },
   {
    "name": "ET Now",
@@ -179,7 +199,7 @@
   },
   {
    "name": "Zee Business",
-   "status": "not live right now"
+   "status": "live, plays in the app"
   },
   {
    "name": "CNBC International",
@@ -187,7 +207,7 @@
   },
   {
    "name": "Moneycontrol",
-   "status": "not live right now"
+   "status": "live, plays in the app"
   },
   {
    "name": "NDTV Profit",
@@ -203,7 +223,7 @@
   },
   {
    "name": "Bloomberg Markets and Finance",
-   "status": "not live right now"
+   "status": "live, plays in the app"
   }
  ],
  "sources_note": "Only trusted outlets are used. 'Confirmed by' counts distinct trusted outlets carrying the same story."
