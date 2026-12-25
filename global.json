@@ -1,38 +1,18 @@
 {
- "generated": "2026-12-25T01:40:52.932772+00:00",
+ "generated": "2026-12-25T08:52:12.246819+00:00",
  "bias": {
-  "score": -6.84,
+  "score": -1.76,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "NEWAGE",
-    "score": -10.56,
+    "score": -2.88,
     "stocks": "Zomato, Paytm, Nykaa"
    },
    {
     "sector": "IT",
-    "score": -4.08,
+    "score": -1.44,
     "stocks": "TCS, Infosys, Wipro"
-   },
-   {
-    "sector": "OMC",
-    "score": 3.6,
-    "stocks": "BPCL, IOC, HPCL"
-   },
-   {
-    "sector": "PAINT",
-    "score": 3.6,
-    "stocks": "Asian Paints"
-   },
-   {
-    "sector": "AVIATION",
-    "score": 3.6,
-    "stocks": "IndiGo"
-   },
-   {
-    "sector": "UPSTREAM",
-    "score": -3.6,
-    "stocks": "ONGC, Oil India"
    }
   ]
  },
@@ -40,40 +20,12 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamk3dDlYSUFxcWdYa1pMMHNBVkRhaEVhMHhsWHk1MXdMMzF4bGFDV0dRdkI4ODBJRExZbUx2cXU5azZ0dGQybjlwUzFrU3dieHlNY2NXaG9ETnN2SHZPU2d3YVpkZnM3dWZ0V3NQWThEWjNaUXdvLUtEOEV1cXA4QUlGX25kWlBlRm5nWERxeTJIYzF5MjJRZlRmci0xWFVtX1NoQjdYSHNhYXgtbm5ZVHNLSnh3dGk0ZGNpRVdRRjZKdnhHTUFsdTVmTUpvQUNqZlN2RzVYZEtkaElxaDRYWWtzdTlTV3ZGX0lDRWV1TzBBZUVMR3c0YVNrQdIBgAJBVV95cUxOWWYxb0NJWG1RQ2U5bFJMSGhrdXB6ZzhRMndyRXJaVTk2MEwxZTdEVkNUanNtbUVLaUFWUmc4MnA3RlFCVk1McWZxeWtBZ19zMWtrNFMyMi15aFZkMDhwOWNic0lqUWFkZmVheFJDUk9JS19hZWVzX3FldlVWVTBmVUJRbXRjQ09tYlpqUWtXMW1JS1Y1YkUxbUpPOEpuMG5WZEtJZm93QnlmZXAycU1WaWNNeXdIZUdBX1NrNElNSTVBUDF2enA4ZnYxdzA4U2w4TGo3bFNzQ096TzJidTRQR2JsMjlicDJJU2xnT1M5anpIWXdmSTBpdk9Pb1VzVlA3?oc=5",
-   "src": "Livemint",
-   "time": "2026-12-24T14:50:53+00:00",
+   "title": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5",
+   "src": "The Financial Express",
+   "time": "2026-12-25T07:54:33+00:00",
    "level": "High",
    "score": 1.6,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "Livemint"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Gold, silver prices gain on softer crude—Will Fed rate hike fears stall the move?",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTEZoOHRmdGlpczdzU29UMmYwcHNDbU41Z3FseFVXX2VCNUhpb0FKbmQ1THdJdWowNE1CTDlBZUptNlJhdFhKeTdoSkxNVmYyaEFqbE9FMVJjZjdhendVN1BMbzV2VkFQZkg5MWlncVIxLTl4TTlPdm0wUzdzbzlZNkFWVHpwUV9WbUJuQnN3anJrNmN4VEFGREV4c2t5MTN6bDBlTUN0X1hJVWs0TnRQS2hRZXR0OHlnVTZSd2FBbXVfbE5JZVBIRG1sVGlKV0w2NE9XSC1CNW9UakE0SjhYb9IB5wFBVV95cUxNanA4SDE5azJybjdvTVRTczAtNmVrMnNiZjVGNWt3S2FzRlJzeEZmY1ROYUJONm5sMUpFUmlncEZqT1lKa1hhTHRzaUFBeDBBbndPbXRod21nbmhJZmxCYUZsT1VBVzlvUFJ5UFYzMFFXVUQ1SUVjSU9TNC1uLVZKRGRTdnFycy1HU3VJVXpDdWxRZmlUU0VYaTdYRHJudHZMdmZ6T3dOd2tlY3BnenR0azJ3ZHkzZHBiMV8yZzNYazZZeldOV1dhZUswa0YtNkl1TXBMdlVHQ1JLUXFJSU1rTUxwWXU1ZEU?oc=5",
-   "src": "The Financial Express",
-   "time": "2026-12-24T08:04:40+00:00",
-   "level": "Medium",
-   "score": 1.28,
    "label": "US rates / yields rising",
    "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
    "confirmed_by": 1,
@@ -96,94 +48,10 @@
   {
    "region": "US",
    "flag": "🇺🇸",
-   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-   "src": "CNBC",
-   "time": "2026-12-24T04:29:00+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "CNBC"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Sensex settles 800 pts lower, Nifty ends below 25,300: US Fed rate hike concerns among key factors behind...",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXp0WmkzR3J0eFZHWnlQX0kzeFdQZzFaSVhrX3FMOEJITVBYaExTN2FLN1FiTFFLZFRLQnFVbXpKV0tVU2pzOHFZRlpkaGsyNWJlcnJUdW1DZUNjcm5mbmItMXNFdXFDbUE0RUs0aF9FdkEzMTdsck5GRVBCR0U0MHlKSmdYUHprQ0tERXZWa0JHdXdSRW5uQjNueUF6OTFRRl9VYkltbUR3LXBtZTlyZFF5cDNOMVJXVFZXM2xBTWxiNnFremdPR3pRQlVwQnh4U1VJamZNTWxBZVJpdHQzYllUU3hTa0lvRm1wbEdMSW56MlZW0gH6AUFVX3lxTE1wZWtjaUh0dmdlXzI3dVZZTFhEMDZibkZnLUhIaTdIM0gyM1JnZk1GWndvS2dleEo2VlRHdXVjUjRKdExIbVV3VElmOHVXaWVHbHJJMUxHb09Id2R4c1IxeGlnWVFRRVlRMjI3M1lTa2N4U2p5NGRXMFQwR1lrSzk1SFNaTEpLSXhfREN4SFZTbFd6WDhXT3FaaFNLd1piU2pmRkt5VnE5RFFQeWJtak82RGlSOXo2X0lpLXYzVExiYm11VXVFMUFCOVFqajhEejJnSHByaUh0VkRMVDUwYnRQQXNFZkVfclFlWVZtMHMxa1dBajZJdGJCQ1E?oc=5",
-   "src": "Moneycontrol.com",
-   "time": "2026-12-24T04:18:07+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Dollar gains as inflation, growth data back Fed hike bets",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTg5SmdOOGZ4UlBLRmVRZG14dlE1YTdkNXpTQVdkaUU0Mk9uaEUwZzRwc1ZhdkphVE4zdFoxZVdGWXBwdlVUcGhsWVM2SFZQVy0wWnllbTZWTlN4dmlCNkxqLUNWMW03V2paNXlIQjAwYjVoel9ZVGU4bjdxUEdTZVhtMllfM0VoREY1SkQyemdqclY1dF9ZU1JxRTFtczAxdTVXbDhWQkZHVGlpcEdOWWdHSWhiUDloUXkwTXh3SFI3WF93d196Y3lVMkF3NXVyNUZ2UGF30gHWAUFVX3lxTFB1ODlKZ044ZnhSUEtGZVFkbXh2UTVhN2Q1elNBV2RpRTQyT25oRTBnNHBzVmF2SmFUTjN0WjFlV0ZZcHB2VVRwaGxZUzZIVlBXLTBaeWVtNlZOU3h2aUI2TGotQ1YxbTdXalo1eUhCMDBiNWh6X1lUZThuN3FQR1NlWG0yWV8zRWhERjVKRDJ6Z2pyVjV0X1lTUnFFMW1zMDF1NVdsOFZCRkdUaWlwR05ZZ0dJaGJQOWhReTBNeHdIUjdYX3d3X3pjeVUyQXc1dXI1RnZQYXc?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-12-24T03:32:00+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLTM2Qm40cF9SMzZibmpKbzVKaDRJa2k0WXpvUENMOHBMeGhERkpzNS01QTRhSENuempUYjQybUdUMW9zMldnQ2w2OEFmNXVuWnJpUXg2XzNlSmRXd1ozQ3VPZHVvcTloTGJJUUo3ZUQ0M291YjFaMHpHTU9mMnRsS1NQTmhBZnBSb3pLcmNVc1BqVmdGZHR0RTRIeEFnakJHUGxWaTBENDZqdnhrNTN3UVRvWnA0MjJPQWlQVmUtSzkycXA3X1BnSF9WcFY5cHVjYzVtSFJJRjI4R1g5aWxpYmZMQdIB6AFBVV95cUxORkx3cW8tckZLUWJ4c21McnVPYTBva0lxQ2JXNFJIdHJ4V0RJcmtDOFhEODRUbkZmbFA5UDZ2ZzhVMGh6c2h4LVAzUjhyS2JkbTNObzFTQnRKRjJfdTF6QnR3OE5UZ2xEdkJsOUNuQTNYeTRMcE02Y0c0VkZEOElCYXBmeG9ZcUxSVkJMNFRsUThNTEhXYXV0U0pIS2ZsV2hNeEVZaGpHdG1KUFRZcVdLM3RZSFFDWDR6OWd0YVhzZ010QUtISnlrYXp6cFM4R0ZXcHFnUEJ5X2xXSHdkS20yN29XeVRVM1NL?oc=5",
+   "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamk3dDlYSUFxcWdYa1pMMHNBVkRhaEVhMHhsWHk1MXdMMzF4bGFDV0dRdkI4ODBJRExZbUx2cXU5azZ0dGQybjlwUzFrU3dieHlNY2NXaG9ETnN2SHZPU2d3YVpkZnM3dWZ0V3NQWThEWjNaUXdvLUtEOEV1cXA4QUlGX25kWlBlRm5nWERxeTJIYzF5MjJRZlRmci0xWFVtX1NoQjdYSHNhYXgtbm5ZVHNLSnh3dGk0ZGNpRVdRRjZKdnhHTUFsdTVmTUpvQUNqZlN2RzVYZEtkaElxaDRYWWtzdTlTV3ZGX0lDRWV1TzBBZUVMR3c0YVNrQdIBgAJBVV95cUxOWWYxb0NJWG1RQ2U5bFJMSGhrdXB6ZzhRMndyRXJaVTk2MEwxZTdEVkNUanNtbUVLaUFWUmc4MnA3RlFCVk1McWZxeWtBZ19zMWtrNFMyMi15aFZkMDhwOWNic0lqUWFkZmVheFJDUk9JS19hZWVzX3FldlVWVTBmVUJRbXRjQ09tYlpqUWtXMW1JS1Y1YkUxbUpPOEpuMG5WZEtJZm93QnlmZXAycU1WaWNNeXdIZUdBX1NrNElNSTVBUDF2enA4ZnYxdzA4U2w4TGo3bFNzQ096TzJidTRQR2JsMjlicDJJU2xnT1M5anpIWXdmSTBpdk9Pb1VzVlA3?oc=5",
    "src": "Livemint",
-   "time": "2026-12-24T02:50:43+00:00",
+   "time": "2026-12-24T14:50:53+00:00",
    "level": "Medium",
    "score": 1.28,
    "label": "US rates / yields rising",
@@ -206,223 +74,57 @@
    ]
   },
   {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTNfcVR1T2JTWVE2aGdFbGNFdmhoZVQwZFd1NlE0dXNUT3NZazF4dE16NVBrNFd2ZDJXMld3TzZDakpzWU0xLWRmalF6MG40TXYwSmZ0d282MEJEdldJbmt5aW9sNTRWUWVPaGlmcHhkclZyaTExVkkyUENjUlZsZ01YNkJhZHpoWG1vRU44LWk4TmRKRDlZbEZNVjBXeUYtaG5uTlllbWs5a1JjVW90aGNFNFUxc3YtS3ROU2xTRTlaQURnSFdvOFdFZHMyc1FCNHdB0gHYAUFVX3lxTE9hMjBJbXNTdUVIQkhHbE8tVklNU1ZrTGpJM3ZlUDFrYXpMVVprRFNuMkUwUFNnVUE2RW9kMV9qUU1EY0YzNXEwa3VvUTFnclh3d013LTE5MV9TcG15VkZJaEhGNlRGRUFSa3pLREhBWmZELWpIZEhSeWJVbWRVUGQwNHdISVY5Yml2VWlKWGtVZV9rZGtuOFZXcS13M0xIazZDVDl6eUQ4clpQdVFodl9SRXotRjRhWFJ1bUVqRm1zWkdwUWNpdC1IZ0paaTVPZ1hpUWtUQUt2Vw?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-12-24T02:09:37+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzRQX2NzV1JCUkpSbk5ocFFNS1FQMllGd1hSWFIxTmx5eXZkSEdSM0dNRFBCbXRFY3pwdVZoam5XakFpZUV1cWxWazY5TTJIMDNQR1RIeFlqcUc3OHBvM2hkTzhDTVNSUzdIb1g3VG8yQW9VMUNTQlVTWndRYUhsY1hYMm5FbUNMMm4xMlVZOHg2N0J1aUJheU5mOUJJZXJpMV9GaU9fRll6V3dBTlQwWUdEZFZ4TFQ5dlJqVU42SGw3SE0ySl9Odll6b3bSAdIBQVVfeXFMUEFkNVJhQUhGSkF5dU0zd3R3NFk1SE9rM19TbjlGcWE4aGRKMHdmOTBLQXcxS0tRbC1memxWVTRqLTBiSWgtSWNneVJQYU9vNVZxeENNOVAxNzI5QnhjRUhjc25XZ3lvOWlJRV9NRTVKNFA5TlJPSE0yYWpkUEhOXzhVZm9sREkwaHpqSWpldG0xUWpHUms4Vk9sLWVaT3lwRXoxUFlYanFRbWtVNkdrS1JBcHRXOTJxX1NGajc1dTBwdS1IVmI2ckE1SWNoT3ZPa0h3?oc=5",
-   "src": "Business Standard",
-   "time": "2026-12-24T02:03:29+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "Business Standard"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "US stocks rise as Wall Street hopes for a year-end rally in shortened session",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdU05dFZkODBnUnI4bkFnbDRaU2JVVjhnSjlQVDV0VUpSNUNnd2tWUlp2Q1JhT3JmSDB5Xy13cTlpdW52cDdSUHZSbTRvQlBqcXFyYWtYVTMyQmJ6aUQ3NVBIdzYzU3MxV3BmM0RSY2JrWGZNaE1rb0FYN253aDBaanlCTlF3MUowcFJRMU9ZTVRsczdVX2FsMDNPU3hfS3g5cXV3OFB3?oc=5",
-   "src": "CNBC TV18",
-   "time": "2026-12-24T15:52:06+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Global equity rally",
-   "why": "Global risk-on tends to lift Indian shares, led by IT and large caps.",
-   "confirmed_by": 1,
-   "sources": [
-    "CNBC TV18"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": 1,
-     "stocks": "TCS, Infosys, Wipro"
-    }
-   ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "US Stock Market Today: Nasdaq Up 0.6%, Dow Jumps 160 Points At Open As Investors Bet On Santa Rally",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWUVKNE9LeFpoQTFWZjFQdVpiemYxbGtnOHhpQWkxSWZQMzVNTllyN25vck1tUEhFTXBlX2VSM1FnaEJvY3NSWUFsa09OakVDNkZkRVUxbEktNkJqcWowTkJxYkVTZ2pqbXdPR0N6S1M1bm5XNEp3TmsyTEp5NExjVER4dXA2bWQ3RTN2ZGFvd0JOYWJDNU15MFBwTHltY19wcFVIVWstNFBnN1IxeGQ5SjNFNldXbEhVNXhUUkpaRi1HVlQ2TVU5TzlDeWUtUFJKcVdYTkx2SdIB3wFBVV95cUxNWk41eXlCLUJOZkNfSHdWTWVVNjNxY0hHc3g5dWtoVWVWMmxQX1lobWpaN1Vhc2s1WEtwaVhlNUVCcF9BZXAzcjFKajNMZWo5ZnplMWNDM3ZyQVh6Vk5Cb0JXLUI1Nm1YUXJNZkI5eWdRVnNTbUJyam1RVjgtcmFITUw2bkZIM25wT1I0a2ZlV3NvZ056MGx1cVpMSy1lcUJBZkNoVnF1aldjX1Buam42ejVjamZrQjF5cG11SktLbG1ONDF0aXRjWVFsTVBXNWN3QnBMbkhBb0o5LVg3ak1n?oc=5",
-   "src": "NDTV Profit",
-   "time": "2026-12-24T14:41:36+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Global equity rally",
-   "why": "Global risk-on tends to lift Indian shares, led by IT and large caps.",
-   "confirmed_by": 1,
-   "sources": [
-    "NDTV Profit"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": 1,
-     "stocks": "TCS, Infosys, Wipro"
-    }
-   ]
-  },
-  {
    "region": "Global",
    "flag": "🌐",
-   "title": "Rupee rises 8 paise to 92.71 against US dollar as crude oil prices fall",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGtYcWxOenVOQ0txUWxDRFBKbnl4SEd4M1hvc2ZqOFNGQ1pRU1pvNEhqYjg5TkFZejNkdDI0a0pXS0JRY1hTeEtsaDZfSEZ1Z3VXMkR5MzNrcWJrOGt4QUhVbWIzczMwSG9qbmZMQ0FKT0NfcC1PaHJRaU8zcjF5eGF3TTZKd1k4bG9MeHZVakZxTDRiTVBQanpRblc0em1lV25vT2QyRWRfUTJEMDNVNjc1d0RKTmwwWEp6Q0RRUUpaODJTSTh1S1dtSnRhLVBtSVotctIB2gFBVV95cUxQT29leHQ0cE42VkxaNkVHVHA3Vm9aVlB1QlpQYkNjemFVWC16YUhQaTJNZW9zYlA1YUt0N2cyRl9NclRnZEhIdDl6bl9pSmhQWEhOTWFGWGZMSEg0RFFOSmNHaTBBeF9Qdkw3aV85enNnSzdWUXZwVndpWm0xMmNBUE9zTjJEUVVpdXJpMmtTcl8zRWxhMWJtU1padFY4WHU3LV81T2xTbW92NGwzQVROR3YyaHJrMk1JUGtEYWEtaTJiZWJIYTRaSUMyTjRfQ254anVTNGVhVThiQQ?oc=5",
-   "src": "Business Standard",
-   "time": "2026-12-24T04:55:57+00:00",
+   "title": "Net FDI inflows rise to $9.6 billion in April-October; FPI inflows rebound sharply in November",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMk1qUzVhXzJzSFMwM19wUDgwU2Z6ZUd0YnhCS3dJQ0JPSmlraHdBaXdTaVVRazRDOWpTelRYWkx0Vlpoem5DU0VVeHVqcFZ1RGdDUk5LTGs2UWFrYW1kd2trT2dZWGt0bFF5MTY2dDFLVlAtVVZ5VjduY1ZGUnV1VFV5RWctNTMzOVl2QVA2WFRuV282VWxQTmZXblpISHdrejZDR1lKRF9hNm51YnNETjdBVXVJUnpGek8yS21zUVFpRVdFdXZzY3h5dGZrbTd3bHhnUGZDQmFqU2FfMDJhazVRbzNxZHp4Nng40gHwAUFVX3lxTE02aVgtajM5VmZ2aXMzY3RxTy1hS3YwRkt0ZlB0RmtoQzI5TFFwZHF3YkJBVXVnYVBMaUZ3WVR6ZHFBbkdHa0FNQVllZzExWVhFYmQ5WFItUktDZkg3WS0xZHlSbnRFSlM3dFJQZ1k2ak02eFQxeEFrdTg1TzhFcjNVZXNRMkFZa1lJUUpia3piRnlNaldDVlBuLXZjUU95NERYQU4wQWpYdmo2emxwZW9zM0dLcEZidE5PN25HVEtRWEVkTE9sRGVrRF9PZF9JalNLYW5palRod3RxbTg4SGdLLTdVckZpUWVFUnFBUUpZcg?oc=5",
+   "src": "Moneycontrol.com",
+   "time": "2026-12-24T14:16:37+00:00",
    "level": "Medium",
-   "score": 1.2,
-   "label": "Crude oil falling",
-   "why": "Cheaper crude helps OMCs, paints and airlines and eases India's import bill.",
+   "score": 1.12,
+   "label": "Foreign buying in India",
+   "why": "Foreign inflows support the Nifty, banks and large caps.",
    "confirmed_by": 1,
    "sources": [
-    "Business Standard"
+    "Moneycontrol.com"
    ],
    "sectors": [
     {
-     "sector": "OMC",
+     "sector": "BANK",
      "dir": 1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "PAINT",
-     "dir": 1,
-     "stocks": "Asian Paints"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": 1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": -1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNWpRMlk3WXhYaDJtaFhMMkVhZnE2U1g3aWIzaEg1VnBzMGViU0Q3SDIxbkJhZFBSdzVxV3lXeEx4UHg4SElDd24xUzJJNFFna3JQMDMxa1hwc0g4ZDktR093T2hvODJPV3NrSENva091bWVPRk14SXFCVV9PRzVyYS1aeWszdHYzM2FXclZQcVNBb0tjZEdfNm9qVWxBQ2dVWHN5MnNhcVgtTzU5aFpBeFljMk5CRUt1Wl9ROVBKM0JrSXlzenpmTEd5MXJWSlIzM2MyQ2gtRVBsQ1BlSnfSAeMBQVVfeXFMUHhWb1NhTXRIZXEzeTZSc3IwMno0Q2c3Y1ZVRURVbGNWSkJjY3NBeGktTW50bFRGbmhyUlEtUG16Q3R1d2wxTlB2NFFUbjZET05PU01Gdy1sMzVIMldZdmxyMGNOZ0lXZlJMeWdFRC12TlRLUTlWNU0tZGU0UHZRbm1TVksxcHIxa3VGOEpYUzRubFV3cXJTc2FtUW9SLUhBZUpuZERMTnRNSVpJTjltMzdqTEZUeVEtZWFmQUxqSGs1UjFNX1NoNkIzUTdXRmZQR3p0U2YzVk93SUpDeVNCaHFYUXc?oc=5",
-   "src": "Business Standard",
-   "time": "2026-12-24T03:35:45+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Crude oil falling",
-   "why": "Cheaper crude helps OMCs, paints and airlines and eases India's import bill.",
-   "confirmed_by": 1,
-   "sources": [
-    "Business Standard"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": 1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "PAINT",
-     "dir": 1,
-     "stocks": "Asian Paints"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": 1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": -1,
-     "stocks": "ONGC, Oil India"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQUlzVk1fT3dROFp0QTY5blhVOGd5S0N3WDNIRmZNY2RkYnI2X19FVkVKbXlwSDk2VUhMclByWVU2cElKakJucE50V3JPTmxkMTlNdEZJbW54blNPRU1nbnh1N3VMN2w5cTI2WWdQVmlydkQ0VHktRzQ5VjVSb2M5QklGN1RWdlhuQmUybWdkT3d1NnBiRFB0aU50WnBrUjlIVm14VzZWSEdoX1gzUi1FcnZaS2tjUHRZVl9ScHBKdUtTSW1WYXFCbmZYaUNRbFRjMXFFSFNfYjNiaDJ3NEJISjJXM1Z1X0lJSklsaTlVXzNXdEnSAfgBQVVfeXFMUEpEbGpQQ2JQYjBRMVVMbUhVd3gyUFNEVHl2czZKTXNJVnFQT1Y3U241TnRhX21aMllKeHRkdi1wSF9odGdmdzQ0RTJxeV9fTVdZX2xKR2RpM2JlZWxRNk0xR1p1X3A3YkY3Z1VYa0l3aUVFX29KaWxhbzVEWFFkc2lra3NTWXhYejRoYjVOYTE0VVo0TkVVaThBaXc0OE9MWGlvQzJwdHc0dFpSZGgyNHo5dlVsclowbGNPZ1I2enhFZmgtdHRhYWVGRzF6ZUZzS2NhWEFOeENTbVFBVDZCZkpaV1dQdlRHamVmbi01XzhlTGJpOXRKSWk?oc=5",
-   "src": "The Economic Times",
-   "time": "2026-12-24T02:11:31+00:00",
-   "level": "Medium",
-   "score": 1.2,
-   "label": "Crude oil falling",
-   "why": "Cheaper crude helps OMCs, paints and airlines and eases India's import bill.",
-   "confirmed_by": 1,
-   "sources": [
-    "The Economic Times"
-   ],
-   "sectors": [
-    {
-     "sector": "OMC",
-     "dir": 1,
-     "stocks": "BPCL, IOC, HPCL"
-    },
-    {
-     "sector": "PAINT",
-     "dir": 1,
-     "stocks": "Asian Paints"
-    },
-    {
-     "sector": "AVIATION",
-     "dir": 1,
-     "stocks": "IndiGo"
-    },
-    {
-     "sector": "UPSTREAM",
-     "dir": -1,
-     "stocks": "ONGC, Oil India"
+     "stocks": "HDFC Bank, ICICI Bank"
     }
    ]
   }
  ],
  "videos": [
+  {
+   "id": "DYzViwmzZtE",
+   "title": "Rahul Gandhi's 'Gaddar' Remark Sparks Fresh INDIA Bloc Rift",
+   "channel": "Moneycontrol",
+   "published": "2026-12-25T07:20:43+00:00",
+   "thumb": "https://i.ytimg.com/vi/DYzViwmzZtE/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=DYzViwmzZtE",
+   "business": true
+  },
+  {
+   "id": "zho8ZiR6IxY",
+   "title": "'TOOK INDIA TO NEW HEIGHTS', PM Modi’s Emotional Tribute to Atal Bihari Vajpayee at Sadaiv Atal",
+   "channel": "Moneycontrol",
+   "published": "2026-12-25T07:02:59+00:00",
+   "thumb": "https://i.ytimg.com/vi/zho8ZiR6IxY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zho8ZiR6IxY",
+   "business": true
+  },
+  {
+   "id": "RqO93m6vcag",
+   "title": "India Business Hour: Tracking The Latest Stock Market Headlines & Top Developments",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-25T06:37:54+00:00",
+   "thumb": "https://i.ytimg.com/vi/RqO93m6vcag/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=RqO93m6vcag",
+   "business": true
+  },
   {
    "id": "qMCACSGyOME",
    "title": "Tripoli International Airport reopens after 12 years",
@@ -439,33 +141,6 @@
    "published": "2026-12-24T21:30:28+00:00",
    "thumb": "https://i.ytimg.com/vi/yki9mVN9xSs/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=yki9mVN9xSs",
-   "business": true
-  },
-  {
-   "id": "PUECyusGb7o",
-   "title": "Lok Sabha LIVE: Parliament Winter Session | Govt vs opposition |GST | Banking Reforms Bill |PM Modi",
-   "channel": "Moneycontrol",
-   "published": "2026-12-24T20:49:26+00:00",
-   "thumb": "https://i.ytimg.com/vi/PUECyusGb7o/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=PUECyusGb7o",
-   "business": true
-  },
-  {
-   "id": "jfQ2M_a8j8U",
-   "title": "DID YOU BUY THE STOCK?: Warren Grills Hegseth Over his 'Perfectly Timed Trades' Amid Iran War | N18G",
-   "channel": "CNBC-TV18",
-   "published": "2026-12-24T20:30:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/jfQ2M_a8j8U/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=jfQ2M_a8j8U",
-   "business": true
-  },
-  {
-   "id": "zw9qJsTt2qw",
-   "title": "LIVE: Trump Signs Farm Bill in Florida | US Economy, Iran and Tariff Updates | N18G",
-   "channel": "Moneycontrol",
-   "published": "2026-12-24T19:58:17+00:00",
-   "thumb": "https://i.ytimg.com/vi/zw9qJsTt2qw/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=zw9qJsTt2qw",
    "business": true
   },
   {
