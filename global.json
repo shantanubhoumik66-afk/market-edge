@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-25T08:52:12.246819+00:00",
+ "generated": "2026-12-25T16:26:12.978071+00:00",
  "bias": {
-  "score": -1.76,
+  "score": -1.6,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "NEWAGE",
-    "score": -2.88,
+    "score": -1.6,
     "stocks": "Zomato, Paytm, Nykaa"
    },
    {
     "sector": "IT",
-    "score": -1.44,
+    "score": -0.8,
     "stocks": "TCS, Infosys, Wipro"
    }
   ]
@@ -44,94 +44,52 @@
      "stocks": "Zomato, Paytm, Nykaa"
     }
    ]
-  },
-  {
-   "region": "US",
-   "flag": "🇺🇸",
-   "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamk3dDlYSUFxcWdYa1pMMHNBVkRhaEVhMHhsWHk1MXdMMzF4bGFDV0dRdkI4ODBJRExZbUx2cXU5azZ0dGQybjlwUzFrU3dieHlNY2NXaG9ETnN2SHZPU2d3YVpkZnM3dWZ0V3NQWThEWjNaUXdvLUtEOEV1cXA4QUlGX25kWlBlRm5nWERxeTJIYzF5MjJRZlRmci0xWFVtX1NoQjdYSHNhYXgtbm5ZVHNLSnh3dGk0ZGNpRVdRRjZKdnhHTUFsdTVmTUpvQUNqZlN2RzVYZEtkaElxaDRYWWtzdTlTV3ZGX0lDRWV1TzBBZUVMR3c0YVNrQdIBgAJBVV95cUxOWWYxb0NJWG1RQ2U5bFJMSGhrdXB6ZzhRMndyRXJaVTk2MEwxZTdEVkNUanNtbUVLaUFWUmc4MnA3RlFCVk1McWZxeWtBZ19zMWtrNFMyMi15aFZkMDhwOWNic0lqUWFkZmVheFJDUk9JS19hZWVzX3FldlVWVTBmVUJRbXRjQ09tYlpqUWtXMW1JS1Y1YkUxbUpPOEpuMG5WZEtJZm93QnlmZXAycU1WaWNNeXdIZUdBX1NrNElNSTVBUDF2enA4ZnYxdzA4U2w4TGo3bFNzQ096TzJidTRQR2JsMjlicDJJU2xnT1M5anpIWXdmSTBpdk9Pb1VzVlA3?oc=5",
-   "src": "Livemint",
-   "time": "2026-12-24T14:50:53+00:00",
-   "level": "Medium",
-   "score": 1.28,
-   "label": "US rates / yields rising",
-   "why": "Higher US yields pull foreign money out of Indian stocks and weaken the rupee.",
-   "confirmed_by": 1,
-   "sources": [
-    "Livemint"
-   ],
-   "sectors": [
-    {
-     "sector": "IT",
-     "dir": -1,
-     "stocks": "TCS, Infosys, Wipro"
-    },
-    {
-     "sector": "NEWAGE",
-     "dir": -1,
-     "stocks": "Zomato, Paytm, Nykaa"
-    }
-   ]
-  },
-  {
-   "region": "Global",
-   "flag": "🌐",
-   "title": "Net FDI inflows rise to $9.6 billion in April-October; FPI inflows rebound sharply in November",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMk1qUzVhXzJzSFMwM19wUDgwU2Z6ZUd0YnhCS3dJQ0JPSmlraHdBaXdTaVVRazRDOWpTelRYWkx0Vlpoem5DU0VVeHVqcFZ1RGdDUk5LTGs2UWFrYW1kd2trT2dZWGt0bFF5MTY2dDFLVlAtVVZ5VjduY1ZGUnV1VFV5RWctNTMzOVl2QVA2WFRuV282VWxQTmZXblpISHdrejZDR1lKRF9hNm51YnNETjdBVXVJUnpGek8yS21zUVFpRVdFdXZzY3h5dGZrbTd3bHhnUGZDQmFqU2FfMDJhazVRbzNxZHp4Nng40gHwAUFVX3lxTE02aVgtajM5VmZ2aXMzY3RxTy1hS3YwRkt0ZlB0RmtoQzI5TFFwZHF3YkJBVXVnYVBMaUZ3WVR6ZHFBbkdHa0FNQVllZzExWVhFYmQ5WFItUktDZkg3WS0xZHlSbnRFSlM3dFJQZ1k2ak02eFQxeEFrdTg1TzhFcjNVZXNRMkFZa1lJUUpia3piRnlNaldDVlBuLXZjUU95NERYQU4wQWpYdmo2emxwZW9zM0dLcEZidE5PN25HVEtRWEVkTE9sRGVrRF9PZF9JalNLYW5palRod3RxbTg4SGdLLTdVckZpUWVFUnFBUUpZcg?oc=5",
-   "src": "Moneycontrol.com",
-   "time": "2026-12-24T14:16:37+00:00",
-   "level": "Medium",
-   "score": 1.12,
-   "label": "Foreign buying in India",
-   "why": "Foreign inflows support the Nifty, banks and large caps.",
-   "confirmed_by": 1,
-   "sources": [
-    "Moneycontrol.com"
-   ],
-   "sectors": [
-    {
-     "sector": "BANK",
-     "dir": 1,
-     "stocks": "HDFC Bank, ICICI Bank"
-    }
-   ]
   }
  ],
  "videos": [
   {
-   "id": "DYzViwmzZtE",
-   "title": "Rahul Gandhi's 'Gaddar' Remark Sparks Fresh INDIA Bloc Rift",
-   "channel": "Moneycontrol",
-   "published": "2026-12-25T07:20:43+00:00",
-   "thumb": "https://i.ytimg.com/vi/DYzViwmzZtE/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=DYzViwmzZtE",
-   "business": true
-  },
-  {
-   "id": "zho8ZiR6IxY",
-   "title": "'TOOK INDIA TO NEW HEIGHTS', PM Modi’s Emotional Tribute to Atal Bihari Vajpayee at Sadaiv Atal",
-   "channel": "Moneycontrol",
-   "published": "2026-12-25T07:02:59+00:00",
-   "thumb": "https://i.ytimg.com/vi/zho8ZiR6IxY/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=zho8ZiR6IxY",
-   "business": true
-  },
-  {
-   "id": "RqO93m6vcag",
-   "title": "India Business Hour: Tracking The Latest Stock Market Headlines & Top Developments",
+   "id": "eC2kSpYUvSs",
+   "title": "Sheikh Hasina's Return To Bangladesh? Awami League Announces December 28 Plan Via India Border",
    "channel": "CNBC-TV18",
-   "published": "2026-12-25T06:37:54+00:00",
-   "thumb": "https://i.ytimg.com/vi/RqO93m6vcag/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=RqO93m6vcag",
+   "published": "2026-12-25T15:30:10+00:00",
+   "thumb": "https://i.ytimg.com/vi/eC2kSpYUvSs/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=eC2kSpYUvSs",
    "business": true
   },
   {
-   "id": "qMCACSGyOME",
-   "title": "Tripoli International Airport reopens after 12 years",
+   "id": "NLARUDMoKJA",
+   "title": "BIG WARNING! Ashwini Vaishnaw Warns Banks Over Cyber Threats, Orders Stronger Security Systems",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-25T14:00:11+00:00",
+   "thumb": "https://i.ytimg.com/vi/NLARUDMoKJA/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=NLARUDMoKJA",
+   "business": true
+  },
+  {
+   "id": "PP9ROph5ZHc",
+   "title": "'HINDUISM IS NOT MY FAITH SYSTEM...', Ajit Doval's BIG Message on Sanatan Dharma & India | N18G",
+   "channel": "Moneycontrol",
+   "published": "2026-12-25T11:30:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/PP9ROph5ZHc/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=PP9ROph5ZHc",
+   "business": true
+  },
+  {
+   "id": "ssTJi7aSZL0",
+   "title": "Christmas on Bondi Beach canceled as wild weather hits Australia",
    "channel": "Reuters",
-   "published": "2026-12-24T23:18:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/qMCACSGyOME/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=qMCACSGyOME",
+   "published": "2026-12-25T11:06:15+00:00",
+   "thumb": "https://i.ytimg.com/vi/ssTJi7aSZL0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ssTJi7aSZL0",
+   "business": false
+  },
+  {
+   "id": "7ETNTaxfc0M",
+   "title": "China chips bill, LeBron's Nike deal, GLP-1 Christmas | Reuters World News",
+   "channel": "Reuters",
+   "published": "2026-12-25T08:59:37+00:00",
+   "thumb": "https://i.ytimg.com/vi/7ETNTaxfc0M/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=7ETNTaxfc0M",
    "business": false
   },
   {
@@ -151,15 +109,6 @@
    "thumb": "https://i.ytimg.com/vi/_uxkXe05C20/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=_uxkXe05C20",
    "business": true
-  },
-  {
-   "id": "bYSHAAjl0_c",
-   "title": "LIVE: Ceremony for Libya's Tripoli International Airport reopening after 12 years",
-   "channel": "Reuters",
-   "published": "2026-12-24T19:09:53+00:00",
-   "thumb": "https://i.ytimg.com/vi/bYSHAAjl0_c/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=bYSHAAjl0_c",
-   "business": false
   },
   {
    "id": "pccDsR82Ta0",
@@ -187,15 +136,6 @@
    "thumb": "https://i.ytimg.com/vi/c0gE0DNfrsI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=c0gE0DNfrsI",
    "business": false
-  },
-  {
-   "id": "-XSYXGVqKNk",
-   "title": "Why On And Hoka-Parent Deckers Stocks Struggle While Running Booms",
-   "channel": "CNBC",
-   "published": "2026-12-21T15:00:33+00:00",
-   "thumb": "https://i.ytimg.com/vi/-XSYXGVqKNk/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=-XSYXGVqKNk",
-   "business": true
   }
  ],
  "channels_ok": [
