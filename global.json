@@ -1,23 +1,28 @@
 {
- "generated": "2026-12-26T08:29:44.726016+00:00",
+ "generated": "2026-12-26T15:14:19.350992+00:00",
  "bias": {
-  "score": -3.1,
+  "score": -3.66,
   "label": "Risk-off for India",
   "sectors": [
    {
     "sector": "OMC",
-    "score": -2.58,
+    "score": -3.36,
     "stocks": "BPCL, IOC, HPCL"
    },
    {
     "sector": "AVIATION",
-    "score": -2.58,
+    "score": -3.36,
     "stocks": "IndiGo"
    },
    {
     "sector": "UPSTREAM",
-    "score": 2.3,
+    "score": 2.86,
     "stocks": "ONGC, Oil India"
+   },
+   {
+    "sector": "DEFENCE",
+    "score": 2.52,
+    "stocks": "HAL, BEL"
    },
    {
     "sector": "NEWAGE",
@@ -28,11 +33,6 @@
     "sector": "PAINT",
     "score": -1.6,
     "stocks": "Asian Paints"
-   },
-   {
-    "sector": "DEFENCE",
-    "score": 1.4,
-    "stocks": "HAL, BEL"
    },
    {
     "sector": "IT",
@@ -111,12 +111,50 @@
   {
    "region": "Middle East",
    "flag": "🌍",
+   "title": "How Iran War Could Cripple America's Fertiliser And AI Ambitions | Explained",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWFpR2hvdk4xS3gtOFgyNTRDU3Bfa2J0Vk5PNC1NQTlOaDdfZ050dXljdDBUUTFHU01oc0NLbEdyT2xJM0Z4Z3hPMDNrUk5aMngwak5QQWpXTnB4ZEtGOGN4Q0VXc09DazdzSTZVaHhWcGVLbGw3bTkwTnpGRXJNN2p5cGtERld0emJnU2UwUjhXSEpUTHMyRmNOYkdtSFFPV1ZQZVdtNHQ2V3RoTERfNHdmd1VLNi1RMVdvX3hfOFVVWE3SAcgBQVVfeXFMUGs5RDRIcHpIVWNsbENNcTZsNWhLOER3QTRLVkZlVGd0YVBWUG82OHVnaXpDX3psamxJRVp0Yjc1cjBjMHZMUWhRZk1vdlpiQjRUN2VJLVRraXpJSWtPdW1FOFd2aW9aLUlQZGlIaG5NdXBQbFB1TUE0bVpqbHNQRjI2SDZsbmxLdUNlZS1xT1pQZTNrelhWVkt4OW9vOTNUYTBqcjVMX1lMMkFjNzJBTU04aG8waUZKTHRhUHRFQVU3dFhRUnhWbl8?oc=5",
+   "src": "Livemint",
+   "time": "2026-12-26T11:05:01+00:00",
+   "level": "Medium",
+   "score": 1.4,
+   "label": "Middle East conflict",
+   "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
+   "confirmed_by": 1,
+   "sources": [
+    "Livemint"
+   ],
+   "sectors": [
+    {
+     "sector": "OMC",
+     "dir": -1,
+     "stocks": "BPCL, IOC, HPCL"
+    },
+    {
+     "sector": "AVIATION",
+     "dir": -1,
+     "stocks": "IndiGo"
+    },
+    {
+     "sector": "DEFENCE",
+     "dir": 1,
+     "stocks": "HAL, BEL"
+    },
+    {
+     "sector": "UPSTREAM",
+     "dir": 1,
+     "stocks": "ONGC, Oil India"
+    }
+   ]
+  },
+  {
+   "region": "Middle East",
+   "flag": "🌍",
    "title": "Iran-backed Iraqi militia claims attack on US military base in Kuwait",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHZDck1JWmtlNzJPVnlOak5odHlNUjlNM1lPRnMwR0J6TlZha0dNUkdWaWUzbmJLeDZCSDZRSU42M1hmQnJER2YtYjN5ZUN1ekIzcEdXaFlXU3lxUlkzZnZya296ZWhYZ0ttdnBrMGxabEF5QUo2OXdMcjEta01kY3JnUWRqUGRQMFVaX0d5anZtbHlCWDNodTNlelJkYTJOQzRhRG1RNlNlaWVZX3BadVdMWllvT1UwdS0xZXRldlc0Qk5zX1k4UWV1NzdFdkHSAdQBQVVfeXFMTzBBQnZFSnZwYnhNcjZFV1lKejJ0Z3NDZk0ydWRMZXZBNlROdllHbFhuQ21HOFVaMkhWaXFWeGNmUEZndE1LQng5ajNEUG8wWklWTTdJdjFGaGE3elRSRHhoTHRSRlBpYzU3bkwyQXhOdllTaU9MaTVSekZpalZUUmJkaUlGTkRTTEg3RmZhZU0zRC02Z1JMUUYteHgzOEVxUUlEekt6UWtFcWVZd2NVeDhaSlNtT2ZHbDQ0OUFBNzJJYmFxRUxlaFg1eHRYb3dzZTNHNkQ?oc=5",
    "src": "Business Standard",
    "time": "2026-12-26T02:26:12+00:00",
    "level": "Medium",
-   "score": 1.4,
+   "score": 1.12,
    "label": "Middle East conflict",
    "why": "Risk to oil supply and shipping: supports defence stocks and hurts OMCs and airlines.",
    "confirmed_by": 1,
@@ -149,40 +187,40 @@
  ],
  "videos": [
   {
-   "id": "6DnwbO5NUuM",
-   "title": "CHINA'S CHRISTMAS CELEBRATION: Flying Santa Steals Christmas Spotlight In Chikan | Breaking | N18G",
-   "channel": "Moneycontrol",
-   "published": "2026-12-26T07:00:10+00:00",
-   "thumb": "https://i.ytimg.com/vi/6DnwbO5NUuM/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=6DnwbO5NUuM",
-   "business": true
-  },
-  {
-   "id": "M6s1C2NiJU8",
-   "title": "₹4,000 Crore & Not Stopping! Hitachi Energy India Open To More Capex: MD N Venu | CNBC TV18",
+   "id": "T2KZn8Zc_dY",
+   "title": "UNITED SPIRITS EXCLUSIVE: India One, Two & Three Growth Strategy, McDowell's Relaunch",
    "channel": "CNBC-TV18",
-   "published": "2026-12-26T05:25:06+00:00",
-   "thumb": "https://i.ytimg.com/vi/M6s1C2NiJU8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=M6s1C2NiJU8",
+   "published": "2026-12-26T14:30:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/T2KZn8Zc_dY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=T2KZn8Zc_dY",
    "business": true
   },
   {
-   "id": "uqefu8wqnxY",
-   "title": "CHRISTMAS CELEBREATIONS 2026 LIVE: Santa Takes to the Skies Over China's Historic Chikan Town",
+   "id": "LzAe01aY7Pk",
+   "title": "'TRUMP'S OWN BIBLE!' Moskowitz Confronts Pam Bondi Over Epstein Files | N18G",
    "channel": "Moneycontrol",
-   "published": "2026-12-26T05:20:59+00:00",
-   "thumb": "https://i.ytimg.com/vi/uqefu8wqnxY/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=uqefu8wqnxY",
+   "published": "2026-12-26T14:23:43+00:00",
+   "thumb": "https://i.ytimg.com/vi/LzAe01aY7Pk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=LzAe01aY7Pk",
    "business": true
   },
   {
-   "id": "sWCwsQOxF4A",
-   "title": "India’s women Gen Z protesters fighting for change | 101 East Documentary",
-   "channel": "Al Jazeera English",
-   "published": "2026-12-26T02:00:00+00:00",
-   "thumb": "https://i.ytimg.com/vi/sWCwsQOxF4A/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=sWCwsQOxF4A",
-   "business": false
+   "id": "JxaObQH1a1M",
+   "title": "Trump To Sign AI Chips Bill | Will China Hit Back With A Rare Earth Ban? N18G",
+   "channel": "CNBC-TV18",
+   "published": "2026-12-26T13:41:05+00:00",
+   "thumb": "https://i.ytimg.com/vi/JxaObQH1a1M/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=JxaObQH1a1M",
+   "business": true
+  },
+  {
+   "id": "tJ9_pO3yMj0",
+   "title": "TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained",
+   "channel": "Moneycontrol",
+   "published": "2026-12-26T13:30:09+00:00",
+   "thumb": "https://i.ytimg.com/vi/tJ9_pO3yMj0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=tJ9_pO3yMj0",
+   "business": true
   },
   {
    "id": "zXQs1Qo6xU4",
@@ -221,12 +259,12 @@
    "business": true
   },
   {
-   "id": "gv04_aSCzGs",
-   "title": "Stocks edge higher following US-China trade truce extension",
+   "id": "cJTceLgZSyU",
+   "title": "An American Pope, Global Chip Race with China, |  Bloomberg This Weekend: Dec 26, 2026",
    "channel": "Bloomberg Markets and Finance",
-   "published": "2026-12-24T16:12:28+00:00",
-   "thumb": "https://i.ytimg.com/vi/gv04_aSCzGs/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=gv04_aSCzGs",
+   "published": "2026-12-24T16:55:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/cJTceLgZSyU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=cJTceLgZSyU",
    "business": true
   },
   {
@@ -240,7 +278,6 @@
   }
  ],
  "channels_ok": [
-  "CNBC",
   "Bloomberg Markets and Finance",
   "Reuters",
   "Financial Times",
