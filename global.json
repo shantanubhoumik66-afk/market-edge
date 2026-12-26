@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:30:22.529624+00:00",
+ "generated": "2026-12-26T01:42:30.208794+00:00",
  "bias": {
   "score": -1.28,
   "label": "Mixed / neutral",
@@ -43,6 +43,24 @@
  ],
  "videos": [
   {
+   "id": "WdMQvW4iqbk",
+   "title": "WATCH: ‘ANOTHER 2008 CRASH?’ Warren Sounds Alarm on Trump’s AI Economy | N18G",
+   "channel": "Moneycontrol",
+   "published": "2026-12-26T01:30:36+00:00",
+   "thumb": "https://i.ytimg.com/vi/WdMQvW4iqbk/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=WdMQvW4iqbk",
+   "business": true
+  },
+  {
+   "id": "zXQs1Qo6xU4",
+   "title": "China's lab-grown diamond boom shakes global industry",
+   "channel": "Reuters",
+   "published": "2026-12-26T01:27:38+00:00",
+   "thumb": "https://i.ytimg.com/vi/zXQs1Qo6xU4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zXQs1Qo6xU4",
+   "business": false
+  },
+  {
    "id": "eC2kSpYUvSs",
    "title": "Sheikh Hasina's Return To Bangladesh? Awami League Announces December 28 Plan Via India Border",
    "channel": "CNBC-TV18",
@@ -59,15 +77,6 @@
    "thumb": "https://i.ytimg.com/vi/NLARUDMoKJA/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=NLARUDMoKJA",
    "business": true
-  },
-  {
-   "id": "ssTJi7aSZL0",
-   "title": "Christmas on Bondi Beach canceled as wild weather hits Australia",
-   "channel": "Reuters",
-   "published": "2026-12-25T11:06:15+00:00",
-   "thumb": "https://i.ytimg.com/vi/ssTJi7aSZL0/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=ssTJi7aSZL0",
-   "business": false
   },
   {
    "id": "yki9mVN9xSs",
@@ -128,50 +137,7 @@
   "CNBC-TV18",
   "Moneycontrol"
  ],
- "live": [
-  {
-   "name": "CNBC-TV18",
-   "id": "UCmRbHAgG2k2vDUvb3xsEunQ",
-   "video_id": "rAx0X0BuiTE",
-   "embeddable": true,
-   "verified": true
-  },
-  {
-   "name": "CNBC Awaaz",
-   "id": "UCQIycDaLsBpMKjOCeaKUYVg",
-   "video_id": "eDpXG5q2ics",
-   "embeddable": true,
-   "verified": true
-  },
-  {
-   "name": "Yahoo Finance",
-   "id": "UCEAZeUIeJs0IjQiqTCdVSIg",
-   "video_id": "KQp-e_XQnDE",
-   "embeddable": true,
-   "verified": true
-  },
-  {
-   "name": "Zee Business",
-   "id": "UCkXopQ3ubd-rnXnStZqCl2w",
-   "video_id": "Ri2fzeG7K3o",
-   "embeddable": true,
-   "verified": true
-  },
-  {
-   "name": "Moneycontrol",
-   "id": "UChftTVI0QJmyXkajQYt2tiQ",
-   "video_id": "ekyL8F13KlY",
-   "embeddable": true,
-   "verified": true
-  },
-  {
-   "name": "Bloomberg Markets and Finance",
-   "id": "UCIALMKvObZNtJ6AmdCLP7Lg",
-   "video_id": "QB5BNdBFujE",
-   "embeddable": true,
-   "verified": true
-  }
- ],
+ "live": [],
  "live_debug": [
   {
    "name": "Bloomberg TV",
@@ -183,15 +149,15 @@
   },
   {
    "name": "CNBC-TV18",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   },
   {
    "name": "CNBC Awaaz",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   },
   {
    "name": "Yahoo Finance",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   },
   {
    "name": "ET Now",
@@ -199,7 +165,7 @@
   },
   {
    "name": "Zee Business",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   },
   {
    "name": "CNBC International",
@@ -207,7 +173,7 @@
   },
   {
    "name": "Moneycontrol",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   },
   {
    "name": "NDTV Profit",
@@ -223,7 +189,7 @@
   },
   {
    "name": "Bloomberg Markets and Finance",
-   "status": "live, plays in the app"
+   "status": "not live right now"
   }
  ],
  "sources_note": "Only trusted outlets are used. 'Confirmed by' counts distinct trusted outlets carrying the same story."
